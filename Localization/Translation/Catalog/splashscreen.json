@@ -1,0 +1,791 @@
+[
+  {
+    "source": "All are dead",
+    "zh": "全都死了"
+  },
+  {
+    "source": "COMPETITION IN THE NORTH EAST!",
+    "zh": "東北區有人搶生意！"
+  },
+  {
+    "source": "GOODNIGHT JIMMY...",
+    "zh": "晚安了，吉米……"
+  },
+  {
+    "source": "IMPORTANT MATTER!",
+    "zh": "有要緊事！"
+  },
+  {
+    "source": "MEETING VINCENZO.",
+    "zh": "與文森佐見面"
+  },
+  {
+    "source": "Old man Jimmy \"T-Gun\" Morricone is so full of LEAD he'd sink to the bottom of the MURKY Hells River faster than a rock. You return to Vincenzo and he is very PROUD of you! He tells you to go and get some hot RAVIOLI in the restaurant and to get a GOOD NIGHTS SLEEP...",
+    "zh": "「衝鋒槍」吉米・莫里康內這老頭身上吃了那麼多鉛彈，丟進混濁的地獄河，準比石頭還快沉底。你回去見文森佐，他可真以你為榮！他叫你去餐廳吃盤熱騰騰的義大利餃，再好好睡上一覺……"
+  },
+  {
+    "source": "The Strip - Cental Area",
+    "zh": "賭城大道－中區"
+  },
+  {
+    "source": "The Strip - Entire Area",
+    "zh": "賭城大道－全區"
+  },
+  {
+    "source": "unlocked!",
+    "zh": "已解鎖！"
+  },
+  {
+    "source": "SUPREME SICILIAN BOSS - ROCCO FANTINO",
+    "zh": "西西里幫總頭目－羅科・凡蒂諾"
+  },
+  {
+    "source": "AN OLD LADY.",
+    "zh": "一位老太太"
+  },
+  {
+    "source": "ANOTHER DAY ENDS.",
+    "zh": "又一天過去了"
+  },
+  {
+    "source": "BOTH BOSSES DOWN!",
+    "zh": "兩個老大都倒下了！"
+  },
+  {
+    "source": "FRAMED!",
+    "zh": "遭人栽贓！"
+  },
+  {
+    "source": "IN DISGUISE!",
+    "zh": "喬裝上陣！"
+  },
+  {
+    "source": "MORNING IN PARADISE.",
+    "zh": "天堂市的清晨"
+  },
+  {
+    "source": "REST IN PEACE...",
+    "zh": "安息吧……"
+  },
+  {
+    "source": "SABATINI IS HISTORY!",
+    "zh": "薩巴蒂尼完了！"
+  },
+  {
+    "source": "THEY KEPT THEIR SILENCE...",
+    "zh": "她們什麼也沒說……"
+  },
+  {
+    "source": "The two Streetgirls are AVENGED! You decide to go back to the Safehouse to update Vincenzo and maybe get some SLEEP - if possible...",
+    "zh": "兩個街頭女郎的仇報了！你決定回據點向文森佐交代一聲，要是還睡得著，也許還能補個眠……"
+  },
+  {
+    "source": "SUPREME RUSSIAN BOSS - ALEXANDER MINKOWSKI",
+    "zh": "俄羅斯幫總頭目－亞歷山大・明科夫斯基"
+  },
+  {
+    "source": "THE SUBURBS - NORTH AREA",
+    "zh": "郊區－北區"
+  },
+  {
+    "source": "CHINESE BOSS",
+    "zh": "華人幫老大"
+  },
+  {
+    "source": "Hello Friend! I have a little job for you - a nasty little job… I want you to POISON a boss with an Assassin. If you can do it I will offer you ASSASSINS in the future. The Assassin has STEALTH but be aware of the BOUNCERS as they can SPOT him! Good luck!",
+    "zh": "朋友，你好！有件小差事要交給你，不是什麼光彩的事……我要你派刺客去毒死一個老大。辦得到，以後我的刺客就能借你用。刺客會潛行，不過要當心保鑣，他們看得見他！祝你好運！"
+  },
+  {
+    "source": "LITTLE ITALY - NORTH AND CENTRAL AREA",
+    "zh": "小義大利－北區與中區"
+  },
+  {
+    "source": "SUPREME BLACK BOSS - GEORGE KING",
+    "zh": "黑人幫總頭目－喬治・金"
+  },
+  {
+    "source": "SUPREME CHINESE BOSS - FAI XIAO",
+    "zh": "華人幫總頭目－蕭飛"
+  },
+  {
+    "source": "SUPREME COLUMBIAN BOSS - AMATO CALLAS",
+    "zh": "哥倫比亞幫總頭目－阿馬托・卡拉斯"
+  },
+  {
+    "source": "SUPREME JEWISH BOSS - VIKTOR SCHWARZCHILD",
+    "zh": "猶太幫總頭目－維克托・施瓦茲柴爾德"
+  },
+  {
+    "source": "THE DOCKS - NORTH AND CENTRAL AREA II",
+    "zh": "碼頭區－北區與中區 II"
+  },
+  {
+    "source": "THE DOCKS - NORTH AREA",
+    "zh": "碼頭區－北區"
+  },
+  {
+    "source": "THE SUBURBS - ENTIRE AREA",
+    "zh": "郊區－全區"
+  },
+  {
+    "source": "A NEW FRIEND!",
+    "zh": "新朋友！"
+  },
+  {
+    "source": "ALL IS GONE...",
+    "zh": "什麼都沒了……"
+  },
+  {
+    "source": "Go find a safehouse",
+    "zh": "去找個據點"
+  },
+  {
+    "source": "LEAVING LITTLE ITALY.",
+    "zh": "離開小義大利"
+  },
+  {
+    "source": "SONNY:",
+    "zh": "桑尼："
+  },
+  {
+    "source": "Temp splash ... need inworld talk",
+    "zh": "暫用過場畫面……需改為場景內對話"
+  },
+  {
+    "source": "LITTLE ITALY - ENTIRE AREA",
+    "zh": "小義大利－全區"
+  },
+  {
+    "source": "START",
+    "zh": "開始"
+  },
+  {
+    "source": "A big fight is eminent... Sonny has barricaded himself in the southwest part of town, and you know he’s WAITING for you. You call up grandpa and ask his advice. Your heart says no to fighting Sonny, but grandpa says yes. As you hang up the phone, you WONDER how life would have been if you weren’t born in SICILY…You regain your composure and focus on the task at hand: The killing of your own brother...",
+    "zh": "大戰一觸即發……桑尼把自己關在城裡的西南區，嚴陣以待，你知道他在等你。你打電話問爺爺該怎麼辦。你心裡不願和桑尼交手，爺爺卻要你去。掛上電話時，你不禁想，要是自己沒生在西西里，這輩子會怎麼過……你定了定神，把心思放回眼前的事：親手殺了自己的兄弟……",
+    "originalOverride": "A big fight is imminent... Sonny has barricaded himself in the southwest part of town, and you know he’s WAITING for you. You call up grandpa and ask his advice. Your heart says no to fighting Sonny, but grandpa says yes. As you hang up the phone, you WONDER how life would have been if you weren’t born in SICILY…You regain your composure and focus on the task at hand: The killing of your own brother..."
+  },
+  {
+    "source": "Adapt, improvise and OVERCOME to become KING of the SUBURBS!",
+    "zh": "隨機應變，見招拆招，克服難關，當上郊區之王！"
+  },
+  {
+    "source": "BLACK BOSS",
+    "zh": "黑人幫老大"
+  },
+  {
+    "source": "COLUMBIAN BOSS",
+    "zh": "哥倫比亞幫老大"
+  },
+  {
+    "source": "DARK DREAMS...",
+    "zh": "幽暗的夢境……"
+  },
+  {
+    "source": "DEATH OF A BROTHER...",
+    "zh": "兄弟之死……"
+  },
+  {
+    "source": "FOUR GANGS ON A PICNIC!",
+    "zh": "四個幫派去野餐！"
+  },
+  {
+    "source": "GO ON!",
+    "zh": "繼續！"
+  },
+  {
+    "source": "I'm IMPRESSED my Friend! You can count on the help of my bombers in the future!",
+    "zh": "朋友，真有你的！以後要我的爆破手幫忙，沒問題！"
+  },
+  {
+    "source": "IT'S RAINING.",
+    "zh": "下雨了"
+  },
+  {
+    "source": "JEWISH BOSS",
+    "zh": "猶太幫老大"
+  },
+  {
+    "source": "KILL ‘EM ALL!",
+    "zh": "一個也別留！"
+  },
+  {
+    "source": "LITTLE ITALY - SOUTH WEST AREA",
+    "zh": "小義大利－西南區"
+  },
+  {
+    "source": "Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \\nThere are two SAFEHOUSES in this area.",
+    "zh": "小義大利是個寧靜的街區，狹窄的街道兩旁開著各式店家，有珠寶店、釀酒廠、修車廠，也有賣上等食材的店鋪。想穿梭在這些古樸的小巷裡，最好走路或開小車。\\n本區有兩處據點。"
+  },
+  {
+    "source": "NOTHING IS SACRED!",
+    "zh": "連這也不放過！"
+  },
+  {
+    "source": "RUSSIAN BOSS",
+    "zh": "俄羅斯幫老大"
+  },
+  {
+    "source": "SAKURAI MUST DIE!...",
+    "zh": "櫻井非死不可！……"
+  },
+  {
+    "source": "SHOWDOWN IN THE HOOD!",
+    "zh": "街頭大對決！"
+  },
+  {
+    "source": "SICILIAN BOSS",
+    "zh": "西西里幫老大"
+  },
+  {
+    "source": "SWEET SONNY!",
+    "zh": "親愛的桑尼！"
+  },
+  {
+    "source": "Steal some WHEELS and run down the COMPETITION!",
+    "zh": "偷輛車，把對手通通撞倒！"
+  },
+  {
+    "source": "THE DOCKS - ENTIRE AREA",
+    "zh": "碼頭區－全區"
+  },
+  {
+    "source": "THE DOCKS - NORTH AND CENTRAL AREA I",
+    "zh": "碼頭區－北區與中區 I"
+  },
+  {
+    "source": "THE END.",
+    "zh": "劇終"
+  },
+  {
+    "source": "THE SUBURBS - NORTH EAST AREA",
+    "zh": "郊區－東北區"
+  },
+  {
+    "source": "That night, the NIGHTMARES return - Chico and Vincenzo screaming in the flames of hell. You wake up covered in sweat and fortunately your WIFE is there to comfort you. You fall into her arms resting peacefully until dawn. As you wake up, you realize this is the day you’ll have to take the LIFE of your second brother. SORROW and FEAR overwhelm you. You know that Marlon Twins lives to the southeast and decide to go there as soon as you’re mobilized.",
+    "zh": "那天夜裡，惡夢又來了。奇科和文森佐在地獄的烈火中慘叫。你滿身大汗地驚醒，幸好妻子就在身邊安慰你。你依偎在她懷裡，安穩地睡到天亮。再次睜眼，你想起今天就得親手殺死第二個兄弟，悲傷與恐懼一下子湧上心頭。你知道馬龍・崔恩斯住在東南方，決定等人手一到齊就出發。"
+  },
+  {
+    "source": "The Strip - North Area",
+    "zh": "賭城大道－北區"
+  },
+  {
+    "source": "The Strip - Northwest Area",
+    "zh": "賭城大道－西北區"
+  },
+  {
+    "source": "The Strip - South and Cental Area",
+    "zh": "賭城大道－南區與中區"
+  },
+  {
+    "source": "The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \\nThere are four SAFEHOUSES in the area.",
+    "zh": "賭城大道夜裡燈火通明，白天人聲鼎沸。從賭客、妓女到黑幫分子，什麼人都有。這裡雖然有警察，但誰知道哪些人賺的是正當錢？在這條大道上，你能大贏一筆，也能輸個精光。街上開著釀酒廠、珠寶店、妓院和高級時裝店。\\n本區有四處據點。"
+  },
+  {
+    "source": "The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \\nThere are three SAFEHOUSES in the area.",
+    "zh": "軟弱膽小的人在港口待不下去，連警察都盡量避開這一帶。這裡的釀酒廠、倉庫、修車廠和當舖相隔老遠，要四處走動還真少不了一輛車。\\n本區有三處據點。"
+  },
+  {
+    "source": "There are lots of places to HIDE. But nowhere to RUN...",
+    "zh": "藏身之處多得是，卻無路可逃……"
+  },
+  {
+    "source": "Very good! Infiltrators are POWERFUL units huh!? And now you can get them into your family!",
+    "zh": "很好！滲透者很厲害吧？現在你也能招他們進家族了！"
+  },
+  {
+    "source": "Very good! Poison is very efficient huh? You can now get Assassins in the future.",
+    "zh": "很好！用毒很管用吧？以後你也能招募刺客了。"
+  },
+  {
+    "source": "Very good! You have earned my respect! From now on you can count on the help of my businessmen!",
+    "zh": "很好！我服了你！從今以後，我的商人都會幫你！"
+  },
+  {
+    "source": "YOU WANNA PLAY CHICKEN?",
+    "zh": "要賭誰先退縮嗎？"
+  },
+  {
+    "source": "YOU WILL BURN IN HELL!",
+    "zh": "你就等著下地獄挨火燒吧！"
+  },
+  {
+    "source": "You BURIED your love while the sky wept over the loss of her beauty. You feel cold inside. In your mind the only reasonable explanation to this tragedy is that Romano is RESPONSIBLE. Somehow, he must have gotten inside the safehouse and killed her. And Vincenzo --- where is he? Romano probably KIDNAPPED him to get the ransom that Yoshimutse never got. Can it be? Can your brother have transformed into a BEAST?",
+    "zh": "你埋葬了摯愛，連天空也為她的美麗就此消逝而落淚。你的心冷透了。你想來想去，這場悲劇只有一個合理的解釋：是羅馬諾幹的。他一定是設法進了據點，殺了她。還有文森佐呢？他在哪裡？大概也是羅馬諾綁走的，為的是討那筆吉松沒能拿到的贖金。真會是這樣嗎？你的兄弟難道真的變成了禽獸？"
+  },
+  {
+    "source": "You do have balls Muchacho! My Bazooka Units will indeed HELP you in the future. Congratulations!",
+    "zh": "小子，你還真有種！以後我的火箭筒兵一定幫你。恭喜啦！"
+  },
+  {
+    "source": "ALONE AGAIN...",
+    "zh": "又剩一個人……"
+  },
+  {
+    "source": "ANGEL FACE.",
+    "zh": "天使臉孔"
+  },
+  {
+    "source": "After a long uneventful JOURNEY, you've arrived in Paradise City. You've traveled all the way from PALERMO to hunt down and KILL your three brothers, who have FLED to this strange world. Right now, you're in LITTLE ITALY, and the first thing you should do is go see your uncle VINCENZO MANGANO. You were told he lives in a SAFEHOUSE in the northwest part of town.",
+    "zh": "一路平安無事，漫長的旅程過後，你終於抵達天堂市。你從巴勒摩一路追到這個陌生的世界，就是為了找出逃來這裡的三個兄弟，取他們的性命。你現在人在小義大利，頭一件事就是去見叔叔文森佐・曼加諾。你聽說他就住在城裡西北方的一處據點。"
+  },
+  {
+    "source": "Finally you have your OWN safehouse! As a TOKEN of respect and as thanks for your help Igor gave you a brand new Sports Car! It's red, fast has LEATHER seats and will make an excellent ride. You decide to cruise the neighborhood, open some BUSINESSES, get some members and find a SUITABLE woman to marry. All families need strong women and kids. Kids to help make the family grow BIGGER!",
+    "zh": "你終於有自己的據點了！為了向你致意，也感謝你出手相助，伊果送了你一輛全新的紅色跑車！這車跑得快，還配了真皮座椅，兜起風來肯定過癮。你打算開車在附近逛逛，做幾門生意，招點人手，再找個合適的女人結婚。家族少不了堅強的女人，也不能沒有孩子。有了孩子，家族才會壯大！"
+  },
+  {
+    "source": "Hello friend! Are you in the mood for a little challenge and a little BOOM-BOOM? I’ll give you two Bombers and two Henchmen, then you must blow six buildings up BEFORE time runs out? Do you feel lucky?",
+    "zh": "朋友，你好！有沒有興趣來點挑戰，聽幾聲轟隆巨響？我給你兩個爆破手和兩個打手，你得在時間內炸掉六棟建築。你覺得自己運氣如何？"
+  },
+  {
+    "source": "NO HARM WILL EVER COME TO YOU MY LOVE...",
+    "zh": "親愛的，我絕不會讓你受傷……"
+  },
+  {
+    "source": "TOM JONES IS DEAD...",
+    "zh": "湯姆・瓊斯死了……"
+  },
+  {
+    "source": "The Russians have TURNED! Igor's \"replacement, \" Mikhail Zdenka holds you RESPONSIBLE for his comrade's death and has issued a bounty for anyone who brings him your head - preferably separated from your BODY. The cops are looking for you too, and to make things even worse, the FBI has been called in to maintain PEACE and QUIET. You can either hide or fight… You decide to kill the other bosses.",
+    "zh": "俄羅斯人翻臉了！伊果的「接班人」米哈伊爾・茲登卡把同伴的死算在你頭上，懸賞徵求你的人頭，最好是跟身體分了家的那種。警察也在找你，更糟的是，連聯邦調查局都奉命來維持「和平安寧」。不是躲，就是打……你決定去幹掉其他老大。"
+  },
+  {
+    "source": "VENDETTA!",
+    "zh": "血仇！"
+  },
+  {
+    "source": "You arrive to the SUBURBS. Once a thriving part of town, the area is now nothing but a SHADOW of the past. You’re uneasy about bringing your family here, so you’ve BOUGHT a safehouse with the rest of your money.  From here, you’ll begin your search for Sonny. The first thing you should do is to ELIMINATE the local black boss TOM JONES and gain control of his safehouse. He lives to the east. You’ve heard that the black mob has some heavy duty bouncers you need to avoid… Yesterday you bought a TRUCK to make it easier to TRANSPORT your soldiers around the area.",
+    "zh": "你來到了郊區。這裡曾經繁華一時，如今盛況不再。你不放心帶著家人來這裡，便用剩下的錢買了一處據點，準備從這裡開始找桑尼。你首先得除掉當地黑人幫老大湯姆・瓊斯，接收他的據點。他住在東邊。聽說黑人幫有幾個難纏的保鑣，你最好避開……昨天你買了輛卡車，載手下在區內往來就方便多了。"
+  },
+  {
+    "source": "You've decided to leave little Italy and move to the Docks to HUNT DOWN whoever was behind the Little Italy massacre and to find out what’s happened to Vincenzo. As you arrive a local Russian boss, IGOR IVANOV, impressed with your victories in Little Italy, contacts you because he needs help eliminating the Columbian boss, JUAN CARLOS. Igor promises you a HANDSOME REWARD if you do away with Carlos, and he lets you use his CITY CAR until the jobs done! Juan Carlos lives in the southwest part of town. You’ve heard of the Columbians. They’ve got BAZOOKA UNITS …",
+    "zh": "你決定離開小義大利，搬到碼頭區，追查小義大利血案的幕後黑手，並弄清楚文森佐的下落。你剛到，當地俄羅斯幫老大伊果・伊凡諾夫就找上了你。他很欣賞你在小義大利的戰績，想請你幫忙除掉哥倫比亞幫老大胡安・卡洛斯。伊果答應事成之後重重有賞，還把他的市區小車借你開到差事辦完！胡安・卡洛斯住在城裡的西南方。哥倫比亞幫你聽說過，他們有火箭筒兵……"
+  },
+  {
+    "source": "You've got you own safehouse, you've got a BEAUTIFUL wife and she's blessed you with a CHILD. Things are looking BETTER than ever before. You also begin to like the Docks. The smell of SALTWATER, the sound of ship bells ringing at night and the very low presence of police becomes you well. Naturally your wife is CHOCKED over the attack earlier but as you turn of the light that night you promise that no harm will EVER come to her. You fall asleep in each others arms.",
+    "zh": "你有了自己的據點，有個美麗的妻子，她還為你生了個孩子。日子從來沒有這麼好過。你也漸漸喜歡上碼頭區：海水的鹹味、夜裡傳來的船鐘聲，還有難得一見的警察，都很合你意。妻子挨了先前那一嚇，當然還驚魂未定。那晚熄燈時，你答應她，絕不讓她受到傷害。你們相擁入睡。"
+  },
+  {
+    "source": "ASIANS!",
+    "zh": "亞洲幫派！"
+  },
+  {
+    "source": "After the fight, you find a NOTE on Benozzo's dead body that describes how the streetgirls were accidentally caught on their way home by VAGNI and SABATINI boys. The two girls were TORTURED to try and make them disclose the LOCATION of Vincenzo's safe house, but apparently they kept their vow of silence. Now they're silent forever. The note says the Sabatini safehouse lies to the southeast! You decide to WHACK the other boss before retuning to Vincenzo...",
+    "zh": "打鬥結束後，你在貝諾佐的屍體上找到一張字條。原來兩個街頭女郎回家時，碰巧被瓦尼和薩巴蒂尼兩家的人逮住。他們嚴刑逼供，想問出文森佐的據點在哪裡，但看來兩人都守住了誓言，沒有開口。現在，她們永遠不會開口了。字條上說，薩巴蒂尼家的據點就在東南方！你決定先做掉另一個老大，再回去找文森佐……"
+  },
+  {
+    "source": "Ah, yeah!  I'm impressed man! You've definitely DESERVED the help of my Bodyguards in the future!",
+    "zh": "漂亮！兄弟，真有你的！憑你這身本事，以後我的護衛一定幫你！"
+  },
+  {
+    "source": "All other bosses are dead.  Only Romano remains alive. You decide to kill him as soon as you have the POWER to do so. You know he's heavily guarded by EXPERIENCED soldiers and that you need to be as strong AS YOU CAN BE to kill him.",
+    "zh": "其他老大全死了，只剩羅馬諾還活著。你決定等實力足夠就殺了他。你知道他身邊有一群身經百戰的手下嚴密守衛，要取他的命，你得先盡可能壯大自己的勢力。"
+  },
+  {
+    "source": "As you arrive at the STRIP, you look up AARON DEMPSKY. Dempsky runs a small but powerful family in the strip making money on JEWELS and FASHIONABLE clothes. Dempsky has problems with both the Chinese and the Yakuza mobs. He sets you up in his SECONDARY safehouse and tells you he’ll reward you if you help. You agree. First mission is to take out KIYOSHI MATSUDA, a Yakuza warlord, and his Chinese allies, CHONG-WAI HAN. They both have safehouses to the EAST and have NINJAS and BLACK WIDOWS in the family. To show your grandpa RESPECT Aaron has given you two great PRESENTS! They're parked outside…",
+    "zh": "你一到賭城大道就去拜訪亞倫・登普斯基。他在大道人馬不多，勢力卻不小，靠珠寶和時裝賺錢。華人幫和日本黑幫都在找他麻煩。他讓你住進備用據點，說你只要肯幫忙，他一定會答謝。你答應了。頭一件差事是除掉日本黑幫頭目松田清，以及他的華人盟友韓崇偉。他倆的據點都在東邊，家族裡有忍者和黑寡婦。為了向你爺爺致意，亞倫還送了你兩份大禮！就停在外頭……"
+  },
+  {
+    "source": "As you enter Vincenzo's safehouse you see something TERRIBLE. Your uncle's bodyguards lies dead on the ground, and Vincenzo himself is GONE! As you search the safehouse it becomes more and more clear who's behind the massacre. Everywhere you find shells from AK 47's, the preferred weapon of the Columbians. The South Americans are behind this! You decide to leave Little Italy in pursuit of the Latinos.  Everybody knows the BEST PLACE to look for the Latin Mob is at the harbor, better known as \"THE DOCKS\".",
+    "zh": "你走進文森佐的據點，眼前的景象讓你心驚。叔叔的護衛倒在地上，全死了，文森佐本人也不見了！你搜遍據點，越來越清楚這場屠殺是誰幹的。到處都是 AK-47 的彈殼，而那正是哥倫比亞幫最愛用的槍。是那群南美人！你決定離開小義大利，去追那幫拉丁裔。誰都知道，要找拉丁幫派，最好的地方就是港口，也就是大家口中的「碼頭區」。"
+  },
+  {
+    "source": "As you walk into the safehouse, Vincenzo greets you. \"I'm so PROUD of you bambino that I've decided to give you a promotion! You are now CAPO SOTO! This means you'll get a new suit and also 25% of all income! Your first task as a Capo Soto is a very important one! I've decided to GAIN CONTROL of all safehouses in the whole of Little Italy once and for all, which means you have to WHACK the other THREE bosses in the area! You can use the Street Car and the TRUCK to get around. They're parked outside! You watch your back though! One of those bosses is RUSSIAN with some nasty SNIPERS!\"",
+    "zh": "你一走進據點，文森佐就迎了上來。「孩子，你真讓我驕傲，我決定升你的職！從現在起，你就是副頭目了！你會領到一套新西裝，所有收入還能分你 25%！你上任後的第一件差事可重要了！我要一勞永逸，把整個小義大利的據點全都拿下。也就是說，區裡另外三個老大，你得全幹掉！那輛街車和卡車你都可以開，就停在外面。不過小心點！其中一個老大是俄羅斯人，手下有幾個很難纏的狙擊手！」"
+  },
+  {
+    "source": "As you're about to leave Akimoto's old safehouse a Japanese boy approaches you. \"I was told to give you this message Sir!\" he says as he hands you a piece of paper and runs out the door. The note says: \"You have killed my FRIEND and ALLY! For this you and your whole family will perish! I have surrounded your MISERABLE safehouse and will kill everyone inside if you do not OBEY me SICILIAN! Go to your safehouse and meet my men. You will not return fire but ACCEPT your punishment and die as an HONORABLE man. After your are dead I will let the rest of your family live. \"Crap\" you think to your self as you reload. \"Come on guys we've got a threat to eliminate\" you say as you head into the next battle.",
+    "zh": "你正要離開秋元從前的據點，一個日本男孩走了過來。「先生，有人要我把這個交給您！」他遞給你一張紙，轉身就跑出了門。紙上寫著：「你殺了我的朋友兼盟友！你和整個家族都得為此送命！我已經包圍了你那可悲的據點。西西里人，你不聽我的話，我就殺光裡面的人！回據點去見我的手下。不准還手，乖乖接受懲罰，像個有骨氣的男人一樣赴死。你死後，我就放你家人一條生路。」你心裡暗罵一聲，一邊重新上膛。「走吧，弟兄們，該去把這個麻煩解決了。」你說完便走向下一場戰鬥。"
+  },
+  {
+    "source": "BLOOD EVERYWHERE!",
+    "zh": "到處都是血！"
+  },
+  {
+    "source": "BRIGHT LIGHTS!",
+    "zh": "燈火輝煌！"
+  },
+  {
+    "source": "Both bosses are DEAD and you decide to go back to your safehouse. You MISS your wife terribly and you're looking forward to just being with your FAMILY. She has told you she doesn’t like Vincenzo hanging around the safehouse and you’ve decided to TALK to Vincenzo about it. Actually you’ve decided to ask him to MOVE out. As you see it you’ve repaid him any DEBT you may have OWED him.",
+    "zh": "兩個老大都死了，你決定回據點去。你想念妻子想得很，只盼能陪在家人身邊。她跟你說過，她不喜歡文森佐整天待在據點，你決定跟他談一談。其實你已經打定主意，要請他搬走。你心想，以前欠他的人情，早就還清了。"
+  },
+  {
+    "source": "Both bosses are dead! You've got a LOT of BLOOD on your hands and many lives on your conscience, but you know that this is the only way to stay ALIVE in Paradise City. You decide to go back to Vincenzo.",
+    "zh": "兩個老大都死了！你雙手沾滿鮮血，那麼多條人命壓在心頭，但你明白，在天堂市想活下去，只有這條路可走。你決定回去找文森佐。"
+  },
+  {
+    "source": "Ciao Bambino! I call you because something TERRIBLE has happened and SICILIAN FAMILIES must stick TOGETHER in times of trouble! Two BIG MAMMAS has been KIDNAPPED and they are bein’ held for ransom somewhere in Little Italy! Find them PRONTO and bring them back SAFE, capiche?  You help the Big Mammas now, an’ they gonna help you later when your in trouble…",
+    "zh": "喂，孩子！我打來是因為出了大事。遇到麻煩，咱們西西里家族就得同心協力！有兩個大媽被綁了，綁匪把她們關在小義大利某處，等著收贖金！快去找到她們，平平安安地帶回來，懂嗎？現在你幫大媽一把，下次你有麻煩，她們自然會幫你……"
+  },
+  {
+    "source": "Ciao Bambino! I want you to steal a very special car for me! Take this thief, get the red SPORTS CAR and drive it to the EXIT POINT! If you succeed the THIEVES will help you in your future quest!",
+    "zh": "嘿，孩子！我要你幫我偷一輛很特別的車！帶上這個小偷，偷到那輛紅色跑車，把它開到出口！你要是辦成了，以後那些小偷都會幫你做事！"
+  },
+  {
+    "source": "Congratulations Mario San! You have my deepest RESPECT.  My SUPER NINJAS are at your disposal for future needs.",
+    "zh": "恭喜，馬里奧先生！我打從心底敬佩您。今後若有需要，我的超級忍者任您差遣。"
+  },
+  {
+    "source": "DAMN THIS LIFE!",
+    "zh": "這該死的日子！"
+  },
+  {
+    "source": "GOING HOME.",
+    "zh": "回家去"
+  },
+  {
+    "source": "Greetings Mario San! I find your skills most impressive. If you manage to SURVIVE this challenge, my SUPER NINJAS will assist you with future struggles.  I have hidden three SWORDS in the park, and you must find them before time runs out! But beware!  They are GUARDED by ninjas that will do everything in their power to keep you from getting the swords. Good luck!",
+    "zh": "您好，馬里奧先生！您的身手令我欽佩。只要您能活著通過這次挑戰，日後遇到紛爭，我的超級忍者就會助您一臂之力。我在公園藏了三把劍，您必須在時間內全部找齊。不過請小心！有忍者看守，他們會竭盡所能阻止您拿到劍。祝您好運！"
+  },
+  {
+    "source": "HOME SWEET HOME.",
+    "zh": "還是家裡好"
+  },
+  {
+    "source": "Hello Boss! I have a little challenge for you if you have the COURAGE. Take some of my Black Widows and kill four bosses before time runs out.  You will enjoy the Black Widows’ FIRE POWER for sure, and if you SUCCEED they will help you in your FUTURE quest.",
+    "zh": "老大，你好！有個小挑戰，就看你有沒有膽。帶上我手下幾個黑寡婦，在時間內幹掉四個老大。她們的火力保證叫你滿意。事成之後，你往後辦事就有她們相助了。"
+  },
+  {
+    "source": "Hello comrade! I have a little challenge for you! SURVIVE until the time runs out, and you will earn both my respect and the use of my powerful SNIPERS! To help you I will give you four Snipers right away to help you get through this challenge ALIVE!",
+    "zh": "同志，你好！有個小挑戰給你！活到時間結束，我就敬你一分，手下那些厲害的狙擊手也任你調用！我這就先派四個狙擊手過去，幫你活著撐過這一關！"
+  },
+  {
+    "source": "Holá Muchacho! I have a SPECIAL task for you. You must INFILTRATE a family and kill the boss for me. If you succeed I will offer you Infiltrators for future use.  I will now give you THREE Infiltrators. Use them to take over the IDENTITY of your opponents and to ASSASSINATE their leader! Be aware that they can only impersonate enemy units their OWN SIZE!",
+    "zh": "嘿，小子！有件特別的差事交給你。你得混進一個家族，替我殺了他們的老大。辦得成，以後我就讓你調用滲透者。我現在先給你三個，讓他們冒充對方的人，刺殺對方的首領！記住，他們只能假扮跟自己體型一樣的敵人！"
+  },
+  {
+    "source": "Holá Muchacho! I have heard you have CAJONES! Are they big enough to challenge my BAZOOKA UNITS!? If you succeed I will provide you with Bazooka Units during your future CONQUESTS. If you fail, don’t expect to see me at your FUNERAL! Ha ha ha!",
+    "zh": "嘿，小子！聽說你很有種！敢不敢跟我的火箭筒兵較量一下？你要是贏了，下次出征我就派火箭筒兵幫你。要是輸了，可別指望我會去參加你的葬禮！哈哈哈！"
+  },
+  {
+    "source": "I'm very PROUD of you Bambino! Not only have you RESCUED the Big Mammas but you've also taught those dirty CRIMINALS a lesson. I've talked to the Big Mammas who say they and thier friends will help your FAMILY in the future.",
+    "zh": "孩子，你真讓我驕傲！你不但救回了兩個大媽，還教訓了那群下三濫的傢伙。我跟大媽們談過了，她們說，以後她們和她們的朋友都會幫你的家族。"
+  },
+  {
+    "source": "IT'S OVER!",
+    "zh": "結束了！"
+  },
+  {
+    "source": "It seems that somebody has killed three POLITICIANS and framed the Mangano family for the MURDERS. Vincenzo knows that two bosses to the SOUTH are responsible, and he wants you to FIND them and KILL them. To make it easier he suggests you kill 4 COPS and put on their UNIFORMS. That way, in disguise, you can get close enough to kill the two LEADERS. \"I want you to go to the POLICE STATION and kill the four BAD COPS I've pointed out! Do it NOW!\" Vincenzo says, as you're about to leave.",
+    "zh": "看來有人殺了三名政客，還把命案栽到曼加諾家族頭上。文森佐知道是南邊兩個老大幹的，要你找到他們，取他們的命。為了讓事情好辦一點，他提議幹掉四個警察，換上他們的制服。這樣喬裝過後，就能靠近那兩個老大動手。「到警察局去，幹掉我指給你看的那四個黑警！現在就去！」你臨走前，文森佐這麼交代。"
+  },
+  {
+    "source": "It's a beautiful morning! You've had a good night sleep and you’re ready for another day in Paradise City.",
+    "zh": "真是個美好的早晨！一夜好眠，你已準備好迎接天堂市嶄新的一天。"
+  },
+  {
+    "source": "Leonid is dead! This was your first real FIGHT with the Russian Mafia, and you have the feeling it won't be the LAST. As you look down on Leonid's body LYING in a pool of BLOOD, you think about how quickly LIFE can change. The safehouse smells of DEATH, and you decide to leave immediately...",
+    "zh": "列昂尼德死了！這是你第一次真正跟俄羅斯黑手黨交手，而你有種預感，這不會是最後一次。你低頭望著倒臥血泊的列昂尼德，感嘆人生竟能在轉眼間變了樣。據點裡瀰漫著死亡的氣味，你決定立刻離開……"
+  },
+  {
+    "source": "Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \\nThere are six SAFEHOUSES in this area.",
+    "zh": "小義大利是個寧靜的街區，狹窄的街道兩旁開著各式店家，有珠寶店、釀酒廠、修車廠，也有賣上等食材的店鋪。想穿梭在這些古樸的小巷裡，最好走路或開小車。\\n本區有六處據點。"
+  },
+  {
+    "source": "ONE DOWN...",
+    "zh": "解決一個了……"
+  },
+  {
+    "source": "ONLY ROMANO REMAINS...",
+    "zh": "只剩羅馬諾了……"
+  },
+  {
+    "source": "REUNION.",
+    "zh": "重逢"
+  },
+  {
+    "source": "Right on! You da man! You can definitely COUNT on my Super Bouncers in the future!",
+    "zh": "漂亮！兄弟，真有你的！以後只管找我的超級保鑣幫忙！"
+  },
+  {
+    "source": "Romano is dead. But BEFORE he died he told you that Vincenzo was responsible for Chico's death. Apparently Chico and Vincenzo were doing business together and things went well. Actually so well that Vincenzo decided to have Chico killed so he didn't have to SHARE the profits. He made it look like your brothers COMMITED THE MURDER by using their guns and bribing civilians to be witnesses against them. Your brothers have died in vain. Nothing makes sense anymore. Except that Vincenzo must die. SLOWLY, PAINFULLY and IMMEDIATELY!",
+    "zh": "羅馬諾死了。但在斷氣之前，他告訴你，害死奇科的是文森佐。原來奇科跟文森佐合夥做生意，賺了不少錢。就是賺得太多了，文森佐捨不得跟人分，才找人殺了奇科。他拿你兄弟們的槍犯案，又收買民眾出面指認他們，讓人以為凶手是他們。你的兄弟們全都白死了。一切再也說不通，只剩一件事再清楚不過：文森佐必須死。你現在就要他嚐盡痛苦，慢慢死去！"
+  },
+  {
+    "source": "SUPREME YAKUZA BOSS - TAKAMORI KOWATZUZAKI",
+    "zh": "日本黑幫總頭目－高森・科瓦茲扎基"
+  },
+  {
+    "source": "Sakurai is dead! You search his safehouse a FIND a note to a CHINESE boss living to the South. The note reads: \"Honorable Kong Sheng! I am most grateful for your help surrounding the ITALIAN DOG'S safehouse! After he is dead I suggest you kill THE REST of his shameless family and BURN his safehouse to the ground. Then we will be rulers of the NORTH again my honorable FRIEND!\" You leave the safehouse and head home. You know you'll need more muscle in order to kill KONG SHENG and his family. The Chinese are powerful opponents. You've heard they have some kind of super-women with machine guns. Black Widows they call them... As you look out the window you see Sakurai's TRUCK parked outside. \"We've got a RIDE home boys\" you say as you head out the door.",
+    "zh": "櫻井死了！你搜索他的據點，找到一封寫給南邊華人幫老大的信：「尊敬的孔勝，感謝你出手相助，包圍那條義大利狗的據點！等他一死，我建議你把他那不要臉的一家子殺光，再把據點燒個精光。如此一來，我敬重的朋友，北區就又是我們的天下了！」你離開據點，準備回家。你知道，要解決孔勝跟他的家族，還得多找些人手。華人幫不好惹，聽說他們手下有一群拿機槍的女強人，叫什麼黑寡婦……你往窗外一瞧，櫻井的卡車就停在外面。「兄弟們，這下有車回家了。」你說著便往門外走去。"
+  },
+  {
+    "source": "Shalom! Do you feel fit for a little challenge? If so I will give you three BUSINESSMEN. The businessmen must be kept alive long enough to earn $100,000! Place them INSIDE the businesses to enhance revenue and PROTECT them from the attacking forces!",
+    "zh": "願你平安！有興趣來個小挑戰嗎？我會給你三個商人，你得讓他們活到賺夠 $100,000！把他們派進店裡，生意收入就會增加。敵人來襲時，記得保護他們！"
+  },
+  {
+    "source": "Sonny is dead! GUILT overwhelms you and you feel sad and tired. As you search Sonny's belongings you find Romano's' ADDRESS. Apparently ROMANO has allied with the JAPANESE mafia and lives in the rich area at the seafront: The Casino Strip. You decide to leave this DEPRESSING part of town instantly and instead get a CONDO in the fancy part of town.",
+    "zh": "桑尼死了！罪惡感淹沒了你，你又悲傷又疲憊。你翻查桑尼的遺物，找到了羅馬諾的地址。看來羅馬諾跟日本黑幫結了盟，現在住在海濱的富人區：賭城大道。你決定立刻搬離這個令人鬱悶的地方，去高級地段找間公寓住。"
+  },
+  {
+    "source": "THE CHINESE CONNECTION.",
+    "zh": "華人幫的牽連"
+  },
+  {
+    "source": "THE MANGANO FAMILY NAME IS CLEARED!",
+    "zh": "曼加諾家族洗清冤屈！"
+  },
+  {
+    "source": "THE SMELL OF DEATH...",
+    "zh": "死亡的氣味……"
+  },
+  {
+    "source": "TIRED!",
+    "zh": "累壞了！"
+  },
+  {
+    "source": "The Asians are FORMIDABLE opponents! You've never fought them before and feel lucky to be alive after this first encounter. Dempsky suggests that since you're on a ROLL, you should also fight off the two Japanese warlords to the NORTH to take control of the very PROFITABLE business activities they manage.",
+    "zh": "這些亞洲幫派真不好對付！你從沒跟他們打過，頭一回交手就覺得自己能活下來實在走運。登普斯基建議你乘勝追擊，把北方的兩個日本黑幫頭目也趕走，接手他們那些油水豐厚的生意。"
+  },
+  {
+    "source": "The Japanese WARLORD is dead! You would have thought Vincenzo would be glad to be free, but he seems BITTER and doesn't talk much. You guess he's tired from being locked up for so long and decide to BRING HIM BACK to the safehouse right away. Just as you're about to leave, one of Dempsky's boys appears and tells you that most of Sakurai's men have prepared an AMBUSH near your safehouse. This will be a PERFECT time to conquer Sakurai's safehouse and take him out on the way home.",
+    "zh": "日本黑幫頭目死了！你原以為重獲自由，文森佐應該很高興，他卻一臉怨氣，也不太說話。你猜他是關太久累壞了，決定馬上帶他回據點。正要走時，登普斯基的一個手下跑來告訴你，櫻井的大半人馬已在你的據點附近設下埋伏。這正是拿下櫻井據點的好機會，回家途中還能順道把他除掉。"
+  },
+  {
+    "source": "The smell of SMOKE and blood crawls up your nostrils like a drunken snake as you gaze upon the dead boss lying before your FEET. You decide to leave and get BACK to Vincenzo, when one of his SNITCHES walks into the safehouse with a note from your UNCLE. It says: \"Kiddo! If you get this message it means you're still ALIVE! Good job! I need you to PICK UP a package on your way home. It's important so don't SCREW up! I'll see you in the safehouse, Mangano!\"",
+    "zh": "你望著倒斃腳邊的老大，煙硝和血腥味像條醉蛇，蜿蜒鑽進鼻孔。你正打算回去找文森佐，他的一個線人就走進據點，遞來叔叔的字條。上頭寫著：「小子！能看到這張字條，就是你還活著！幹得好！回來的路上幫我取個包裹。這事很重要，別搞砸了！據點見。曼加諾」"
+  },
+  {
+    "source": "The story ends here. All you have left are MEMORIES of people you once loved. They're gone forever. As you walk down the street, you gaze up into a black sky covered in sequins. The stillness is broken by the distant sound of gunfire and squealing tires. Somewhere in Paradise City there's a fight going on. You load your guns and start running.",
+    "zh": "故事就到這裡。你所愛過的人都已永遠離去，留給你的只有回憶。你走在街上，仰望黑夜，滿天星星像撒落的亮片。遠處傳來槍響和刺耳的輪胎聲，劃破了寂靜。天堂市的某個角落，又有人交上了手。你給槍上了膛，拔腿就跑。"
+  },
+  {
+    "source": "Two of Vincenzo's Streetgirls have mysteriously DISAPPEARED. They were supposed to deliver some goods in the south end of town, but no one's heard from them since last night. Rumor has it they were killed by a LOCAL BOSS. So, Vincenzo wants you to start investigating the southwest part of the area, where the VAGNI FAMILY has a safehouse. \"Kill that bastard if you see him!\" he said and slammed his fists onto the table. \"And don't do ANYTHING ELSE but that!\"",
+    "zh": "文森佐手下兩個街頭女郎離奇失蹤了。她們原本要到城南送貨，但從昨晚起就音訊全無。傳言是當地一個老大殺了她們。文森佐要你從西南區查起，瓦尼家族在那裡有個據點。「要是碰到那個王八蛋，就給我宰了他！」他雙拳往桌上一砸，又丟下一句：「除此之外，什麼都別做！」"
+  },
+  {
+    "source": "VINCENZO IS GONE!",
+    "zh": "文森佐不見了！"
+  },
+  {
+    "source": "Very Good Bambino! This car will make me LOOK nice and stylish! I have spoken to the THIEVES LEADER and they will help you from now on!",
+    "zh": "很好，孩子！開這輛車出門，我看起來肯定又帥又有派頭！我跟小偷的頭兒談好了，以後他們都會幫你！"
+  },
+  {
+    "source": "Very Good Boss! You have EARNED my respect and I will offer you my Black Widows in the future. Good luck!",
+    "zh": "很好，老大！我服了你！今後我的黑寡婦任你調用。祝你好運！"
+  },
+  {
+    "source": "Very good! You have earned the HELP of my Snipers in the future! Good luck comrade!",
+    "zh": "很好！憑你的本事，以後我的狙擊手一定幫忙！祝你好運，同志！"
+  },
+  {
+    "source": "Vincenzo is very PLEASED with the way the MORRICONE PROBLEM was handled and especially satisfied with the new Safehouse. Just before you went to sleep last night, he handed you the KEYS to an OLD RUNABOUT he bought when he first came to Paradise City. The car’s been repaired at the GARAGE and ready to roll again.  Go get her right away and COME BACK to Vincenzo. Drive safely!",
+    "zh": "文森佐很滿意你處理莫里康內這件事的手法，尤其喜歡那個新據點。昨晚你臨睡前，他給了你一串鑰匙，那是他剛到天堂市時買的老代步車。車子已經在修車廠修好了，又可以上路了。快去把車開回來找文森佐。路上小心！"
+  },
+  {
+    "source": "Vincenzo is very PLEASED with your success. You've cleared his name by killing the two bosses BEHIND the setup, and Vincenzo can now explain to O'Hara that the Mangano family is INNOCENT in this scenario. You sleep well that night DREAMING of you and your brothers listening to old ITALIAN STORIES by the FIREPLACE in your grandparent's cottage.",
+    "zh": "這回事情辦成了，文森佐很高興。你幹掉了設局的兩個老大，洗清了他的嫌疑，現在他可以向歐哈拉說明，曼加諾家族與這件案子無關。那晚你睡得很安穩。夢裡，你和兄弟們圍坐在爺爺奶奶家小屋的壁爐旁，聽著義大利的古老故事。"
+  },
+  {
+    "source": "Vincenzo the man behind ALL your miseries is still very much alive and is WAITING for you with his allies. There are no Yakuza left, but the Chinese are still going strong with the help of Vincenzo. They must all die to HONOR your wife and your brothers. You decide to end it all now! There is nothing left to lose…",
+    "zh": "文森佐害你受盡折磨，如今卻還活得好好的，正和盟友一起等著你。日本黑幫已經沒人了，但華人幫有文森佐撐腰，勢力依然不小。為了告慰妻子和兄弟們的在天之靈，他們全都得死。你決定現在就做個了斷！你已經沒什麼好失去的了……"
+  },
+  {
+    "source": "WITH A LITTLE LUCK...",
+    "zh": "運氣好的話……"
+  },
+  {
+    "source": "Waddup’ Brutha? I got a little challenge for ya’!  If you can kill FOUR BOSSES before time runs out, I’ll offer you my fine BODYGUARDS in the future! Come to think of it, I’ll let a couple of them help you right now!",
+    "zh": "兄弟，最近怎樣？有個小挑戰給你！你只要在時間內幹掉四個老大，以後我手下那些一流護衛就任你調用！我看這樣吧，現在就撥兩個過去幫你！"
+  },
+  {
+    "source": "Yo Brutha! I heard a lot ‘bout you! If you’s HALF as TOUGH as they say you is you won’t have any trouble completin’ this little CHALLENGE! Get through the city without getting killed by my SUPER BOUNCERS. Then I’ll help you in the future by providing Super Bouncers to your family! Good luck brutha!",
+    "zh": "嘿，兄弟！你的事我聽多了！你只要有傳聞中一半厲害，這點小挑戰就難不倒你！想辦法穿過這座城，別死在我的超級保鑣手上。你要是辦得到，以後我就派超級保鑣幫你的家族！祝你好運，兄弟！"
+  },
+  {
+    "source": "You take the package and decide to go straight back to the safehouse. You're tired and worn and you're looking forward to hot RAVIOLI and nice chianti, just sitting in the RESTAURANT talking to the guys -- listening to Italian CLASSICS.",
+    "zh": "你拿好包裹，決定直接回據點去。你早已筋疲力盡，只想坐在餐廳裡，吃盤熱騰騰的義大利餃，喝杯上好的奇揚地紅酒，跟弟兄們聊聊天，聽幾首義大利老歌。"
+  },
+  {
+    "source": "You tell Vincenzo that BOTH bosses are dead, and he seems pleased with your SUCCESS. He taps you on the shoulder, orders you to go get some Ravioli and get a good night's sleep. As your head hits the pillow and your eyes close, you see images of you, Chico, Angelo, Romano and Sonny as kids PLAYING on the beach in the sun. Those voices from the PAST become fainter and fainter until you nod off.",
+    "zh": "你告訴文森佐，兩個老大都死了，他似乎對你的表現很滿意。他拍拍你的肩，吩咐你去吃點義大利餃，再好好睡上一覺。頭一沾枕，你閉上眼，就看見小時候的自己和奇科、安傑洛、羅馬諾、桑尼在陽光下的海灘上嬉戲。往日的嬉鬧聲漸漸遠去，你也沉沉睡去。"
+  },
+  {
+    "source": "You've killed VENTURA BACCO, one of the bosses behind the setup! As you search his safehouse, you find several LETTERS from another local boss called Nichola Sabatini, who apparently had something to do with the cop killings. You fortunately also find $7,500 that you decide to keep as payment for hard labor. On one of the letters you find Nichola Sabatini's address and it appears he has a safehouse nearby.",
+    "zh": "你幹掉了文圖拉・巴科，他正是設局栽贓的老大之一！你在他的據點搜出好幾封信，寄信人是本地另一個老大尼可拉・薩巴蒂尼，看來他也跟殺警案脫不了關係。你還幸運地找到 $7,500，決定留下來當作辛苦費。其中一封信上寫著尼可拉・薩巴蒂尼的地址，看來他的據點就在附近。"
+  },
+  {
+    "source": "You've killed the cops and 4 of Vincenzo's men have put on the police UNIFORMS. Now it's time to head SOUTH and find the two bosses! Before you leave, Vincenzo hands you the keys to a POLICE CAR some of his guys stole yesterday. \"Don't park the car too CLOSE to their safehouse though or they might get SUSPICOUS!\" he says, tapping you on the shoulder. \"The wheels are parked just outside kiddo\".",
+    "zh": "你幹掉了那些警察，文森佐的四個手下也都換上了警察制服。該往南去找那兩個老大了！出發前，文森佐把一輛警車的鑰匙交給你，那是他手下昨天偷來的。「可別停得離他們的據點太近，免得他們起疑！」他拍拍你的肩。「小子，車就停在外頭。」"
+  },
+  {
+    "source": "Your wife was in the safehouse. Suddenly she fell to the ground and was having difficulty BREATHING. Her body began to shake uncontrollably and after 20 seconds... SHE DIED!!! Your world collapses as you see her beautiful hair, spread like a FLOWER on the cold floor and as you carry her into your bed, your TEARS fall on her lifeless face. You call the Doctor and within minutes he concludes that she's been POISONED! Filled with RAGE you search for Vincenzo but he is nowhere to be found. He was supposed to PROTECT her! Now she’s gone. Gone forever...",
+    "zh": "妻子當時就在據點裡。她突然倒地，喘不過氣來，身體也不住顫抖。二十秒後……她死了！她美麗的秀髮在冰冷的地板上散開，像一朵花。你看著她，只覺得整個世界都垮了。你把她抱到床上，淚水滴落在她毫無生氣的臉龐。你叫來醫生，不過幾分鐘，他就斷定她是中了毒！你滿腔怒火地找文森佐，卻到處都找不著他。他本該保護她的！可她已經走了，再也回不來了……"
+  },
+  {
+    "source": "You’ve decided to follow Dempskys advice and PREPARE to confront Eijiro Akimoto and Hitoshi Sakurai. Hitoshi Sakurai is notorious for his fighting SKILLS, and your heart pounds as you plan your attack. With a little luck, you could find CLUES about where to find Romano. As you ready for battle, the phone RINGS. It’s Akimoto calling you to tell you he’s holding Vincenzo HOSTAGE, and that he wants to see you to discuss ransom. You agree. Vincenzo is not dead! Akimoto orders you to come alone or Vincenzo will die. He also warns you that if you hurt his FRIEND and ALLY Sakurai Vincenzo will pay with his life! Akimoto lives to the EAST...",
+    "zh": "你決定聽登普斯基的話，準備對付秋元英二郎和櫻井仁。櫻井仁出了名的能打，你一邊盤算，一顆心也怦怦直跳。運氣好的話，也許能找到羅馬諾的線索。你正準備出發，電話響了。是秋元。他說文森佐在他手上，要跟你當面談贖金。你答應了。原來文森佐沒死！秋元命令你一個人來，否則文森佐就得死。他還警告你，櫻井既是他的朋友，也是他的盟友，你要是動櫻井一根寒毛，就要文森佐償命！秋元住在東邊……"
+  },
+  {
+    "source": "22 APPLES!",
+    "zh": "二十二顆蘋果！"
+  },
+  {
+    "source": "A BEAUTIFUL CHILD!",
+    "zh": "好漂亮的孩子！"
+  },
+  {
+    "source": "Alas! Angelo is dead! He died in your ARMS! Before his LAST BREATH he swore he didn't have Chico's blood on his hands. Before you got the chance to ask him why, he fled to AMERICA, he died. But he managed to tell you that Sonny lives in the POOR SUBURBS. With your heart full of sorrow, you decide there's nothing more to do at the Docks so you'll go to the suburbs to look for SONNY...",
+    "zh": "唉，安傑洛死了！他死在你的懷裡！臨終前，他發誓自己沒殺奇科。你還來不及問他為什麼要逃到美國，他就斷了氣。他只來得及告訴你，桑尼住在貧困的郊區。你滿心悲痛，心想碼頭區已經沒什麼可做的了，該去郊區找桑尼了……"
+  },
+  {
+    "source": "Igor contacts you and asks you to JOIN him in the fight against another Columbian boss living in a safehouse to the EAST. You agree since it’s getting more and more IMPERATIVE that you find some CLUES about your brother, and maybe getting close to the Columbians will provide you with just that. You pray for no BAZOOKA UNITS.",
+    "zh": "伊果聯絡你，想請你跟他一起對付另一個哥倫比亞幫老大，那人就住在東邊的據點。你答應了。追查兄弟的下落越來越緊迫，靠近哥倫比亞幫也許就能找到線索。你只祈禱這回別遇上火箭筒兵。"
+  },
+  {
+    "source": "It appears that some BOSS calling himself \"T-Gun\" is doin' BUSINESS in the northeast area. That PISSES me off! Let's teach him some LESSONS he won't forget! Here's a couple of grand you can use to recruit some muscle in the restaurant.",
+    "zh": "聽說有個自稱「T-Gun」的老大在東北區做起生意來了。真他媽讓人火大！咱們得給他個永生難忘的教訓！這裡有兩千塊，你拿去餐廳招幾個能打的。"
+  },
+  {
+    "source": "Just after you kill Tom Jones, his PHONE rings. It's Marlon Twins, one of the big bosses of the \"Black Brotherhood\" who lives in the southeast part of town. Because of your extremely convincing IMPRESSION of a middle aged black man and a very BAD connection, he thinks you're Jones and suggests you meet him in his safehouse to DISCUSS a business proposition. Something about SMUGGLING liquor. Another guy attending the meeting will be SONNY MANGANO!",
+    "zh": "你才剛幹掉湯姆・瓊斯，他的電話就響了。來電的是「黑人兄弟會」的頭目之一馬龍・崔恩斯，他住在城裡的東南方。你把中年黑人的口吻學得惟妙惟肖，加上線路實在很差，他當真以為你是瓊斯，約你到他的據點談筆生意，好像跟走私烈酒有關。還有一個人也會去：桑尼・曼加諾！"
+  },
+  {
+    "source": "NO FEAR!",
+    "zh": "沒什麼好怕的！"
+  },
+  {
+    "source": "Sonny ESCAPED! He looked TIRED and WORN out. Seeing Sonny again brought back memories. Being the \"wild child\", Sonny always got into trouble. You remember how he stole a barrel of apples, was caught and was forced to eat them all.  He ate 22 and was PARDONED with a stomachache to remind him of his crime. You realize he fled to the southwest, and decide you might as well get it over with right now.",
+    "zh": "桑尼逃了！他看起來疲憊又憔悴。這次重逢勾起不少回憶。桑尼從小就是個野孩子，老是惹禍。你還記得有一次他偷了整桶蘋果，當場被逮，人家罰他把蘋果全吃下去。他吃到第二十二顆，對方才饒了他，只留下肚子疼，提醒他自己幹過的好事。你發現他往西南方逃了，心想不如現在就去做個了斷。"
+  },
+  {
+    "source": "THE SUBURBS.",
+    "zh": "郊區"
+  },
+  {
+    "source": "They're all dead… You never thought you'd get SO MUCH BLOOD on your hands when you first came to Paradise City that beautiful morning so long ago. You figure it's time for a vacation, so you buy tickets to Palermo. As you leave the North American COAST, you feel FREE for the first time in a long while. It'll be good to see grandpa again. Only problem is, he'll be disappointed you still haven't found your brothers.",
+    "zh": "他們全死了……好久以前，你在那個美好的早晨初次踏上天堂市，哪裡想得到自己手上會沾這麼多血。你想是時候放個假了，便買了回巴勒摩的票。離開北美海岸時，你頭一回有了久違的自由感。能再見到爺爺真好。只不過，你還沒找到兄弟們，他一定會失望。"
+  },
+  {
+    "source": "Those bastards tried to kill your WIFE! After you search the bodies of the mercenaries, it's obvious that it's the other Columbian Boss, Consuelo Covos, who's responsible for this hideous act! Filled with hate and anger, you swear he will pay with his life, and that you'll write your wife's name in his blood.",
+    "zh": "那群王八蛋竟然想殺你妻子！你搜過傭兵的屍體，這下再清楚不過：指使他們幹這種卑劣勾當的，正是另一個哥倫比亞幫老大康蘇埃洛・科沃斯！你恨得怒火中燒，發誓要他拿命來還，還要用他的血寫下你妻子的名字。"
+  },
+  {
+    "source": "VACATION!",
+    "zh": "放假去！"
+  },
+  {
+    "source": "Vincenzo has decided that \"T Gun\" gotta DIE and he wants it done RIGHT NOW! \"He's got some pretty NASTY Bouncers and Henchmen, but they shouldn't be a problem for a BADASS like you. I'll tell BIG MAMMA to go with you! She's pretty tough with that SHOTGUN and she can HEAL your guys if they get hurt! Get the job done PRONTO!",
+    "zh": "文森佐鐵了心要「T-Gun」的命，而且現在就要！「他手下有幾個難纏的保鑣和打手，不過你這麼狠，對付他們應該沒問題。我會叫大媽跟你去！她那把霰彈槍可不好惹，弟兄要是受了傷，她還能幫忙治療！快去把事情辦了！」"
+  },
+  {
+    "source": "What a bloodbath! Xzavier Fernandéz is dead, but IGOR was killed too! Your relationship with the Russians was primarily based on your FRIENDSHIP with Igor. How will the Russians REACT to Igor's death? As you close your eyes that night, dark images haunt your NIGHTMARES about Vincenzo and Chico burning in the FLAMES of hell... crying for mercy. You wake up bathed in sweat!",
+    "zh": "好一場血戰！哈維爾・費南德茲死了，連伊果也喪了命！你跟俄羅斯幫的交情，靠的主要是你和伊果的友誼。如今他死了，俄羅斯幫會有什麼反應？當晚你一閉上眼，陰森的畫面便在惡夢裡糾纏不去：文森佐和奇科在地獄的烈火中燃燒……哭喊著求饒。你醒來時已渾身是汗！"
+  },
+  {
+    "source": "You killed both of the syndicate bosses and the note will surely CLEAR Vincenzo's name. You search Ventura's safehouse, and on his answering machine you hear an interesting MESSAGE from someone named \"El Torro\". The message confirms a meeting between Ventura and some some PRETTY BOY from Palermo. It could mean Angelo, who was always famous for his GOOD LOOKS. Unfortunately it doesn't say where the meeting takes place. \"El Torro\"... Could it be the COLUMBIANS? You decide to go back to Vincenzo.",
+    "zh": "你幹掉了兩個犯罪集團老大，那張字條一定能洗清文森佐的嫌疑。你搜索文圖拉的據點，在他的電話答錄機裡聽到一則耐人尋味的留言。自稱「公牛」的人來電確認，文圖拉要跟一個來自巴勒摩的俊小子碰面。那說不定就是安傑洛，他一向以長得俊出了名。可惜留言沒說在哪裡碰面。「公牛」（El Torro）……難道跟哥倫比亞幫有關？你決定回去找文森佐。"
+  },
+  {
+    "source": "You succeeded in killing one of the bosses that set Vincenzo up. It was Onesto's cousin, NICHOLA, who apparently killed the cops and FRAMED Vincenzo to AVENGE Onesto's death. And it seems he wasn't ALONE! You spot an envelope on Onesto's desk with his name on it. Inside the envelope you FIND $9000 and a note saying \"Thank you for a job well done on the cops,\" signed by someone with the initials V.B. You decide to CONTINUE your investigation and search the neighborhood before returning to Vincenzo. You also end up pocketing the $9000...",
+    "zh": "你幹掉了一個設局陷害文森佐的老大，原來是奧內斯托的堂兄弟尼可拉。看來殺警察、嫁禍文森佐，都是為了替奧內斯托報仇。而且他似乎還有同夥！你在奧內斯托的桌上看到一個寫著他名字的信封。裡頭有 $9000，還有張字條寫著：「警察的事辦得漂亮，多謝。」署名只有姓名縮寫「V.B.」。你決定在回去找文森佐之前，先在附近繼續查一查。那 $9000 嘛，最後還是進了你的口袋……"
+  },
+  {
+    "source": "You've been BLESSED with a strong and healthy child and as you gaze upon your offspring you're AMAZED at how fast kids grow up these days. You know that you have some TOUGH battles a head in your search for your brothers but lately you've had an ever bigger CONCERN. There are rumours that someone will try to kill your WIFE to prevent your family from growing. You decide to protect her with all your might and power...",
+    "zh": "老天賜給你一個健康壯實的孩子。望著自己的骨肉，你不禁驚嘆，現在的孩子真是轉眼就長大了。你知道，要找到兄弟們，前頭還有幾場硬仗要打，但最近有件事更讓你放心不下。外頭傳言，有人打算殺你妻子，不讓你的家族繼續壯大。你決心用盡一切力量保護她……"
+  },
+  {
+    "source": "You've eliminated two of the five bosses in the area. So far so good! In the SAFE of one of the bosses you find information about a handsome Italian NEWCOMER nicknamed \"Angel Face\". It must be Angelo! The note describes how Angelo has ALLIED with the Columbians and is living in his safehouse in the southeast part of town.",
+    "zh": "這一帶有五個老大，你已經除掉了兩個。目前一切順利！你在其中一個老大的保險箱裡找到一張字條，提到一個新來的義大利帥哥，綽號叫「天使臉孔」。一定是安傑洛！字條上說，安傑洛已經和哥倫比亞幫結盟，如今就住在城裡東南方自己的據點裡。"
+  },
+  {
+    "source": "You’ve been back home to visit grandpa on Sicily. He said a guy called AARON DEMPSKY could help you if you ever visited the CASINO STRIP. For now you look forward to getting back to The Docks but as you return you REALIZE that your family is almost WIPED out by the Columbians and the Russians and all that is left is one safehouse! Fortunately you hired three HENCHMEN and two BIG MAMAS back in Sicily and before you left Grandpa gave you a very special gift: A military vehicle! The car arrived yesterday, your soldiers are impatient and it's time to clean this neighborhood for good and RIGHT AWAY! And somewhere out there in the DARK Angelo is hiding...",
+    "zh": "你回西西里老家探望了爺爺。他說，哪天你去了賭城大道，一個叫亞倫・登普斯基的人能幫你的忙。眼下你只盼著回到碼頭區，沒想到回來才發現，你的家族已經被哥倫比亞幫和俄羅斯幫打得幾乎全滅，只剩一處據點！好在你從西西里雇了三個打手、兩個大媽，臨走前爺爺還送了你一份特別的禮物：一輛軍車！車子昨天運到了，你的手下也等得不耐煩，該立刻把這一帶徹底清乾淨了！而安傑洛，就躲在外頭某個黑暗的角落……"
+  },
+  {
+    "source": "Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \\nThere are four SAFEHOUSES in the area.",
+    "zh": "多年前，郊區曾經繁榮一時，如今卻已不復往日風光。街上除了四處流竄的成群罪犯，幾乎看不見人影。這裡最常見的生意是釀酒廠、當舖、修車廠和妓院。\\n本區有四處據點。"
+  },
+  {
+    "source": "Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \\nThere are three SAFEHOUSES in the area.",
+    "zh": "多年前，郊區曾經繁榮一時，如今卻已不復往日風光。街上除了四處流竄的成群罪犯，幾乎看不見人影。這裡最常見的生意是釀酒廠、當舖、修車廠和妓院。\\n本區有三處據點。"
+  },
+  {
+    "source": "Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \\nThere are two SAFEHOUSES in the area.",
+    "zh": "多年前，郊區曾經繁榮一時，如今卻已不復往日風光。街上除了四處流竄的成群罪犯，幾乎看不見人影。這裡最常見的生意是釀酒廠、當舖、修車廠和妓院。\\n本區有兩處據點。"
+  },
+  {
+    "source": "The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \\nThere are six SAFEHOUSES in the area.",
+    "zh": "軟弱膽小的人在港口待不下去，連警察都盡量避開這一帶。這裡的釀酒廠、倉庫、修車廠和當舖相隔老遠，要四處走動還真少不了一輛車。\\n本區有六處據點。"
+  },
+  {
+    "source": "Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \\nThere are four SAFEHOUSES in this area.",
+    "zh": "小義大利是個寧靜的街區，狹窄的街道兩旁開著各式店家，有珠寶店、釀酒廠、修車廠，也有賣上等食材的店鋪。想穿梭在這些古樸的小巷裡，最好走路或開小車。\\n本區有四處據點。"
+  },
+  {
+    "source": "The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \\nThere are eight SAFEHOUSES in the area.",
+    "zh": "賭城大道夜裡燈火通明，白天人聲鼎沸。從賭客、妓女到黑幫分子，什麼人都有。這裡雖然有警察，但誰知道哪些人賺的是正當錢？在這條大道上，你能大贏一筆，也能輸個精光。街上開著釀酒廠、珠寶店、妓院和高級時裝店。\\n本區有八處據點。"
+  },
+  {
+    "source": "The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \\nThere are six SAFEHOUSES in the area.",
+    "zh": "賭城大道夜裡燈火通明，白天人聲鼎沸。從賭客、妓女到黑幫分子，什麼人都有。這裡雖然有警察，但誰知道哪些人賺的是正當錢？在這條大道上，你能大贏一筆，也能輸個精光。街上開著釀酒廠、珠寶店、妓院和高級時裝店。\\n本區有六處據點。"
+  },
+  {
+    "source": "The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \\nThere are five SAFEHOUSES in the area.",
+    "zh": "軟弱膽小的人在港口待不下去，連警察都盡量避開這一帶。這裡的釀酒廠、倉庫、修車廠和當舖相隔老遠，要四處走動還真少不了一輛車。\\n本區有五處據點。"
+  },
+  {
+    "source": "The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \\nThere are four SAFEHOUSES in the area.",
+    "zh": "軟弱膽小的人在港口待不下去，連警察都盡量避開這一帶。這裡的釀酒廠、倉庫、修車廠和當舖相隔老遠，要四處走動還真少不了一輛車。\\n本區有四處據點。"
+  },
+  {
+    "source": "LITTLE ITALY - NORTH AREA",
+    "zh": "小義大利－北區"
+  },
+  {
+    "source": "Hello friend! Are you in the mood for a little challenge and a little BOOM-BOOM? I’ll give you one Bomber and two Henchmen, then you must blow six buildings up BEFORE time runs out? Do you feel lucky?",
+    "zh": "朋友，你好！有沒有興趣來點挑戰，聽幾聲轟隆巨響？我給你一個爆破手和兩個打手，你得在時間內炸掉六棟建築。你覺得自己運氣如何？"
+  },
+  {
+    "source": "The BAZOOKA UNIT comes from the COLUMBIAN MAFIA and is a LONG RANGED unit. He is equipped with an ARMY BAZOOKA that is lethal to anybody it impacts and can fight with his FISTS if he needs to take care of units in close range. \\n\\nHis main weakness is his SLOW MOVEMENT, which is compensated for by high-level ARMOR and HITPOINTS..",
+    "zh": "火箭筒兵來自哥倫比亞黑手黨，是遠程單位。他配備軍用火箭筒，誰挨上一發都有致命危險。對付近身的敵人時，他也能揮拳迎戰。\\n\\n他的主要弱點是移動緩慢，不過護甲厚、生命值高，足以彌補這項缺陷。"
+  },
+  {
+    "source": "The BLACK WIDOW comes from the CHINESE MAFIA and is equipped with two UZI machine guns. She can deliver a lot of LEAD in a very short time making her one of the DEADLIEST of the Super Units. She is FAST with excellent STAMINA. \\n\\nHer main weakness is a low amount of HITPOINTS.",
+    "zh": "黑寡婦來自華人黑幫，手持兩把烏茲衝鋒槍，轉眼間就能傾瀉大量子彈，是最致命的超級單位之一。她動作快，耐力也極佳。\\n\\n她的主要弱點是生命值低。"
+  },
+  {
+    "source": "The BOMBER comes from the RUSSIAN MAFIA and has the ability to BLOW UP houses. He's also a competent CLOSE COMBAT unit, throwing sticks of dynamite at his opponents.  He also uses explosives to OPEN DOORS. \\n\\nHis main weakness is his low amount of HITPOINTS.",
+    "zh": "爆破手來自俄羅斯黑手黨，能炸毀房屋。他也擅長近戰，會朝敵人投擲炸藥，還能用炸藥把門炸開。\\n\\n他的主要弱點是生命值低。"
+  },
+  {
+    "source": "The BUSINESS MAN comes from the JEWISH MAFIA. He's exceptional at earning money and will ENHANCE revenue in any store he enters.\\n\\nHis main weakness is SLOW MOVEMENT.",
+    "zh": "商人來自猶太黑手黨，賺錢的本事一流。他進駐哪家店，那家店的收入就會增加。\\n\\n他的主要弱點是移動緩慢。"
+  },
+  {
+    "source": "The SUPER BOUNCER comes from the BLACK FAMILY and is the ultimate CLOSE COMBAT unit. He can use FISTS and BASEBALL BATS, and STUNS opponents with his powerful strokes. \\n\\nHis main weakness is low STAMINA.",
+    "zh": "超級保鑣出身黑人家族，是首屈一指的近戰單位。他能用拳頭和球棒攻擊，強勁的重擊還能擊暈對手。\\n\\n他的主要弱點是耐力不足。"
+  },
+  {
+    "source": "The BODYGUARD comes from the BLACK FAMILY and has the ability to PROTECT anyone in the family. He is a MARKSMAN and is deadly in both close - and long range combat. \\n\\nHis main weakness is a low amount of ARMOR",
+    "zh": "護衛出身黑人家族，能保護家族中的任何人。他是個神射手，不論近戰或遠程交火，都有致命的身手。\\n\\n他的主要弱點是護甲薄弱。"
+  },
+  {
+    "source": "The SUPER NINJA comes from the YAKUZA and is a deadly CLOSE COMBAT unit. His STEALTH ABILITY often catches opponents off guard.  He uses KUNG FU as his primary attack and his secondary attack is with devastating blows from two DEADLY SWORDS. The Super Ninja is FAST and well CAMOUFLAGED by night.  \\n\\nHis only real weakness is a moderate amount of HITPOINTS.",
+    "zh": "超級忍者來自日本黑幫，是致命的近戰單位。他擅長潛行，經常讓對手措手不及。他的主要攻擊是拳腳功夫，另有雙劍重擊，威力驚人。超級忍者身手敏捷，尤其擅長在夜色中隱蔽身形。\\n\\n他唯一稱得上弱點的地方，是生命值只有中等水準。"
+  },
+  {
+    "source": "BIG MAMMA is a part of the SICILIAN MAFIA. She carries a SHOTGUN and can HEAL injured family members FOR FREE. \\n\\nHer main weakness is how SLOW she MOVES...",
+    "zh": "大媽是西西里黑手黨的一員。她手持霰彈槍，還能免費治療受傷的家族成員。\\n\\n她的主要弱點是移動緩慢……"
+  },
+  {
+    "source": "The SNIPER comes from the RUSSIAN MAFIA is the ultimate LONG RANGE combat unit. With his RIFLE he can take down enemies over long distances and be gone before anyone knows what hits them. \\n\\nHis main weakness is a LONG RELOAD TIME.",
+    "zh": "狙擊手來自俄羅斯黑手黨，是頂尖的遠程作戰單位。他能用步槍從遠處擊倒敵人，等人察覺出了什麼事，他早已不見蹤影。\\n\\n他的主要弱點是裝填時間長。"
+  },
+  {
+    "source": "The THIEF is a must for any mafia family. He steals CARS, RESOURCES and MONEY.  In close combat, his GAS GRENADES can STUN everyone within a 30 ft range. \\n\\nHis main weakness is low HITPOINTS.",
+    "zh": "小偷是每個黑手黨家族不可或缺的人手。他能偷車、偷資源，也能偷錢。近戰時，他的瓦斯手榴彈能讓三十英尺內的所有人暈眩。\\n\\n他的主要弱點是生命值低。"
+  },
+  {
+    "source": "If you want intelligence about opponents, the INFILTRATOR is your man. He can slit the throat of an opponent and take over the IDENTITY of that dead soldier. He then ENTERS the family as a spy and delivers INFORMATION about everything that family does, owns and plans. \\n\\nOnce inside a family he has no real weakness",
+    "zh": "想打聽對手的情報，找滲透者就對了。他能割斷對手的喉嚨，再冒用死者的身分混進敵對家族當間諜。那個家族做了什麼、手上有什麼、打算做什麼，他都能回報。\\n\\n一旦混進家族，他就沒有什麼明顯的弱點。"
+  },
+  {
+    "source": "The ASSASSIN comes from the JEWISH MAFIA and can stun opponents for long periods of time with his chemicals. He has the STEALTH ABILITY and can sneak up on enemies without being noticed. \\n\\nHis biggest weakness is his low amount of STAMINA.",
+    "zh": "刺客來自猶太黑手黨，能用藥劑讓對手長時間暈眩。他擅長潛行，能不動聲色地靠近敵人。\\n\\n他最大的弱點是耐力不足。"
+  },
+  {
+    "source": "Two more down! One to go. Angelo... Your KID BROTHER. You've always loved Angelo for his kind heart, and you wonder how you'll ever be able to look yourself in the mirror after the DEED is done. But Chico must be avenged! So says the CODE of \"Vendetta\".",
+    "zh": "又解決了兩個！只剩一個了。安傑洛……你的弟弟。他向來心地善良，你一直很疼他。你不知道下手之後，還怎麼面對鏡中的自己。可是奇科的仇非報不可！這就是「血仇」的規矩。"
+  }
+]

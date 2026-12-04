@@ -1,0 +1,312 @@
+[
+  {
+    "source": "Angelo",
+    "zh": "安傑洛"
+  },
+  {
+    "source": "Bazooka Unit",
+    "zh": "火箭筒兵"
+  },
+  {
+    "source": "Collector",
+    "zh": "收帳人"
+  },
+  {
+    "source": "Enforcer",
+    "zh": "執法打手"
+  },
+  {
+    "source": "Gunman",
+    "zh": "槍手"
+  },
+  {
+    "source": "Super Ninja",
+    "zh": "超級忍者"
+  },
+  {
+    "source": "Bouncer",
+    "zh": "看場保鑣"
+  },
+  {
+    "source": "Henchman",
+    "zh": "打手"
+  },
+  {
+    "source": "Mario",
+    "zh": "馬里奧"
+  },
+  {
+    "source": "Seductress",
+    "zh": "蛇蠍美人"
+  },
+  {
+    "source": "Store Manager",
+    "zh": "店長"
+  },
+  {
+    "source": "Favor",
+    "zh": "人情"
+  },
+  {
+    "source": "Lawyer",
+    "zh": "律師"
+  },
+  {
+    "source": "Dancer",
+    "zh": "舞者"
+  },
+  {
+    "source": "Streetgirl",
+    "zh": "街頭女郎"
+  },
+  {
+    "source": "Croupier",
+    "zh": "荷官"
+  },
+  {
+    "source": "Distiller",
+    "zh": "釀酒師"
+  },
+  {
+    "source": "Loanshark",
+    "zh": "地下錢莊老闆"
+  },
+  {
+    "source": "Spouse",
+    "zh": "配偶"
+  },
+  {
+    "source": "Fake Cop",
+    "zh": "假警察"
+  },
+  {
+    "source": "Super Bouncer",
+    "zh": "超級保鑣"
+  },
+  {
+    "source": "Vincenzo",
+    "zh": "文森佐"
+  },
+  {
+    "source": "Bodyguard",
+    "zh": "貼身保鑣"
+  },
+  {
+    "source": "Bomber",
+    "zh": "爆破手"
+  },
+  {
+    "source": "Businessman",
+    "zh": "商人"
+  },
+  {
+    "source": "Infiltrator",
+    "zh": "滲透者"
+  },
+  {
+    "source": "Ninja",
+    "zh": "忍者"
+  },
+  {
+    "source": "Romano",
+    "zh": "羅馬諾"
+  },
+  {
+    "source": "Sonny",
+    "zh": "桑尼"
+  },
+  {
+    "source": "Assassin",
+    "zh": "刺客"
+  },
+  {
+    "source": "Big Mamma",
+    "zh": "大媽"
+  },
+  {
+    "source": "Black Widow",
+    "zh": "黑寡婦"
+  },
+  {
+    "source": "Sniper",
+    "zh": "狙擊手"
+  },
+  {
+    "source": "Thief",
+    "zh": "小偷"
+  },
+  {
+    "source": "Assassins",
+    "zh": "刺客"
+  },
+  {
+    "source": "Bazooka Units",
+    "zh": "火箭筒兵"
+  },
+  {
+    "source": "Black Widows",
+    "zh": "黑寡婦"
+  },
+  {
+    "source": "Bodyguards",
+    "zh": "貼身保鑣"
+  },
+  {
+    "source": "Snipers",
+    "zh": "狙擊手"
+  },
+  {
+    "source": "Bombers",
+    "zh": "爆破手"
+  },
+  {
+    "source": "Super Bouncers",
+    "zh": "超級保鑣"
+  },
+  {
+    "source": "Super Ninjas",
+    "zh": "超級忍者"
+  },
+  {
+    "source": "Black Priest",
+    "zh": "黑人神父"
+  },
+  {
+    "source": "Boy Enforcer",
+    "zh": "少年打手"
+  },
+  {
+    "source": "CHIEFOFPOLICE",
+    "zh": "警察局長"
+  },
+  {
+    "source": "CIVILIAN_FEMALE",
+    "zh": "女性平民"
+  },
+  {
+    "source": "CIVILIAN_MALE",
+    "zh": "男性平民"
+  },
+  {
+    "source": "CONSTRUCTIONWORKER",
+    "zh": "建築工人"
+  },
+  {
+    "source": "FBI-Agent",
+    "zh": "聯邦調查局探員"
+  },
+  {
+    "source": "Girl",
+    "zh": "女孩"
+  },
+  {
+    "source": "Heavy Store Manager",
+    "zh": "壯碩店長"
+  },
+  {
+    "source": "Hoodlum",
+    "zh": "混混"
+  },
+  {
+    "source": "Hoodlum Leader",
+    "zh": "混混頭目"
+  },
+  {
+    "source": "Japanese Boss",
+    "zh": "日本幫老大"
+  },
+  {
+    "source": "Lawyer Boy",
+    "zh": "年輕律師"
+  },
+  {
+    "source": "Newspaper boy",
+    "zh": "送報童"
+  },
+  {
+    "source": "Priest",
+    "zh": "神父"
+  },
+  {
+    "source": "Prostitute",
+    "zh": "妓女"
+  },
+  {
+    "source": "Receptionist",
+    "zh": "接待員"
+  },
+  {
+    "source": "Streetcop",
+    "zh": "巡警"
+  },
+  {
+    "source": "Businessmans",
+    "zh": "商人",
+    "originalOverride": "Businessmen"
+  },
+  {
+    "source": "Thiefs",
+    "zh": "小偷",
+    "originalOverride": "Thieves"
+  },
+  {
+    "source": "Black Boss",
+    "zh": "黑人幫老大"
+  },
+  {
+    "source": "Chinese Boss",
+    "zh": "華人幫老大"
+  },
+  {
+    "source": "Columbian Boss",
+    "zh": "哥倫比亞幫老大"
+  },
+  {
+    "source": "Jewish Boss",
+    "zh": "猶太幫老大"
+  },
+  {
+    "source": "PROSPECT",
+    "zh": "準成員"
+  },
+  {
+    "source": "Russian Boss",
+    "zh": "俄羅斯幫老大"
+  },
+  {
+    "source": "Sicilian Boss",
+    "zh": "西西里幫老大"
+  },
+  {
+    "source": "ASSASSIN",
+    "zh": "刺客"
+  },
+  {
+    "source": "BAZOOKAUNIT",
+    "zh": "火箭筒兵"
+  },
+  {
+    "source": "BLACKBOSS",
+    "zh": "黑人幫老大"
+  },
+  {
+    "source": "BLACKPRIEST",
+    "zh": "黑人神父"
+  },
+  {
+    "source": "JAPANESEBOSS",
+    "zh": "日本幫老大"
+  },
+  {
+    "source": "SUPERBOUNCER",
+    "zh": "超級保鑣"
+  },
+  {
+    "source": "SUPERNINJA",
+    "zh": "超級忍者"
+  },
+  {
+    "source": "Big Mammas",
+    "zh": "大媽"
+  }
+]

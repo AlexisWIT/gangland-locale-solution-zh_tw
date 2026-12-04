@@ -1,0 +1,150 @@
+[
+  {
+    "source": "\"Russian Mob\"",
+    "zh": "「俄羅斯幫」"
+  },
+  {
+    "source": "I have heard you’re low on cash! You need a little financial support? I'll offer you a loan of $%1... With suitable interest.",
+    "zh": "聽說你手頭緊。要不要我幫你周轉一下？我可以借你 $%1……利息當然不能少。"
+  },
+  {
+    "source": "I want you to... Exterminate a little problem I've been having lately. Needless to say, you will be compensated for your trouble. Will $%1 be sufficient?",
+    "zh": "我要你替我……解決一個最近老是煩我的傢伙。當然不會叫你白忙一場。$%1 夠嗎？"
+  },
+  {
+    "source": "There is a big contract on a guy in the middle of the town that will pay $%1",
+    "zh": "有人出 $%1 懸賞市中心一個傢伙的人頭。"
+  },
+  {
+    "source": "You seem to have made me an offer you could not honor. You need to be taught a lesson!",
+    "zh": "你給我的條件，原來你根本辦不到。看來該讓你學點教訓了！"
+  },
+  {
+    "source": "$%1",
+    "zh": "$%1"
+  },
+  {
+    "source": "%1 %2 of %3",
+    "zh": "%3：%1 %2"
+  },
+  {
+    "source": "Blow up 1 building",
+    "zh": "炸毀一棟建築"
+  },
+  {
+    "source": "Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill him you will get $%1",
+    "zh": "嘿，義大利種馬！有個傢伙要你收拾。他賺得盆滿缽滿，我卻一毛都沒分到！真叫人火大。幹掉他，$%1 就是你的。"
+  },
+  {
+    "source": "Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill him you will get $%1 and %2 %3",
+    "zh": "嘿，義大利種馬！有個傢伙要你收拾。他生意做得風生水起，竟然沒我的份！幹掉他，我給你 $%1，外加 %2 %3。"
+  },
+  {
+    "source": "Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill the bastard I'll give you %1 %2",
+    "zh": "嘿，義大利種馬！有個傢伙要你收拾。他錢賺得不少，卻不肯分我一杯羹。氣死我了！幹掉那混蛋，我給你 %1 %2。"
+  },
+  {
+    "source": "1 %2 and $%3",
+    "zh": "1 個%2，外加 $%3"
+  },
+  {
+    "source": "A. Callas",
+    "zh": "A. Callas"
+  },
+  {
+    "source": "A. Minkowski",
+    "zh": "A. Minkowski"
+  },
+  {
+    "source": "F. Xiao",
+    "zh": "F. Xiao"
+  },
+  {
+    "source": "G. King",
+    "zh": "G. King"
+  },
+  {
+    "source": "I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %2 worthy OPPONENTS and I'll will pay you $%1 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?",
+    "zh": "都說西西里人有種，我偏要親眼見識。幹掉 %2 個像樣的對手，事成我給你 $%1。巡警、混混、敵對家族的人都算。曼加諾，敢不敢接？"
+  },
+  {
+    "source": "I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %3 worthy OPPONENTS and I'll will pay you %1 %2 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?",
+    "zh": "都說西西里人有種，我偏要親眼見識。幹掉 %3 個像樣的對手，事成我給你 %1 %2。巡警、混混、敵對家族的人都算。曼加諾，敢不敢接？"
+  },
+  {
+    "source": "I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %4 worthy OPPONENTS and I'll will pay you $%1 and %2 %3 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?",
+    "zh": "都說西西里人有種，我偏要親眼見識。幹掉 %4 個像樣的對手，事成我給你 $%1，外加 %2 %3。巡警、混混、敵對家族的人都算。曼加諾，敢不敢接？"
+  },
+  {
+    "source": "R. Fantino",
+    "zh": "R. Fantino"
+  },
+  {
+    "source": "R. Teshigahara",
+    "zh": "R. Teshigahara"
+  },
+  {
+    "source": "V. Schwarzchild",
+    "zh": "V. Schwarzchild"
+  },
+  {
+    "source": "It’s time to pay the $%1 you owe me my friend.",
+    "zh": "朋友，你欠我的 $%1 該還了。"
+  },
+  {
+    "source": "1 %1 and $%2",
+    "zh": "1 個%1，外加 $%2"
+  },
+  {
+    "source": "Blow up %1 buildings",
+    "zh": "炸毀 %1 棟建築"
+  },
+  {
+    "source": "Hello Italian Stallion! We're in need of extra %3! We will give you $%1 for %2 %4 of %3! Naturally you'll have TIME to deliver.",
+    "zh": "嘿，義大利種馬！我們還缺%3。送來 %2 %4的%3，我們就付你 $%1！當然會給你時間交貨。"
+  },
+  {
+    "source": "Hello Italian Stallion! We're in need of extra %4! We will give you %1 %2 for %3 %5 of %4! Naturally you'll have TIME to deliver.",
+    "zh": "嘿，義大利種馬！我們還缺%4。拿 %3 %5的%4來，我們就給你 %1 %2！當然會給你時間交貨。"
+  },
+  {
+    "source": "Hello Italian Stallion! We're in need of extra %5! We will give you $%1 and %2 %3 for %4 %6 of %5! Naturally you'll have TIME to deliver.",
+    "zh": "嘿，義大利種馬！我們還缺%5。送來 %4 %6的%5，我們付你 $%1，外加 %2 %3！當然會給你時間交貨。"
+  },
+  {
+    "source": "Hello friend! Are you interested in WHEELS? If you pay RIGHT NOW we can offer you a vehicle for a great price.\\n\\nRecieve:\\n%1\\n\\nPrice:\\n%2",
+    "zh": "嗨，朋友！想弄輛車嗎？現在付現，我們算你便宜！\\n\\n你會得到：\\n%1\\n\\n價格：\\n%2"
+  },
+  {
+    "source": "Hello friend! If you can pay RIGHT NOW we can offer a prime %1 for a nice price.\\n\\nRecieve:\\n%2 %3\\n\\nPrice:\\n%4",
+    "zh": "嗨，朋友！現在付現，就能用好價錢買到上等的%1。\\n\\n你會得到：\\n%2 %3\\n\\n價格：\\n%4"
+  },
+  {
+    "source": "Hello friend! If you can pay RIGHT NOW we can offer prime %1 for a nice price.\\n\\nRecieve:\\n%2 %3\\n\\nPrice:\\n%4",
+    "zh": "嗨，朋友！現在付現，我們就算你便宜。這%1可是上等貨。\\n\\n你會得到：\\n%2 %3\\n\\n價格：\\n%4"
+  },
+  {
+    "source": "Hello my Italian friend! Are you up for some MAJOR league action!? If you have the balls I will pay you to make a big BANG for me. If you have the balls I'll give you a BOMBER right now!\\n\\nTask: %1\\n\\nReward: %2",
+    "zh": "嗨，我的義大利朋友！想不想幹一票大的？你要是夠膽，我就出錢請你替我鬧個轟轟烈烈。敢接的話，我現在就派個爆破手給你！\\n\\n任務：%1\\n\\n報酬：%2"
+  },
+  {
+    "source": "Psst! I heard that someone was paid to blow up one of your %1s! Remember you didn't hear it from me!",
+    "zh": "噓！聽說有人出錢要炸掉你的一間%1。記住，這話可不是我說的！"
+  },
+  {
+    "source": "Hello Italian Stallion! We're in need of extra %3! We will give you $%1 for %2 extra gallons! Do we have a deal!?",
+    "zh": "嘿，義大利種馬！我們還缺%3。再送 %2 加侖來，$%1 就歸你。成交嗎？"
+  },
+  {
+    "source": "Hello Italian Stallion! We're in need of extra %5! We will give you $%1 and %2 %3 for %4 extra gallons! Do we have a deal!?",
+    "zh": "嘿，義大利種馬！我們還缺%5。再送 %4 加侖來，我們就付你 $%1，外加 %2 %3。成交嗎？"
+  },
+  {
+    "source": "Rat",
+    "zh": "告密者"
+  },
+  {
+    "source": "Are you trying to provoke me!? I thought we had a deal! Only dollars will help me forget your little mistake. If you don't pay the $%1 I swear you will pay with something more valuable!",
+    "zh": "你是存心惹我嗎？我們不是談好了？想讓我忘掉你捅的婁子，只有鈔票管用。你要是不付這 $%1，我保證你付出的代價絕不只這點錢！"
+  }
+]

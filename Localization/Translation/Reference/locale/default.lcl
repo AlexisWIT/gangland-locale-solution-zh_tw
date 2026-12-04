@@ -1,0 +1,10948 @@
+npcbossdialog
+Are you STUPID!? I told you once what to do! EXTORT the freakin' Arms Dealer!
+
+
+npcbossdialog
+Did I tell you to make your own decisions?! Did I!? Kill him guys!
+
+
+npcbossdialog
+GOOD job kiddo! That SONNUVABITCH won't be talking to ANYONE ANYMORE!
+
+
+npcbossdialog
+GOOD job kiddo! Those SONNUVABITCHES won't be talking to ANYONE ANYMORE!
+
+
+npcbossdialog
+Good job kiddo! That'll teach Jimmy!
+
+
+npcbossdialog
+Good work Kiddo! I'm very PROUD of you. Come BACK when you're ready to do some MORE work!
+
+
+npcbossdialog
+He has ratted to the police you fool. Die you stupid punk!
+
+
+npcbossdialog
+I've got an EASY little job for ya kiddo. It seems someone has been COMPLAINING to the police about my ways of doing business. This really PISSES me off since I regard myself a very REASONABLE man. Find this individual and make sure that SILENCE will be all that is left!
+
+
+npcbossdialog
+Kill the bastard now! And don't come back before it's done!
+
+
+npcbossdialog
+Take over the damn RESTAURANT!
+
+
+npcbossdialog
+Very GOOD! It seems you've got what it takes! Come BACK when you're ready for another task.
+
+
+internationaldialog
+"Russian Mob"
+
+
+internationaldialog
+I have heard you’re low on cash! You need a little financial support? I'll offer you a loan of $%1... With suitable interest.
+
+
+onscreenmessage
+%s gained a level
+
+
+onscreenmessage
+%s gets new %s highscore!
+
+
+onscreenmessage
+%s has reached Business level %d!
+
+
+onscreenmessage
+%s has reached Combat level %d!
+
+
+onscreenmessage
+%s has reached Leadership level %d!
+
+
+onscreenmessage
+A BIGMAMMA HAS JOINED YOUR GROUP!
+
+
+onscreenmessage
+Mario has reached maximum XP for this level!
+
+
+onscreenmessage
+Press ESC to see hints and objectives
+
+
+onscreenmessage
+TASK COMPLETED!
+
+
+onscreenmessage
+TONY HAS JOINED YOUR GROUP!
+
+
+ingametalk
+We're low on cash!
+
+
+onscreenmessage
+YOU'VE GOT $%1
+
+
+onscreenmessage
+YOU'VE GOT $%1 AND %2 XP
+
+
+onscreenmessage
+YOU'VE GOT $%1 TO FULFILL YOUR TASK!
+
+
+onscreenmessage
+YOU'VE GOT $%1!
+
+
+onscreenmessage
+YOU'VE GOT A HANDGUN!
+
+
+onscreenmessage
+YOU'VE GOT A SEMIAUTOMATIC HANDGUN!
+
+
+onscreenmessage
+YOU'VE GOT A WIFE!
+
+
+onscreenmessage
+You found $ %d!
+
+
+onscreenmessage
+You need a leader in office to answer the phone!
+
+
+onscreenmessage
+You're engaged! Get married at the church!
+
+
+onscreenmessage
+You've lost a %s!
+
+
+onscreenmessage
+You've lost your main safehouse!
+
+
+onscreenmessage
+You've performed a civilians favor!
+
+
+ressourcetype
+Antiques
+
+
+helptext
+Attack
+
+
+helptext
+Bribe
+
+
+helptext
+Buy weapons
+
+
+helptext
+Collect money
+
+
+helptext
+Empty Seat
+
+
+helptext
+Engage
+
+
+helptext
+Enter vehicle
+
+
+helptext
+Exit Vehicle
+
+
+ressourcetype
+Explosive Bullets
+
+
+helptext
+Fortify
+
+
+helptext
+Heal
+
+
+helptext
+Hire %s - Cost: $%d
+
+
+helptext
+Impersonate
+
+
+helptext
+In office
+
+
+ressourcetype
+Liquor
+
+
+helptext
+Marry
+
+
+helptext
+Mate
+
+
+helptext
+Money
+
+
+ressourcetype
+Normal Bullets
+
+
+helptext
+Out of range to talk
+
+
+helptext
+Pick up crate
+
+
+helptext
+Steal
+
+
+helptext
+Steal vehicle
+
+
+ressourcetype
+Stolen Goods
+
+
+helptext
+Talk
+
+
+missionshortdescription
+Talk to Vincenzo
+
+
+helptext
+[F1] All leave vehicle
+
+
+helptext
+[F1] Lock door
+
+
+helptext
+[F1] Unlock door
+
+
+helptext
+[F1] Use medic-kit
+
+
+helptext
+[F2] Go to the mattresses
+
+
+helptext
+[F2] Reload
+
+
+helptext
+[F3] Change All to Crouch
+
+
+helptext
+[F3] Change to Crouch
+
+
+helptext
+[F3] Change to Stand up
+
+
+helptext
+[F3] Put out contract
+
+
+helptext
+[F4] Change to primary attack
+
+
+helptext
+[F4] Change to secondary attack
+
+
+helptext
+[F4] Toggle auto-attack
+
+
+helptext
+[F4] Toggle whether liquor is used or not in the speak-easy
+
+
+charactertype
+Angelo
+
+
+charactertype
+Bazooka Unit
+
+
+charactertype
+Collector
+
+
+charactertype
+Enforcer
+
+
+charactertype
+Gunman
+
+
+ressourcetype
+Super Bouncer
+
+
+charactertype
+Super Ninja
+
+
+preplayui
+1/2
+
+
+preplayui
+1/4
+
+
+preplayui
+16 BIT
+
+
+preplayui
+32 BIT
+
+
+preplayui
+APPLY
+
+
+preplayui
+Abort
+
+
+preplayui
+Accelerate
+
+
+preplayui
+Announcing game ONLINE and on LAN...
+
+
+preplayui
+Announcing game on LAN...
+
+
+preplayui
+Area:
+
+
+preplayui
+As the eldest of the brothers Romano was the natural leader when the brothers were children. He is an exceptional businessman and is someone people like to follow. His combat skills are excellent but his physical condition isn’t the best.
+
+
+preplayui
+BRIGHTNESS
+
+
+preplayui
+BUSINESS
+
+
+preplayui
+Bad Leadership
+
+
+preplayui
+Best Weapon:
+
+
+preplayui
+Border Scroll Speed
+
+
+preplayui
+Boss Kills
+
+
+charactertype
+Bouncer
+
+
+preplayui
+Brake / Reverse
+
+
+preplayui
+CANCEL
+
+
+helptext
+CASH
+
+
+preplayui
+COLOR DEPTH
+
+
+preplayui
+COMBAT
+
+
+preplayui
+COMPLETED
+
+
+preplayui
+COMPLETED!
+
+
+preplayui
+CREATE GAME
+
+
+preplayui
+Challenges:
+
+
+preplayui
+Character Control
+
+
+preplayui
+Civilians Killed
+
+
+preplayui
+Computer
+
+
+preplayui
+Conquests:
+
+
+preplayui
+Context Buttons
+
+
+preplayui
+Crouch/Stand
+
+
+preplayui
+DEFAULT
+
+
+preplayui
+DEFAULT KEYS
+
+
+preplayui
+DIRECT3D
+
+
+preplayui
+DISCARD
+
+
+preplayui
+DISPLAY
+
+
+preplayui
+Define Selection Group
+
+
+preplayui
+Delete Profile
+
+
+preplayui
+Discard changes?
+
+
+preplayui
+Drag Speed
+
+
+preplayui
+EASY CAMPAIGN
+
+
+preplayui
+Effects Volume
+
+
+preplayui
+Enemy Kills
+
+
+preplayui
+FULL
+
+
+preplayui
+Families:
+
+
+preplayui
+First To Die
+
+
+preplayui
+Fixed Keys
+
+
+preplayui
+Force Attack
+
+
+preplayui
+Force Select
+
+
+preplayui
+GAMES
+
+
+preplayui
+GAMMA CORRECTION
+
+
+preplayui
+GENERAL
+
+
+preplayui
+GRAPHICS
+
+
+preplayui
+General Control
+
+
+preplayui
+HALL OF SHAME
+
+
+preplayui
+HARD CAMPAIGN
+
+
+preplayui
+HIGH
+
+
+charactertype
+Henchman
+
+
+preplayui
+Initializing Network...
+
+
+preplayui
+Invert
+
+
+preplayui
+Invert Drag
+
+
+preplayui
+Invert Rotation
+
+
+preplayui
+Invert X
+
+
+preplayui
+Invert Y
+
+
+preplayui
+JOIN
+
+
+preplayui
+JOIN GAME
+
+
+preplayui
+KEYBOARD
+
+
+preplayui
+KILLS
+
+
+preplayui
+KILLS'N'SKILLS
+
+
+preplayui
+Keybindings for profile
+
+
+preplayui
+Killed By Vincenzo
+
+
+preplayui
+LAN
+
+
+preplayui
+LIGHTPOSTS
+
+
+preplayui
+LOW
+
+
+preplayui
+Leadership
+
+
+preplayui
+Loading data...
+
+
+preplayui
+Low Accuracy
+
+
+preplayui
+Low Hitpoints
+
+
+preplayui
+Low Stamina
+
+
+preplayui
+MAP NAME
+
+
+preplayui
+MEDIUM
+
+
+preplayui
+MIRRORS
+
+
+preplayui
+MOST
+
+
+preplayui
+MOUSE
+
+
+preplayui
+MULTIPLAYER
+
+
+charactertype
+Mario
+
+
+preplayui
+Mario is the second eldest of the brothers and by far the most righteous. He’s a driven businessman and is known for his authoritative presence.  He is not the best fighter of the four but he does know how to use a gun if necessary.
+
+
+preplayui
+Master Volume
+
+
+preplayui
+Master Volume Down
+
+
+preplayui
+Master Volume Up
+
+
+preplayui
+Move Camera
+
+
+preplayui
+Music Volume
+
+
+preplayui
+NAME
+
+
+preplayui
+NEW
+
+
+preplayui
+NO
+
+
+preplayui
+NONE
+
+
+preplayui
+NORMAL CAMPAIGN
+
+
+preplayui
+NOT COMPLETED!
+
+
+preplayui
+Name:
+
+
+preplayui
+OFF
+
+
+preplayui
+ON
+
+
+preplayui
+ONLINE
+
+
+preplayui
+OPENGL
+
+
+preplayui
+OPTIONS
+
+
+preplayui
+OVERALL DETAIL LEVEL
+
+
+preplayui
+Open
+
+
+preplayui
+P/W
+
+
+preplayui
+PARTICLE EFFECTS
+
+
+preplayui
+PING
+
+
+preplayui
+PLAY
+
+
+preplayui
+PLAYERS
+
+
+preplayui
+PROFILE
+
+
+preplayui
+Password:
+
+
+preplayui
+Players on server:
+
+
+preplayui
+Press a key or ESC to cancel
+
+
+preplayui
+Primary Skill:
+
+
+preplayui
+Profile Name
+
+
+ingameui
+QUIT
+
+
+preplayui
+RANK
+
+
+preplayui
+REFRESH LAN
+
+
+preplayui
+REFRESH ONLINE
+
+
+preplayui
+REFRESH RATE
+
+
+preplayui
+RENDERER
+
+
+preplayui
+RESOLUTION
+
+
+preplayui
+Reload
+
+
+preplayui
+Rotate Camera
+
+
+preplayui
+Rotate Camera 90 Clockwise
+
+
+preplayui
+Rotate Camera 90 Counter Clockwise
+
+
+preplayui
+Rotate Clockwise
+
+
+preplayui
+Rotation Speed
+
+
+preplayui
+SELECT
+
+
+preplayui
+SERVER NAME
+
+
+preplayui
+SHADOWS
+
+
+preplayui
+SHOTS
+
+
+preplayui
+SIMPLE
+
+
+preplayui
+SINGLEPLAYER
+
+
+preplayui
+SOME
+
+
+preplayui
+SOUND
+
+
+preplayui
+Searching LAN...
+
+
+preplayui
+Secondary Skill:
+
+
+charactertype
+Seductress
+
+
+preplayui
+Select Selection Group
+
+
+preplayui
+Sensitivity
+
+
+preplayui
+Servername:
+
+
+preplayui
+Setup:
+
+
+preplayui
+Shotgun
+
+
+preplayui
+Show Game Statistics
+
+
+preplayui
+Show Stamina
+
+
+preplayui
+Sniper Rifle
+
+
+preplayui
+Sonny is the wild child in the family. His love for guns and his aggressive nature makes him a frightening opponent but also makes it difficult for him to find good men. He’s a fairly good businessman and has excellent stamina.
+
+
+preplayui
+Speech Volume
+
+
+preplayui
+Starting up...
+
+
+preplayui
+Status:
+
+
+preplayui
+TAKEOVERS
+
+
+preplayui
+TEXTURE RESOLUTION
+
+
+preplayui
+Team0
+
+
+preplayui
+Team1
+
+
+preplayui
+Team2
+
+
+preplayui
+Team3
+
+
+preplayui
+Team4
+
+
+preplayui
+Team5
+
+
+preplayui
+Team6
+
+
+preplayui
+Team7
+
+
+preplayui
+Team8
+
+
+preplayui
+Team9
+
+
+preplayui
+Telephone
+
+
+preplayui
+The renderer has been changed. You need to restart the game for this to take effect.
+
+
+preplayui
+Time remaining : %d seconds
+
+
+preplayui
+Toggle Secondary Attack
+
+
+preplayui
+Toggle Select
+
+
+preplayui
+Tommy Gun
+
+
+preplayui
+Turn Left
+
+
+preplayui
+Turn Right
+
+
+preplayui
+Turn Selected Characters Backward
+
+
+preplayui
+Turn Selected Characters Forward
+
+
+preplayui
+Turn Selected Characters Left
+
+
+preplayui
+Turn Selected Characters Right
+
+
+preplayui
+Two Tommy Guns
+
+
+preplayui
+Type:
+
+
+preplayui
+UNASSIGNED
+
+
+preplayui
+UNNAMED
+
+
+preplayui
+Underboss Kills
+
+
+preplayui
+Updating online serverlist...
+
+
+preplayui
+Use MedKit
+
+
+preplayui
+VERSION
+
+
+preplayui
+Vehicle Control
+
+
+preplayui
+Victories
+
+
+preplayui
+Volume Down
+
+
+preplayui
+Volume Up
+
+
+preplayui
+WINS
+
+
+preplayui
+Warning!  The keybinding for:"%s" will be cleared!   Proceed?
+
+
+preplayui
+Weakness:
+
+
+ingameui
+XP:
+
+
+preplayui
+YES
+
+
+preplayui
+Your display settings has been reconfigured. Do you want to keep these settings?
+
+
+preplayui
+empty
+
+
+preplayui
+seductions
+
+
+ingameui
+ALL THE OTHER BOSSES DIED!
+
+
+ingameui
+ALLIED VICTORY!
+
+
+ingameui
+Accept
+
+
+ingameui
+An opponent
+
+
+ingameui
+Buy
+
+
+ingameui
+Buy & Exit
+
+
+ingameui
+Chat:
+
+
+ingameui
+Civilian Beauty
+
+
+ingameui
+Close
+
+
+ingameui
+Current Highscores:
+
+
+ingameui
+Decline
+
+
+ingameui
+Deliver: %d / minute
+
+
+ingameui
+End Game
+
+
+ingameui
+Enemy Kills:
+
+
+ingameui
+Extort armsdealer
+
+
+ingameui
+First T-gun mission
+
+
+ingameui
+Forget it!
+
+
+ingameui
+I'm on it!
+
+
+ingameui
+Information
+
+
+ingameui
+Kill Bouncer
+
+
+ingameui
+Leave Game
+
+
+ingameui
+Main mission
+
+
+ingameui
+Marry Me
+
+
+ingameui
+Never mind I'm leavin'
+
+
+ingameui
+Offer
+
+
+ingameui
+Ok
+
+
+ingameui
+Players:
+
+
+ingameui
+Price: $%d
+
+
+ingameui
+Prospect
+
+
+ingameui
+Rat
+
+
+ingameui
+Restart
+
+
+ingameui
+Resume
+
+
+ingameui
+STATS
+
+
+ingameui
+STOCK & ORDERS
+
+
+ingameui
+Take over distillery
+
+
+ingameui
+Take over factoreý
+
+
+ingameui
+Take over misc
+
+
+ingameui
+Take over restaurant
+
+
+ingameui
+Tasks:
+
+
+ingameui
+Time Remaining:
+
+
+ingameui
+Time is up
+
+
+ingameui
+Vincente
+
+
+ingameui
+Vincento must survive
+
+
+ingameui
+Vincenzo
+
+
+ingameui
+YOU DIED!
+
+
+filename
+data/user_interface/winlose/loselarge.png
+
+
+filename
+data/user_interface/winlose/winlarge.png
+
+
+mapdescription
+Aaron Dempsky
+
+
+mapdescription
+Bazooka
+
+
+mapdescription
+Bodyguard
+
+
+mapdescription
+Bomber
+
+
+mapdescription
+Businessman
+
+
+mapdescription
+Cental Area
+
+
+mapdescription
+Central Park
+
+
+mapdescription
+Challenge
+
+
+mapdescription
+Conquest
+
+
+mapdescription
+Entire Area
+
+
+mapdescription
+Final
+
+
+ressourcetype
+Infiltrator
+
+
+mapdescription
+Kidnapping!
+
+
+mapdescription
+Little Italy
+
+
+mapdescription
+Meeting Vincenzo
+
+
+mapdescription
+Ninja
+
+
+mapdescription
+No Safehouse
+
+
+mapdescription
+North Area
+
+
+mapdescription
+Northeast Area
+
+
+mapdescription
+Northwest Area
+
+
+mapdescription
+O'Hara
+
+
+mapdescription
+Own Safehouse
+
+
+mapdescription
+Romano
+
+
+mapdescription
+Set Map Name In Inifile
+
+
+mapdescription
+Sonny
+
+
+mapdescription
+South West Area
+
+
+mapdescription
+South and Cental Area
+
+
+mapdescription
+Suburbs
+
+
+mapdescription
+The Docks
+
+
+mapdescription
+The Strip
+
+
+mapdescription
+Tom Jones
+
+
+mapdescription
+Tragedy
+
+
+mapdescription
+Vacation
+
+
+mapdescription
+Vincenzo Safehouse
+
+
+ingametalk
+Bye...
+
+
+ingametalk
+Can you help me?
+
+
+ingametalk
+C’ya...
+
+
+ingametalk
+Do as the boss ordered
+
+
+ingametalk
+Dodge this, dog!
+
+
+ingametalk
+Eerrh...
+
+
+ingametalk
+Err, let me think... NO!
+
+
+ingametalk
+Glad to be in the family!
+
+
+ingametalk
+Go back to mamma you sissyass!
+
+
+ingametalk
+Go do ya thing
+
+
+ingametalk
+He he. I'll crush his scull boss!
+
+
+ingametalk
+He'll get mad if I don't do it...
+
+
+ingametalk
+I am all yours!
+
+
+ingametalk
+I better go see the old man!
+
+
+ingametalk
+I better go see uncle Vinnie!
+
+
+ingametalk
+I can hit them with my eyes shut…
+
+
+ingametalk
+I have my own protection.
+
+
+ingametalk
+I must go see uncle!
+
+
+ingametalk
+I need a favor
+
+
+ingametalk
+I need some action!
+
+
+ingametalk
+I should carry out the orders!
+
+
+ingametalk
+I will enhance revenue!
+
+
+ingametalk
+I will make you rich!
+
+
+ingametalk
+I'll die for ya boss!
+
+
+ingametalk
+I'll make you a lot of money!
+
+
+ingametalk
+I'll run the business well!
+
+
+ingametalk
+I'm going now!
+
+
+ingametalk
+I'm ready boss! He he.
+
+
+ingametalk
+I'm ready!
+
+
+ingametalk
+I've never paid for anything!
+
+
+ingametalk
+If you need muscle, I’m here.
+
+
+ingametalk
+I’ll put’em on ice
+
+
+ingametalk
+I’m on it!
+
+
+ingametalk
+I’m ready to join the gang
+
+
+ingametalk
+I’m your man
+
+
+ingametalk
+Just what I was waiting for
+
+
+ingametalk
+Kill him!!!
+
+
+ingametalk
+Leave me alone!
+
+
+ingametalk
+Let's party!
+
+
+ingametalk
+Nice and easy…
+
+
+ingametalk
+Of course I'll pay you!
+
+
+ingametalk
+Of course.
+
+
+ingametalk
+Okay, I’ll pay.
+
+
+ingametalk
+Okay, we split 50-50.
+
+
+ingametalk
+Please leave immediately!
+
+
+ingametalk
+Smokin!
+
+
+ingametalk
+Sure I'll pay the family.
+
+
+ingametalk
+Sweet dreams!
+
+
+ingametalk
+Uncle's probably expecting me
+
+
+ingametalk
+What do we need?
+
+
+ingametalk
+Whatever...
+
+
+ingametalk
+Yeeeeeehaw!
+
+
+ingametalk
+Yes Sir?
+
+
+ingametalk
+Yes boss!
+
+
+ingametalk
+You bet boss!
+
+
+ingametalk
+You can’t bully me.
+
+
+ingametalk
+You need me in your gang
+
+
+ingametalk
+You need my services?
+
+
+ingametalk
+You'll get 25% from now on!
+
+
+ingametalk
+You’re the boss
+
+
+splashscreen
+All are dead
+
+
+splashscreen
+COMPETITION IN THE NORTH EAST!
+
+
+splashscreen
+GOODNIGHT JIMMY...
+
+
+splashscreen
+IMPORTANT MATTER!
+
+
+splashscreen
+MEETING VINCENZO.
+
+
+splashscreen
+Old man Jimmy "T-Gun" Morricone is so full of LEAD he'd sink to the bottom of the MURKY Hells River faster than a rock. You return to Vincenzo and he is very PROUD of you! He tells you to go and get some hot RAVIOLI in the restaurant and to get a GOOD NIGHTS SLEEP...
+
+
+splashscreen
+The Strip - Cental Area
+
+
+splashscreen
+The Strip - Entire Area
+
+
+splashscreen
+unlocked!
+
+
+missionshortdescription
+Extort the Arms Dealer!
+
+
+objective
+Kill Jimmy "T-Gun"!
+
+
+missionshortdescription
+Kill Jimmy's %1! [%2]
+
+
+missionshortdescription
+Kill the %1
+
+
+missionshortdescription
+Kill the %1 snitches [%2]
+
+
+missionshortdescription
+Kill the %1! [%2]
+
+
+missionshortdescription
+Kill the snitch [%1]
+
+
+missionshortdescription
+Take over the Distillery!
+
+
+missionshortdescription
+Take over the RESTAURANT!
+
+
+objective
+Talk to Vincenzo!
+
+
+hint
+Ammo:  Always keep an eye on your ammo stash!
+
+
+hint
+Bouncer: The Bouncer is tough. Keep him up front!
+
+
+hint
+Cover:  Everything can be used as cover in a gunfight!
+
+
+hint
+Crouch: Units are more accurate when crouching.
+
+
+hint
+Demolition: Big cars smash small cars!
+
+
+hint
+Extra Ammo: Look for ammo crates around the park!
+
+
+hint
+Map: There is no Mini Map so mark your way...
+
+
+hint
+Mini map:  Alerts and targets are shown in the mini map!
+
+
+hint
+Reload:  Always reload your weapons at the right time!
+
+
+hint
+Reload: Remember to reload at the right time.
+
+
+hint
+Resources:  Keep an eye on your ammo, medkits etc.
+
+
+hint
+Rotate Camera 90: Press “V” and “B” to rotate camera!
+
+
+hint
+Slow movement: Move slowly and beware of ambushes!
+
+
+hint
+Status: Press TAB to see Game Stats.
+
+
+hint
+Stun: Bouncers can stun targets!
+
+
+hint
+Zoom: Use mouse wheel to zoom
+
+
+objective
+Do as Vincenzo orders!
+
+
+objective
+Find the three swords!
+
+
+helptext
+Chemicals
+
+
+helptext
+Explosives
+
+
+helptext
+Health
+
+
+ressourcetype
+Medkits
+
+
+helptext
+Skill Level Progress
+
+
+helptext
+[F4] Change all to primary attack
+
+
+preplayui
+CREDITS
+
+
+ingameui
+Driving
+
+
+splashscreen
+SUPREME SICILIAN BOSS - ROCCO FANTINO
+
+
+onscreenmessage
+Drive back to the safehouse!
+
+
+onscreenmessage
+Press ESC to see hints and objectives!
+
+
+helptext
+[F5] Change to hold-fire
+
+
+preplayui
+Cash (Peak)
+
+
+preplayui
+Contracts Completed
+
+
+preplayui
+Int. Conn. Offers Completed
+
+
+preplayui
+Take Overs (Peak)
+
+
+splashscreen
+AN OLD LADY.
+
+
+npcbossdialog
+Go and get those bastards!
+
+
+npcbossdialog
+Good job kiddo!
+
+
+npcbossdialog
+I need you to DELIVER something for me kiddo! Be CAREFUL though cuz' I heard RUMORS that some sonnuvabitches will try to steal the package!
+
+
+npcbossdialog
+Kill all the bosses to the south you Moron!
+
+
+npcbossdialog
+Kill the other boss you MORON!
+
+
+internationaldialog
+I want you to... Exterminate a little problem I've been having lately. Needless to say, you will be compensated for your trouble. Will $%1 be sufficient?
+
+
+internationaldialog
+There is a big contract on a guy in the middle of the town that will pay $%1
+
+
+internationaldialog
+You seem to have made me an offer you could not honor. You need to be taught a lesson!
+
+
+onscreenmessage
+1 dirty cop down! %1 to go!
+
+
+onscreenmessage
+Last dirty cop down!
+
+
+onscreenmessage
+YOU'VE DELIVERED THE PACKAGE!
+
+
+onscreenmessage
+YOU'VE GOT THE PACKAGE!
+
+
+onscreenmessage
+You've taken a safehouse!
+
+
+charactertype
+Store Manager
+
+
+ingameui
+Hints:
+
+
+ingameui
+Objective:
+
+
+ingametalk
+Damn. I gotta go see Vinnie!
+
+
+ingametalk
+I gotta talk to uncle Vinnie!
+
+
+splashscreen
+ANOTHER DAY ENDS.
+
+
+splashscreen
+BOTH BOSSES DOWN!
+
+
+splashscreen
+FRAMED!
+
+
+splashscreen
+IN DISGUISE!
+
+
+splashscreen
+MORNING IN PARADISE.
+
+
+splashscreen
+REST IN PEACE...
+
+
+splashscreen
+SABATINI IS HISTORY!
+
+
+splashscreen
+THEY KEPT THEIR SILENCE...
+
+
+splashscreen
+The two Streetgirls are AVENGED! You decide to go back to the Safehouse to update Vincenzo and maybe get some SLEEP - if possible...
+
+
+missionshortdescription
+Deliver the package! [%1]
+
+
+objective
+Kill all the bosses to the south!
+
+
+missionshortdescription
+Make the pickup! [%1]
+
+
+missionshortdescription
+Kill the boss of the Vagni Family!
+
+
+internationaldialog
+$%1
+
+
+internationaldialog
+%1 %2 of %3
+
+
+onscreenmessage
+Juan Carlos is dead! Take over the safehouse!
+
+
+onscreenmessage
+YOU'VE GOT 2 SEMIAUTOMATIC HANDGUNS!
+
+
+onscreenmessage
+You're engaged! Get married in the church!
+
+
+onscreenmessage
+You've got a wife! You can have children now!
+
+
+charactertype
+Favor
+
+
+preplayui
+Connecting to server...
+
+
+preplayui
+Favor Henchman
+
+
+preplayui
+Keybinding: "%s" is not possible!
+
+
+preplayui
+Toggle Boss Detail View
+
+
+preplayui
+Version:
+
+
+ingameui
+Forget it baby!
+
+
+ingameui
+Health:
+
+
+ingameui
+XP PROGRESS
+
+
+ingametalk
+I have my elixir ready!
+
+
+ingametalk
+Yes Sir!
+
+
+ingametalk
+You want information? I'll get it!
+
+
+splashscreen
+SUPREME RUSSIAN BOSS - ALEXANDER MINKOWSKI
+
+
+splashscreen
+THE SUBURBS - NORTH AREA
+
+
+vehicletype
+chrysler
+
+
+vehicletype
+humvee
+
+
+vehicletype
+mini
+
+
+vehicletype
+towncar
+
+
+vehicletype
+truck
+
+
+missionshortdescription
+I need to talk to you.
+
+
+hint
+Extra ammo: Find crates with ammo if running low!
+
+
+objective
+Find the right woman and engage her.
+
+
+objective
+Get married at the church.
+
+
+objective
+Kill Juan Carlos and take over his safehouse to the South West!
+
+
+objective
+Mario must survive until time runs out!
+
+
+ressourcetype
+GALLONS
+
+
+ressourcetype
+PIECES
+
+
+npcbossdialog
+Distillery
+
+
+npcbossdialog
+EXTORT
+
+
+npcbossdialog
+Garage
+
+
+npcbossdialog
+Import/Export company
+
+
+npcbossdialog
+Listen up! I've spotted a very INTERESTING %1 that I want you to %2 ! Well, WHAT are ya waitin' for!?
+
+
+npcbossdialog
+TAKEOVER
+
+
+onscreenmessage
+Igor must survive!
+
+
+onscreenmessage
+Vincento must survive!
+
+
+onscreenmessage
+We can't control more units!
+
+
+onscreenmessage
+YOU'VE FAILED YOUR TASK!
+
+
+onscreenmessage
+Your wife must survive!
+
+
+helptext
+Bribe civilian - Cost: $1000
+
+
+helptext
+For $%d your unit will be blessed! (increases health)
+
+
+helptext
+For $%d your units will be blessed! (increases health)
+
+
+helptext
+Health and Skill Level Progress.  Left Click For Details.
+
+
+helptext
+[F5] Change to auto-attack
+
+
+charactertype
+Lawyer
+
+
+preplayui
+Businesses Lost
+
+
+preplayui
+Connection failed!
+
+
+preplayui
+Connection lost!
+
+
+preplayui
+Connection problems: Kicking client(s) in %ds...
+
+
+preplayui
+Host enumeration failed!
+
+
+preplayui
+LOCKED
+
+
+preplayui
+Loading
+
+
+preplayui
+Men Lost
+
+
+preplayui
+Mouse settings for profile
+
+
+preplayui
+Press ESC to return to the menu
+
+
+preplayui
+Selected Multiplayer Boss
+
+
+preplayui
+Toggle Rotation
+
+
+preplayui
+Unlocked Super Units
+
+
+preplayui
+You were kicked from the game
+
+
+preplayui
+Your Serial-Key is invalid!
+
+
+ingametalk
+Ah yeah!
+
+
+ingametalk
+Count down to blast-off!
+
+
+ingametalk
+Eat this!
+
+
+ingametalk
+Eerrh... OK
+
+
+ingametalk
+Eh, can I ask you a favour. Please...
+
+
+ingametalk
+Goin' now.
+
+
+ingametalk
+I like to exercise!
+
+
+ingametalk
+I need a favor.
+
+
+ingametalk
+I need to talk to the boss...
+
+
+ingametalk
+I should go talk to Uncle Vinnie...
+
+
+ingametalk
+I will do it!
+
+
+ingametalk
+I'll hit hard.
+
+
+ingametalk
+I'll kill him good.
+
+
+ingametalk
+I'll spy for you.
+
+
+ingametalk
+I'll take the chance.
+
+
+ingametalk
+I'm on it boss!
+
+
+ingametalk
+If you need muscle, I’m here...
+
+
+ingametalk
+It's cool!
+
+
+ingametalk
+I’ll work hard for ya!
+
+
+ingametalk
+I’m ready to join the gang.
+
+
+ingametalk
+Let mamma take good care of you!
+
+
+ingametalk
+Locked and loaded!
+
+
+ingametalk
+Mamma is here!
+
+
+ingametalk
+Naturalmente!
+
+
+ingametalk
+Now I'm packin' heat!
+
+
+ingametalk
+On my way.
+
+
+ingametalk
+Shoot!
+
+
+ingametalk
+Si. Bene bene.
+
+
+ingametalk
+Thank you boss!
+
+
+ingametalk
+Uncle doesn't like to wait!
+
+
+ingametalk
+Uncle's probably expecting me...
+
+
+ingametalk
+Yeaah.
+
+
+ingametalk
+Yeah boss!
+
+
+ingametalk
+You bet!
+
+
+ingametalk
+You need a guy like me.
+
+
+ingametalk
+You need me in your gang.
+
+
+ingametalk
+Your wish is my command.
+
+
+ingametalk
+You’re the boss.
+
+
+splashscreen
+CHINESE BOSS
+
+
+splashscreen
+Hello Friend! I have a little job for you - a nasty little job… I want you to POISON a boss with an Assassin. If you can do it I will offer you ASSASSINS in the future. The Assassin has STEALTH but be aware of the BOUNCERS as they can SPOT him! Good luck!
+
+
+splashscreen
+LITTLE ITALY - NORTH AND CENTRAL AREA
+
+
+splashscreen
+SUPREME BLACK BOSS - GEORGE KING
+
+
+splashscreen
+SUPREME CHINESE BOSS - FAI XIAO
+
+
+splashscreen
+SUPREME COLUMBIAN BOSS - AMATO CALLAS
+
+
+splashscreen
+SUPREME JEWISH BOSS - VIKTOR SCHWARZCHILD
+
+
+splashscreen
+THE DOCKS - NORTH AND CENTRAL AREA II
+
+
+splashscreen
+THE DOCKS - NORTH AREA
+
+
+splashscreen
+THE SUBURBS - ENTIRE AREA
+
+
+vehicletype
+Police car
+
+
+hint
+Ammo: Black Widows use a lot of ammo!
+
+
+hint
+Bouncers: Bouncers can detect Infiltrators!
+
+
+hint
+Catch Running Targets: Use Streetgirls!
+
+
+hint
+Collect: Collect the money with Mario!
+
+
+hint
+Extra ammo: Find the ammo crates if you run out of lead!
+
+
+hint
+Find target: See the target buildings in the mini map.
+
+
+hint
+Heal: Big Mama can heal your units!
+
+
+hint
+Inside: Once inside a family you can move around freely!
+
+
+hint
+Protection: Bodyguards enhance their boss's armor!
+
+
+hint
+Reload: Be sure to reload at the right time!
+
+
+hint
+Stealth: Assassins have stealth!
+
+
+hint
+Take cover: Use the environment as you move along!
+
+
+objective
+Blow up the buildings!
+
+
+objective
+Free the Big Mammas and find the escape car!
+
+
+objective
+Get through the gantlet alive!
+
+
+objective
+Get through the gauntlet alive!
+
+
+objective
+Get to the boss and kill him!
+
+
+objective
+Kill Tom Jones to the East!
+
+
+objective
+Kill all enemy bosses and take over Safehouses!
+
+
+objective
+Kill all enemy bosses!
+
+
+objective
+Kill the boss!
+
+
+objective
+Kill the four bosses!
+
+
+objective
+Kill the two bosses!
+
+
+objective
+Steal the sports car and get to the exit point!
+
+
+objective
+Talk to Vincenzo.
+
+
+ressourcetype
+PACKETS
+
+
+ressourcetype
+VEHICLE PARTS
+
+
+credits
+ADDITIONAL DESIGN
+
+
+credits
+ARTISTS
+
+
+credits
+Adam Gregersen
+
+
+credits
+Anders Højgaard
+
+
+credits
+Anders Vinderslev
+
+
+credits
+Andreas Ammitzbøll
+
+
+credits
+Andreas Brink
+
+
+credits
+Andreas Møller
+
+
+credits
+AudioGodz / Lani Minella
+
+
+credits
+Bill Corkery
+
+
+credits
+Bjarne Svanberg
+
+
+credits
+COVER ART
+
+
+credits
+Carlos "Made" Pardo
+
+
+credits
+Chris Wilcox
+
+
+credits
+Christian Majgaard
+
+
+credits
+Dave Rivas
+
+
+credits
+David Nilsson
+
+
+credits
+Dino Patti
+
+
+credits
+EXTERNAL BETA TESTERS
+
+
+credits
+Epic Sound / David Filskov
+
+
+credits
+Everybody
+
+
+credits
+GAME DESIGN
+
+
+credits
+Heine Gundersen
+
+
+credits
+Henrik Aamann
+
+
+credits
+Henrik Münther
+
+
+credits
+Jacob Nordahl
+
+
+credits
+Jan Rækby Pedersen
+
+
+credits
+Jon St. John
+
+
+credits
+Kim Laugesen
+
+
+credits
+LEAD ARTIST
+
+
+credits
+LEAD PROGRAMMER
+
+
+credits
+LEAD TESTER
+
+
+credits
+LEVEL DESIGN
+
+
+credits
+Lani Minella
+
+
+credits
+Lasse Jul Nielsen
+
+
+credits
+MANAGING DIRECTOR
+
+
+credits
+MARKETING & PUBLIC RELATIONS
+
+
+credits
+MUSIC
+
+
+credits
+Marc Biagi
+
+
+credits
+Michael Rasmussen
+
+
+credits
+Mikael Garde Nielsen
+
+
+credits
+Mikkel Fennestad
+
+
+credits
+Mikkel Gjøl
+
+
+credits
+Mogens Skjold Overbeck
+
+
+credits
+Nicolai Brodersen Hansen
+
+
+credits
+Nikhil Patel
+
+
+credits
+PROGRAMMERS
+
+
+credits
+Ryan Drummond
+
+
+credits
+SOUND PRODUCER
+
+
+credits
+Thomas Højgaard
+
+
+credits
+Thomas Sørensen
+
+
+credits
+Timmi Klügel
+
+
+credits
+Timothy “The Bastard” Evison
+
+
+credits
+VOICE CASTING / DIRECTION
+
+
+credits
+VOICE TALENTS
+
+
+npcbossdialog
+Ciao kiddo! We ain’t got time to chit-chat cuz we need AMMO now! Go to the ARMS DEALER and tell the old fart that we want him to deliver ammo on a REGULAR basis. Make sure to keep DISTANCE if a gunfight breaks out and take Tony with you to STUN any muscle the Store Manager may have hired!!!
+
+
+internationaldialog
+Blow up 1 building
+
+
+internationaldialog
+Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill him you will get $%1
+
+
+helptext
+[F2] Stand down
+
+
+ressourcetype
+Assassin
+
+
+ressourcetype
+Big Mamma
+
+
+mapdescription
+Black Widow
+
+
+ressourcetype
+Sniper
+
+
+preplayui
+MP Wins:
+
+
+preplayui
+SP Challenges:
+
+
+preplayui
+SP Conquests:
+
+
+preplayui
+Show/Hide Console
+
+
+preplayui
+Toggle Bullet Type
+
+
+preplayui
+Underbosses:
+
+
+ingameui
+BUSINESS LEVEL
+
+
+ingameui
+Boss Can Control 2 Units
+
+
+ingameui
+Boss Can Control 3 Units
+
+
+ingameui
+Boss Can Control 4 Units
+
+
+ingameui
+Boss Can Control 5 Units
+
+
+ingameui
+Boss Can Control 6 Units
+
+
+ingameui
+Boss Can Control 7 Units
+
+
+ingameui
+Boss Can Control 8 Units
+
+
+ingameui
+COMBAT LEVEL
+
+
+ingameui
+Extremely Good Health, Stamina and Accuracy
+
+
+ingameui
+Good Health, Stamina and Accuracy
+
+
+ingameui
+Income Boost: 0%
+
+
+ingameui
+Income Boost: 10%
+
+
+ingameui
+Income Boost: 120%
+
+
+ingameui
+Income Boost: 20%
+
+
+ingameui
+Income Boost: 30%
+
+
+ingameui
+Income Boost: 60%
+
+
+ingameui
+Income Boost: 90%
+
+
+ingameui
+LEADERSHIP LEVEL
+
+
+ingameui
+Lousy Health, Stamina and Accuracy
+
+
+ingameui
+Low Health, Stamina and Accuracy
+
+
+ingameui
+Normal Health, Stamina and Accuracy
+
+
+ingameui
+Very Good Health, Stamina and Accuracy
+
+
+ingameui
+XP To Next Level:
+
+
+mapdescription
+CHALLENGE 1
+
+
+mapdescription
+CHALLENGE 10
+
+
+mapdescription
+CHALLENGE 11
+
+
+mapdescription
+CHALLENGE 12
+
+
+mapdescription
+CHALLENGE 2
+
+
+mapdescription
+CHALLENGE 3
+
+
+mapdescription
+CHALLENGE 4
+
+
+mapdescription
+CHALLENGE 5
+
+
+mapdescription
+CHALLENGE 6
+
+
+mapdescription
+CHALLENGE 7
+
+
+mapdescription
+CHALLENGE 8
+
+
+mapdescription
+CHALLENGE 9
+
+
+mapdescription
+CONQUEST 1
+
+
+mapdescription
+CONQUEST 10
+
+
+mapdescription
+CONQUEST 11
+
+
+mapdescription
+CONQUEST 12
+
+
+mapdescription
+CONQUEST 13
+
+
+mapdescription
+CONQUEST 14
+
+
+mapdescription
+CONQUEST 15
+
+
+mapdescription
+CONQUEST 16
+
+
+mapdescription
+CONQUEST 2
+
+
+mapdescription
+CONQUEST 3
+
+
+mapdescription
+CONQUEST 4
+
+
+mapdescription
+CONQUEST 5
+
+
+mapdescription
+CONQUEST 6
+
+
+mapdescription
+CONQUEST 7
+
+
+mapdescription
+CONQUEST 8
+
+
+mapdescription
+CONQUEST 9
+
+
+ressourcetype
+Thief
+
+
+ingametalk
+Get 'em!
+
+
+ingametalk
+Go to the mattresses. Hurry, hurry.
+
+
+ingametalk
+I’ll put’em on ice!
+
+
+ingametalk
+OK, I'll pay you.
+
+
+ingametalk
+Sign me up!
+
+
+splashscreen
+A NEW FRIEND!
+
+
+splashscreen
+ALL IS GONE...
+
+
+splashscreen
+Go find a safehouse
+
+
+splashscreen
+LEAVING LITTLE ITALY.
+
+
+splashscreen
+SONNY:
+
+
+splashscreen
+Temp splash ... need inworld talk
+
+
+hint
+Control Car:  Use "W, A, S, D" & shoot with the mouse.
+
+
+hint
+Crouch:  Press "C" to crouch! It boosts accuracy!
+
+
+hint
+Dough: Never ever misuse the dough Vincenzo gives you!
+
+
+hint
+Enter Car:  Select characters and Right-Click on a car.
+
+
+hint
+Heal:  Press "E" to heal!
+
+
+hint
+Money bags: Right-click a money bag to pick it up!
+
+
+hint
+Rotate Camera:   Hold down "ALT" and move the mouse.
+
+
+hint
+Secondary Attack:  Use "F" if things heat up!
+
+
+hint
+Select:  To select either Left-Click or drag selection.
+
+
+hint
+Stamina:  Running uses Stamina! Press "Q" to monitor!
+
+
+hint
+Talk:  Select Mario and Right-Click on target.
+
+
+hint
+Zoom: Use mouse wheel to zoom in and out
+
+
+preplayui
+SP Total XP:
+
+
+credits
+ADDITIONAL DESIGNERS
+
+
+credits
+All the supporting family members of the team
+
+
+credits
+Benedict Ødemotland
+
+
+credits
+Dino Christian Patti
+
+
+credits
+FOUNDERS OF MEDIAMOBSTERS
+
+
+credits
+GAME BALANCING
+
+
+credits
+GAME DESIGNERS
+
+
+credits
+PRODUCERS
+
+
+credits
+QUALITY ASSURANCE
+
+
+credits
+SCRIPTERS
+
+
+credits
+SOUND FX
+
+
+credits
+SPECIAL THANKS TO
+
+
+credits
+Thomas Finn
+
+
+helptext
+Chemicals - Delivered by the Arms Dealer
+
+
+helptext
+Dum-Dum Bullets - Delivered by the Arms Dealer
+
+
+helptext
+Explosive Bullets - Delivered by the Arms Dealer
+
+
+helptext
+Explosives - Delivered by the Arms Dealer
+
+
+helptext
+Liquor - Produced in the Distilleries
+
+
+helptext
+Medkits - Delivered by the Arms Dealer
+
+
+helptext
+Normal Bullets - Delivered by the Arms Dealer
+
+
+helptext
+Stolen Antiques - Stocked at the warehouses
+
+
+helptext
+Stolen Goods - Delivered by the Pawn Shops
+
+
+helptext
+Stolen Vehicle Spare-Parts - Provided by the Garages
+
+
+ingametalk
+...officer down ...
+
+
+ingametalk
+A drop is all it takes.
+
+
+ingametalk
+A drop is enough...
+
+
+ingametalk
+A little target practice would be nice.
+
+
+ingametalk
+AArrgh!
+
+
+ingametalk
+Aaaaaaaaaahhhh!
+
+
+ingametalk
+Aaaaahhgrr!
+
+
+ingametalk
+Aaaarggh!
+
+
+ingametalk
+Aaaargh!
+
+
+ingametalk
+Aaagh!
+
+
+ingametalk
+Aaah, a little quiet time.
+
+
+ingametalk
+Aaah, my weapon of choice.
+
+
+ingametalk
+Aaahh!
+
+
+ingametalk
+Aaarggh!
+
+
+ingametalk
+Aaargh!
+
+
+ingametalk
+Aaarh!
+
+
+ingametalk
+Aaarhh aaarh arghh!
+
+
+ingametalk
+Aaarrrggh!
+
+
+ingametalk
+Aaauo!
+
+
+ingametalk
+Aaauu, Brrb!
+
+
+ingametalk
+Aagh!
+
+
+ingametalk
+Aaghhhg!
+
+
+ingametalk
+Aaghhhhhh!
+
+
+ingametalk
+Aah arrgh!
+
+
+ingametalk
+Aah yeah!
+
+
+ingametalk
+Aahh!
+
+
+ingametalk
+Aahhh!
+
+
+ingametalk
+Aahr!
+
+
+ingametalk
+Aai!
+
+
+ingametalk
+Aaigh!
+
+
+ingametalk
+Aaii!
+
+
+ingametalk
+Aaiiijarrgh!
+
+
+ingametalk
+Aarg!
+
+
+ingametalk
+Aargh!
+
+
+ingametalk
+Aarr!
+
+
+ingametalk
+Aarrggghh!
+
+
+ingametalk
+Aarrh!
+
+
+ingametalk
+Aau!
+
+
+ingametalk
+Aauauur!
+
+
+ingametalk
+Aauh!
+
+
+ingametalk
+Aghaggh!
+
+
+ingametalk
+Aghoghoohh!
+
+
+ingametalk
+Ah yeaah!
+
+
+ingametalk
+Ah, a blade with the soul of a dragon!
+
+
+ingametalk
+Ah, it feels so good.
+
+
+ingametalk
+Ah-yeah. I owe you little buddy, eh?
+
+
+ingametalk
+Ahehhhhh!
+
+
+ingametalk
+Ahgh!
+
+
+ingametalk
+Ahh!
+
+
+ingametalk
+Ahhh!
+
+
+ingametalk
+Ahrrg!
+
+
+ingametalk
+Ai chihuaua...
+
+
+ingametalk
+Ai!
+
+
+ingametalk
+Aigh!
+
+
+ingametalk
+Aii ai ai!
+
+
+ingametalk
+Aii!
+
+
+ingametalk
+Aiigh!
+
+
+ingametalk
+Aiih!
+
+
+ingametalk
+Aiihhr!
+
+
+ingametalk
+Ain't no blood left in this brother.
+
+
+ingametalk
+Ain’t nobody seen nothing yet.
+
+
+ingametalk
+Ain’t nothing like a special edition tommygun!
+
+
+ingametalk
+All dressed up and nowhere to go.
+
+
+ingametalk
+All right boss!
+
+
+ingametalk
+All right man!
+
+
+ingametalk
+All stocked up and no-one to kill.
+
+
+ingametalk
+All you ever think about is sex.
+
+
+ingametalk
+Alright already, I'll pay.
+
+
+ingametalk
+Alto alto!
+
+
+ingametalk
+Ameeen!
+
+
+ingametalk
+Any day!
+
+
+ingametalk
+Anything for you boss...
+
+
+ingametalk
+Aogh!
+
+
+ingametalk
+Aorgh!
+
+
+ingametalk
+Aough!
+
+
+ingametalk
+Aouu!
+
+
+ingametalk
+Ar!
+
+
+ingametalk
+Are YOU rejecting ME!!
+
+
+ingametalk
+Are you proud of me daddy!
+
+
+ingametalk
+Arg!
+
+
+ingametalk
+Argh!
+
+
+ingametalk
+Arghh!
+
+
+ingametalk
+Arghhhhhh!
+
+
+ingametalk
+Arh!
+
+
+ingametalk
+Arhhgh!
+
+
+ingametalk
+Arr!
+
+
+ingametalk
+Arrg!
+
+
+ingametalk
+Arrgh!
+
+
+ingametalk
+Arrh!
+
+
+ingametalk
+Arrivaderci, baby!
+
+
+ingametalk
+Arrivaderci, it's over...
+
+
+ingametalk
+Arrrgh!
+
+
+ingametalk
+As you wish.
+
+
+ingametalk
+Ask you mother for money!
+
+
+ingametalk
+Aspetto momento. I'm so tired.
+
+
+ingametalk
+Au!
+
+
+ingametalk
+Auhh!
+
+
+ingametalk
+Auoo!
+
+
+ingametalk
+Aurrhh!
+
+
+ingametalk
+Auu!
+
+
+ingametalk
+Auugh!
+
+
+ingametalk
+Auuh!
+
+
+ingametalk
+Auuuhh!
+
+
+ingametalk
+Avenge me!
+
+
+ingametalk
+Ay-chihuahua!
+
+
+ingametalk
+Ayudame!
+
+
+ingametalk
+Bada-bing bada-boom.
+
+
+ingametalk
+Badaboom!!
+
+
+ingametalk
+Bah, humbug!
+
+
+ingametalk
+Balalaika!
+
+
+ingametalk
+Bambino bambino, what were you thinking?
+
+
+ingametalk
+Bastard!
+
+
+ingametalk
+Bastards!
+
+
+ingametalk
+Bastards...
+
+
+ingametalk
+Beat that, sucker.
+
+
+ingametalk
+Better do as uncle said!
+
+
+ingametalk
+Better get ear plugs.
+
+
+ingametalk
+Big Mama must slow down!
+
+
+ingametalk
+Big Mamma will do it!
+
+
+ingametalk
+Bigger and better!
+
+
+ingametalk
+Blarrh!
+
+
+ingametalk
+Bless you both and praise the Lord.
+
+
+ingametalk
+Blessed be thy soul.
+
+
+ingametalk
+Block all entrances. We are going to war now...
+
+
+ingametalk
+Block the doors! This means war!
+
+
+ingametalk
+Bloody hell.
+
+
+ingametalk
+Bonzai...
+
+
+ingametalk
+Boom, boom, go shake the room.
+
+
+ingametalk
+Boomstick!
+
+
+ingametalk
+Breaking news! Building blown sky-high, causing panic!
+
+
+ingametalk
+Breaking news! Chief of Police murdered in cold blood!
+
+
+ingametalk
+Breaking news! Gangster Boss killed!
+
+
+ingametalk
+Breaking news! Innocent civilians killed in brutal gang war!
+
+
+ingametalk
+Breaking news! Local shop owner extorted by brutal gangsters!
+
+
+ingametalk
+Breaking news! Police looking for local criminals!
+
+
+ingametalk
+Brrr!
+
+
+ingametalk
+Building go boom! Boom boom, down goes the room.
+
+
+ingametalk
+Bury me in mother-land...
+
+
+ingametalk
+Buy me a weapon, Mommy! Pleeease!
+
+
+ingametalk
+Bvdrr!
+
+
+ingametalk
+Bvllrrr!
+
+
+ingametalk
+Bvvdrr!
+
+
+ingametalk
+Bye!
+
+
+ingametalk
+Caatch!
+
+
+ingametalk
+Call the mortician...
+
+
+ingametalk
+Can I help you?
+
+
+ingametalk
+Can't run anymore...
+
+
+ingametalk
+Can't run no more...
+
+
+ingametalk
+Can't you see I'm busy!!
+
+
+ingametalk
+Can't you see I'm busy?
+
+
+ingametalk
+Caramba!
+
+
+ingametalk
+Chop chop.
+
+
+ingametalk
+Ciao bambino!
+
+
+ingametalk
+Ciao bambino.
+
+
+ingametalk
+Come get some!
+
+
+ingametalk
+Come on!... Geez.
+
+
+ingametalk
+Come on, give up already!
+
+
+ingametalk
+Come out'n fight sucker!
+
+
+ingametalk
+Come taste Big Mamma’s gun!
+
+
+ingametalk
+Come to mama.
+
+
+ingametalk
+Confucious say... I'm dead.
+
+
+ingametalk
+Confucious say... game over.
+
+
+ingametalk
+Confucious say... later dude.
+
+
+ingametalk
+Cornuto!
+
+
+ingametalk
+Crap!
+
+
+ingametalk
+Crime in Paradise City is out of control. FBI is investigating!
+
+
+ingametalk
+C’ya!
+
+
+ingametalk
+Da, right away!
+
+
+ingametalk
+Daaaaaaaaaaaaad!
+
+
+ingametalk
+Daahgh!
+
+
+ingametalk
+Daahheh!
+
+
+ingametalk
+Daddy, wait for me!
+
+
+ingametalk
+Daddy... I miss Mommy!
+
+
+ingametalk
+Daehh!
+
+
+ingametalk
+Dagh!
+
+
+ingametalk
+Dah!
+
+
+ingametalk
+Dahh!
+
+
+ingametalk
+Dam da dam da da dam, do do do do do doo!
+
+
+ingametalk
+Damn I look good!
+
+
+ingametalk
+Damn it!
+
+
+ingametalk
+Damn!
+
+
+ingametalk
+Damn! No bullets left!
+
+
+ingametalk
+Damn! Not enough dough!
+
+
+ingametalk
+Damn! We need more ammo!
+
+
+ingametalk
+Damn, I gotta pump some more iron!
+
+
+ingametalk
+Damn...
+
+
+ingametalk
+Damnit I'm hit!
+
+
+ingametalk
+Damnit all to hell!
+
+
+ingametalk
+Death is coming!
+
+
+ingametalk
+Die punk!
+
+
+ingametalk
+Die scumbag. Die!!
+
+
+ingametalk
+Dios mio...
+
+
+ingametalk
+Dios!
+
+
+ingametalk
+Dmm!
+
+
+ingametalk
+Do I look good today daddy?
+
+
+ingametalk
+Do as the boss ordered punk!
+
+
+ingametalk
+Do de do de doo!
+
+
+ingametalk
+Do it yourself
+
+
+ingametalk
+Do we have a deal?
+
+
+ingametalk
+Do you like my dress daddy?
+
+
+ingametalk
+Do you mind!
+
+
+ingametalk
+Doehh!
+
+
+ingametalk
+Doing it now.
+
+
+ingametalk
+Dolly Parton, eat your heart out.
+
+
+ingametalk
+Don't do that!
+
+
+ingametalk
+Don't hurt me!
+
+
+ingametalk
+Don't make me open a can of whoop-ass on you!
+
+
+ingametalk
+Don't shoot, I got 9 kids!
+
+
+ingametalk
+Don’t shoot.
+
+
+ingametalk
+Don’t shoot. I have 9 children!
+
+
+ingametalk
+Don’t talk to me fool. Go talk to the boss!
+
+
+ingametalk
+Don’t you think we ought to get married first...
+
+
+ingametalk
+Drat!
+
+
+ingametalk
+Dropping like flies...
+
+
+ingametalk
+Duuhgh!
+
+
+ingametalk
+Duuhrgh!
+
+
+ingametalk
+Duuuhhgh!
+
+
+ingametalk
+Duuuuuuuuhhh!
+
+
+ingametalk
+Dvggh!
+
+
+ingametalk
+Dynamite is my mistress…
+
+
+ingametalk
+Eaaaaaaaahhhh!
+
+
+ingametalk
+Eaahhggh!
+
+
+ingametalk
+Eaargh!
+
+
+ingametalk
+Eahh!
+
+
+ingametalk
+Eahiii!
+
+
+ingametalk
+Earhh!
+
+
+ingametalk
+Easy! He probably just wants to talk...
+
+
+ingametalk
+Easy, my feet are killing me.
+
+
+ingametalk
+Eat shit and die!
+
+
+ingametalk
+Eat this you fat dope!
+
+
+ingametalk
+Eeeh!? You talking to me!?
+
+
+ingametalk
+Eegh!
+
+
+ingametalk
+Eehg!
+
+
+ingametalk
+Egh! Ow!
+
+
+ingametalk
+Eh stoopidoo!
+
+
+ingametalk
+Eh, not right now.Oh just kidding.
+
+
+ingametalk
+Eh, you couldn't afford me.
+
+
+ingametalk
+Ehe uhh!
+
+
+ingametalk
+Ehh it's nice to relax...
+
+
+ingametalk
+Ehh, too much spaghetti...
+
+
+ingametalk
+Errh!
+
+
+ingametalk
+Everybody finds me irresistible.
+
+
+ingametalk
+Everybody! Hit the mattresses!
+
+
+ingametalk
+Everybody, we are going to the mattresses...
+
+
+ingametalk
+Extra extra!!
+
+
+ingametalk
+Extra extra!! Read all about it!!
+
+
+ingametalk
+Eyhh!
+
+
+ingametalk
+FBI says: Paradise City has highest crime rate!
+
+
+ingametalk
+FBI! Get down!
+
+
+ingametalk
+Fhrrh!
+
+
+ingametalk
+Finally I’ll be going back to Russia.
+
+
+ingametalk
+Finally something interesting happens around here!
+
+
+ingametalk
+Follow the shallow path my son!
+
+
+ingametalk
+Fools...
+
+
+ingametalk
+Fore!
+
+
+ingametalk
+Forget it. I won't do this!
+
+
+ingametalk
+From now on it’s payday every day
+
+
+ingametalk
+Gaahg!
+
+
+ingametalk
+Gaarrh!
+
+
+ingametalk
+Gag on this, dimwit!!
+
+
+ingametalk
+Garh!
+
+
+ingametalk
+Geah!
+
+
+ingametalk
+Get a room.
+
+
+ingametalk
+Get a safehouse first Valentino!
+
+
+ingametalk
+Get a shovel. We'll need to dig a hole...
+
+
+ingametalk
+Get down!!
+
+
+ingametalk
+Get em' in the air! Now!!
+
+
+ingametalk
+Get lost scumbag!
+
+
+ingametalk
+Get lost! Loser!
+
+
+ingametalk
+Get out now!
+
+
+ingametalk
+Get out of my way...
+
+
+ingametalk
+Get out of the car Sir and shut it off, now!!
+
+
+ingametalk
+Get out of the car!
+
+
+ingametalk
+Get out while you can!
+
+
+ingametalk
+Get outta here!
+
+
+ingametalk
+Get outta here!!
+
+
+ingametalk
+Get outta that car!
+
+
+ingametalk
+Get outta that damn car!
+
+
+ingametalk
+Get outta the car Sir!
+
+
+ingametalk
+Get ready to be blown away!!!
+
+
+ingametalk
+Get the heck outta here!
+
+
+ingametalk
+Get the hell outa here!
+
+
+ingametalk
+Get the thief! He’s right there, boss.
+
+
+ingametalk
+Get yar ass outta here!
+
+
+ingametalk
+Get your hands off me!
+
+
+ingametalk
+Ggglhdr!
+
+
+ingametalk
+Ghh, urr!
+
+
+ingametalk
+Gimme some bread already!
+
+
+ingametalk
+Give mama kiss.
+
+
+ingametalk
+Give me moore. Give me mooooore!
+
+
+ingametalk
+Glad to have you as my partner.
+
+
+ingametalk
+Go away. Get out of here!
+
+
+ingametalk
+Go do ya thing!
+
+
+ingametalk
+Go inside and lock the doors.
+
+
+ingametalk
+Go on. Get out of here!
+
+
+ingametalk
+Go talk to the boss!
+
+
+ingametalk
+Go to the mattresses. Go, go, go!
+
+
+ingametalk
+God!
+
+
+ingametalk
+Goddamn sonnuva bi...
+
+
+ingametalk
+Goddamnit!
+
+
+ingametalk
+Gohh!
+
+
+ingametalk
+Gonna meet my maker...
+
+
+ingametalk
+Good enough to sleep with.
+
+
+ingametalk
+Good riddance.
+
+
+ingametalk
+Good to see you Boss!
+
+
+ingametalk
+Good to see you laddy, do you have a little gold for your old friend O'Hara?
+
+
+ingametalk
+Goodbye.
+
+
+ingametalk
+Gotta get the money back!
+
+
+ingametalk
+Gotta slow down a bit...
+
+
+ingametalk
+Gotta slow down man...
+
+
+ingametalk
+Gotta slow down...
+
+
+ingametalk
+Grazie bambino!
+
+
+ingametalk
+Great!
+
+
+ingametalk
+Greetings boss san.
+
+
+ingametalk
+Greetings great leader.
+
+
+ingametalk
+Grrgh!
+
+
+ingametalk
+Guarghhhhh!
+
+
+ingametalk
+Guarrgh!
+
+
+ingametalk
+HA HA HA HA!
+
+
+ingametalk
+HOihg!
+
+
+ingametalk
+Ha ha, I'm good!
+
+
+ingametalk
+Ha ha. Some action at last!
+
+
+ingametalk
+Haaargh!
+
+
+ingametalk
+Haahaha!
+
+
+ingametalk
+Haarrgh!
+
+
+ingametalk
+Hagh!
+
+
+ingametalk
+Haghhh!
+
+
+ingametalk
+Haghrr!
+
+
+ingametalk
+Hahg!
+
+
+ingametalk
+Hai!
+
+
+ingametalk
+Hai.
+
+
+ingametalk
+Haiiggh!
+
+
+ingametalk
+Haiior!
+
+
+ingametalk
+Hang tight!
+
+
+ingametalk
+Hargh!
+
+
+ingametalk
+Harhg!
+
+
+ingametalk
+Hasta la vista, baby.
+
+
+ingametalk
+Have bomb, will travel.
+
+
+ingametalk
+Hdaargh!
+
+
+ingametalk
+Hddrr!
+
+
+ingametalk
+Hdrr!
+
+
+ingametalk
+Hdrrah!
+
+
+ingametalk
+He ain't one of us.
+
+
+ingametalk
+He ehh!
+
+
+ingametalk
+He he he he...
+
+
+ingametalk
+He he he, it’s gonna go boom!
+
+
+ingametalk
+He he he...
+
+
+ingametalk
+He he!
+
+
+ingametalk
+He he.
+
+
+ingametalk
+He he. I sure owe you one.
+
+
+ingametalk
+He won't know what hit him...
+
+
+ingametalk
+He's running me over!
+
+
+ingametalk
+Heeelp!
+
+
+ingametalk
+Heelp me!
+
+
+ingametalk
+Heelp, someone help mee!
+
+
+ingametalk
+Heh! That's nothing!
+
+
+ingametalk
+Hehe yeah, this is nice.
+
+
+ingametalk
+Hello comrad.
+
+
+ingametalk
+Hello friend.
+
+
+ingametalk
+Help me!
+
+
+ingametalk
+Help!
+
+
+ingametalk
+Help! Help!
+
+
+ingametalk
+Hey Pops!
+
+
+ingametalk
+Hey boss.
+
+
+ingametalk
+Hey hey heeey!
+
+
+ingametalk
+Hey how you doin'?
+
+
+ingametalk
+Hey look where you're goin' scumbag!
+
+
+ingametalk
+Hey my jacket!!
+
+
+ingametalk
+Hey want a hot tip?
+
+
+ingametalk
+Hey wazzup man?
+
+
+ingametalk
+Hey!
+
+
+ingametalk
+Hey, how 'bout some chimmy for my changa?
+
+
+ingametalk
+Hey, slow dooooooooown!
+
+
+ingametalk
+Hey, you ruined my shirt here.
+
+
+ingametalk
+Hey... I gave at the office, ok?
+
+
+ingametalk
+Heyhh!
+
+
+ingametalk
+Heyyy!
+
+
+ingametalk
+Hh ohhh!
+
+
+ingametalk
+Hhddrrr!
+
+
+ingametalk
+Hhh!
+
+
+ingametalk
+Hhhhoohh!
+
+
+ingametalk
+Hhhhrr!
+
+
+ingametalk
+Hhhohohohohoo!
+
+
+ingametalk
+Hi Boss!
+
+
+ingametalk
+Hi Boss! You're looking sharp today!
+
+
+ingametalk
+Hi Daddy...
+
+
+ingametalk
+Hi there handsome!
+
+
+ingametalk
+Hi there.
+
+
+ingametalk
+Hit the breaks!
+
+
+ingametalk
+Hit the bricks, mister!!
+
+
+ingametalk
+Hmm I'll give that a thought.
+
+
+ingametalk
+Hmm let’s get the party going!
+
+
+ingametalk
+Ho ho hoo!
+
+
+ingametalk
+Ho-hum.
+
+
+ingametalk
+Ho-humm...
+
+
+ingametalk
+Hogghhhh!
+
+
+ingametalk
+Hoh shi...
+
+
+ingametalk
+Hola Muchacho!
+
+
+ingametalk
+Hold your fire!
+
+
+ingametalk
+Holy mother...
+
+
+ingametalk
+Holy shiiiit!
+
+
+ingametalk
+Holy smokes.
+
+
+ingametalk
+Hoooouhh!
+
+
+ingametalk
+Hooou!
+
+
+ingametalk
+Hoooy!
+
+
+ingametalk
+Hoooy...
+
+
+ingametalk
+Hoooya!
+
+
+ingametalk
+Horale holmes!
+
+
+ingametalk
+Houhg!
+
+
+ingametalk
+How 'bout a date?
+
+
+ingametalk
+How about one kid at a time, OK?
+
+
+ingametalk
+How d'you like my new piece?
+
+
+ingametalk
+How d'you like the piece, baby?
+
+
+ingametalk
+How dare you!
+
+
+ingametalk
+How dare you!!?
+
+
+ingametalk
+How do you like my decollate?
+
+
+ingametalk
+Hoy vey!! It's an attack!!
+
+
+ingametalk
+Hoy!
+
+
+ingametalk
+Hoyh!
+
+
+ingametalk
+Hrrgh!
+
+
+ingametalk
+Huaargh!
+
+
+ingametalk
+Huaarr!
+
+
+ingametalk
+Huargh!
+
+
+ingametalk
+Hudrr!
+
+
+ingametalk
+Huerhg!
+
+
+ingametalk
+Huh!
+
+
+ingametalk
+Huhg!
+
+
+ingametalk
+Huhh!
+
+
+ingametalk
+Huhr!
+
+
+ingametalk
+Huhrgh!
+
+
+ingametalk
+Huhrr!
+
+
+ingametalk
+Huii!
+
+
+ingametalk
+Hunka-hunka burnin' love, baby.
+
+
+ingametalk
+Huohr!
+
+
+ingametalk
+Hurgh!
+
+
+ingametalk
+Hurr!
+
+
+ingametalk
+Hurr!!
+
+
+ingametalk
+Hurrgh!
+
+
+ingametalk
+Hurrh!
+
+
+ingametalk
+Hurts doesn't it!?!
+
+
+ingametalk
+Huuurah I'm engaged!
+
+
+ingametalk
+Huuwee, I is weak!
+
+
+ingametalk
+I ain't no streetwalker, but d'ya like the way I strut my stuff?
+
+
+ingametalk
+I ain't no streetwalker, honey, but d'you like the way I strut my stuff?
+
+
+ingametalk
+I ain’t nobody’s errand boy
+
+
+ingametalk
+I all yours, baby!
+
+
+ingametalk
+I always get my way.
+
+
+ingametalk
+I am better than Zorro!
+
+
+ingametalk
+I am getting old!
+
+
+ingametalk
+I am immune to cyanide! Ha ha ha!
+
+
+ingametalk
+I am invincible!
+
+
+ingametalk
+I am master thief!
+
+
+ingametalk
+I am not ready yet.
+
+
+ingametalk
+I am offended.
+
+
+ingametalk
+I am the greatest!
+
+
+ingametalk
+I am your worst nightmare! hahaha!
+
+
+ingametalk
+I ask you kindly to pay
+
+
+ingametalk
+I better carry out the orders!
+
+
+ingametalk
+I better do as Uncle Vinnie says!
+
+
+ingametalk
+I better go see Vinnie!
+
+
+ingametalk
+I better go see the old goat!
+
+
+ingametalk
+I better stay and take care of the business Boss.
+
+
+ingametalk
+I can increase our revenue Dad!
+
+
+ingametalk
+I can pay civilians to spy for us Pappa!
+
+
+ingametalk
+I can recruit prospects directly of the street!
+
+
+ingametalk
+I can steal anything.
+
+
+ingametalk
+I can't believe it...
+
+
+ingametalk
+I can't die like this...
+
+
+ingametalk
+I can't feel my legs papa...
+
+
+ingametalk
+I can't get my breath...
+
+
+ingametalk
+I can't go on... pooped.
+
+
+ingametalk
+I can't just lock up.
+
+
+ingametalk
+I can't run anymore!
+
+
+ingametalk
+I can't run anymore...
+
+
+ingametalk
+I can't run in this dress...
+
+
+ingametalk
+I can't see...
+
+
+ingametalk
+I can’t help you
+
+
+ingametalk
+I can’t hold on any longer...
+
+
+ingametalk
+I can’t leave the business.
+
+
+ingametalk
+I could do as he says. Or I could kill him...
+
+
+ingametalk
+I could go for a nice combo plate right now!
+
+
+ingametalk
+I could never fall for a guy like you...
+
+
+ingametalk
+I d... I don't believe this!
+
+
+ingametalk
+I do appreciate a fine rifle...
+
+
+ingametalk
+I don't believe this!
+
+
+ingametalk
+I don't believe this! No money!?
+
+
+ingametalk
+I don't get paid enough for this...
+
+
+ingametalk
+I don't have time to mess around now.
+
+
+ingametalk
+I don't like to hurt you!
+
+
+ingametalk
+I don't pay for nothing.
+
+
+ingametalk
+I don't... like to sweat...
+
+
+ingametalk
+I don’t have time to mess around now...
+
+
+ingametalk
+I feel like one of Jerry's kids.
+
+
+ingametalk
+I feel pretty, oh so pretty...
+
+
+ingametalk
+I find the silent type very attractive...
+
+
+ingametalk
+I gave, all I got
+
+
+ingametalk
+I got a job to do!
+
+
+ingametalk
+I got my lasagne in the oven.
+
+
+ingametalk
+I got work to do.
+
+
+ingametalk
+I gotta do his freakin' dirty work?!
+
+
+ingametalk
+I gotta go see my uncle.
+
+
+ingametalk
+I hate being ignored! I freakin' hate it!!!
+
+
+ingametalk
+I have a duty.
+
+
+ingametalk
+I have failed you boss
+
+
+ingametalk
+I have your insurance policy right here
+
+
+ingametalk
+I hope no one sees me...
+
+
+ingametalk
+I just crapped myself...
+
+
+ingametalk
+I just love getting presents.
+
+
+ingametalk
+I just wet myself...
+
+
+ingametalk
+I like to walk sometimes...
+
+
+ingametalk
+I looooove this!
+
+
+ingametalk
+I looove this!
+
+
+ingametalk
+I love my job.
+
+
+ingametalk
+I may look tough... but I'm not.
+
+
+ingametalk
+I miss Russia...
+
+
+ingametalk
+I miss mamma.
+
+
+ingametalk
+I miss my uncle!
+
+
+ingametalk
+I must not spill a drop!
+
+
+ingametalk
+I need a haircut...
+
+
+ingametalk
+I need a nail job...
+
+
+ingametalk
+I need an espresso.
+
+
+ingametalk
+I need backup!
+
+
+ingametalk
+I need my nails done.
+
+
+ingametalk
+I now pronounce you man and wife.
+
+
+ingametalk
+I now pronounce you soon to be divorced.
+
+
+ingametalk
+I really like my job...
+
+
+ingametalk
+I see him. One of those damn ninjas, boss.
+
+
+ingametalk
+I see one of their leaders man!
+
+
+ingametalk
+I should do the job!
+
+
+ingametalk
+I should visit uncle!
+
+
+ingametalk
+I spit on you!
+
+
+ingametalk
+I sure could go for some chimmy in my changa.
+
+
+ingametalk
+I think the boss is cute...
+
+
+ingametalk
+I want my damn money! Now!!!
+
+
+ingametalk
+I want some action Pops!
+
+
+ingametalk
+I want to do that again.
+
+
+ingametalk
+I wet myself!
+
+
+ingametalk
+I will blow them away!
+
+
+ingametalk
+I will blow you uuup!
+
+
+ingametalk
+I will obey.
+
+
+ingametalk
+I will slit his throat...
+
+
+ingametalk
+I will treasure it!
+
+
+ingametalk
+I wish I had ma huang.
+
+
+ingametalk
+I won't ask you twice
+
+
+ingametalk
+I won't do your dirty work no more
+
+
+ingametalk
+I'll be back greaseball!
+
+
+ingametalk
+I'll do anything!
+
+
+ingametalk
+I'll do as uncle ordered!
+
+
+ingametalk
+I'll do the job, boss.
+
+
+ingametalk
+I'll do whatever you want.
+
+
+ingametalk
+I'll go slow for a little while...
+
+
+ingametalk
+I'll go!
+
+
+ingametalk
+I'll help us make profit pappa.
+
+
+ingametalk
+I'll hit hard!
+
+
+ingametalk
+I'll ice'em for ya.
+
+
+ingametalk
+I'll just slip by here.
+
+
+ingametalk
+I'll keep my eyes open!
+
+
+ingametalk
+I'll kill ya! Ha ha ha ha!
+
+
+ingametalk
+I'll make you proud, you'll see.
+
+
+ingametalk
+I'll never give you the keys.
+
+
+ingametalk
+I'll watch your back bro!
+
+
+ingametalk
+I'm a chemist. Not a gymnast...
+
+
+ingametalk
+I'm a nice girl. I'll get even nicer though when we're married!
+
+
+ingametalk
+I'm all yours sugar...
+
+
+ingametalk
+I'm all yours sweety...
+
+
+ingametalk
+I'm already falling for you...
+
+
+ingametalk
+I'm bored...
+
+
+ingametalk
+I'm busy darlin'...
+
+
+ingametalk
+I'm concentrating on my career!
+
+
+ingametalk
+I'm dancing my pants off!
+
+
+ingametalk
+I'm deep, deep, deep undercover!
+
+
+ingametalk
+I'm down with my bad self.
+
+
+ingametalk
+I'm feelin' verklempt...
+
+
+ingametalk
+I'm feklempt.
+
+
+ingametalk
+I'm gettin' kinda hungry here.
+
+
+ingametalk
+I'm gonna' get medieval on that ass!
+
+
+ingametalk
+I'm kinda booked already.
+
+
+ingametalk
+I'm kinda low on main here...
+
+
+ingametalk
+I'm not exactly marathon material, you know.
+
+
+ingametalk
+I'm on a roll!
+
+
+ingametalk
+I'm on it man!
+
+
+ingametalk
+I'm pumped and powerful.
+
+
+ingametalk
+I'm sorry there's just... nothing left...
+
+
+ingametalk
+I'm stunning!
+
+
+ingametalk
+I'm sure you can handle it yourself.
+
+
+ingametalk
+I'm the best!
+
+
+ingametalk
+I'm the boss here! Get it!?
+
+
+ingametalk
+I'm tired...
+
+
+ingametalk
+I'm too tired to be unemployed....
+
+
+ingametalk
+I'm too tired to tap dance.
+
+
+ingametalk
+I'm unstopable!
+
+
+ingametalk
+I'm your man.
+
+
+ingametalk
+I'm... dying here...
+
+
+ingametalk
+I've got a headache... Just kidding!
+
+
+ingametalk
+I've got a responsibility!
+
+
+ingametalk
+I've got nachas.
+
+
+ingametalk
+I've got somthin' for ya, baby, come 'n get it.
+
+
+ingametalk
+I... cannot... jog another step.
+
+
+ingametalk
+Iagggh!
+
+
+ingametalk
+Iarr!
+
+
+ingametalk
+Ieeeeeeeeeah!
+
+
+ingametalk
+If somebody doesn't pay me real soon I swear I'll tear this place apart!
+
+
+ingametalk
+If you can’t beat’em, join’em.
+
+
+ingametalk
+Irgh!
+
+
+ingametalk
+Is that a gun or are you just happy to see me!
+
+
+ingametalk
+Is that a pickle in your pocket or are you happy to see me?
+
+
+ingametalk
+Is that all u got?
+
+
+ingametalk
+Is that all you got?!
+
+
+ingametalk
+Is that my blood...
+
+
+ingametalk
+It seems we have a problem.
+
+
+ingametalk
+It was opening night...
+
+
+ingametalk
+It will be bad business to say no
+
+
+ingametalk
+It will be painless...
+
+
+ingametalk
+It will be slow but painful...
+
+
+ingametalk
+It will start with a feeling of nausea...
+
+
+ingametalk
+It won't be long now...
+
+
+ingametalk
+It's a catastrophe! We're low on ammo!
+
+
+ingametalk
+It's about time, where's the cash!?
+
+
+ingametalk
+It's all mine...
+
+
+ingametalk
+It's getting dark mom...
+
+
+ingametalk
+It's getting dark...
+
+
+ingametalk
+It's like a part of my arm.
+
+
+ingametalk
+It's over...
+
+
+ingametalk
+It's too hard to run in this dress!
+
+
+ingametalk
+It’ll be worth the extra cost
+
+
+ingametalk
+It’s a bomber! A bomber!
+
+
+ingametalk
+It’s a one time offer
+
+
+ingametalk
+It’s an attack
+
+
+ingametalk
+I’ll be back in no time
+
+
+ingametalk
+I’ll be loyal to you, boss.
+
+
+ingametalk
+I’ll do it for ya!
+
+
+ingametalk
+I’ll let you in on a piece of the action
+
+
+ingametalk
+I’ll pay you back!
+
+
+ingametalk
+I’ll pay you.
+
+
+ingametalk
+I’ll return your favor.
+
+
+ingametalk
+I’ll settle for 25% of what you get
+
+
+ingametalk
+I’ll teach you the hard way!
+
+
+ingametalk
+I’m dying...
+
+
+ingametalk
+I’m gonna blow it sky high!
+
+
+ingametalk
+I’m on it
+
+
+ingametalk
+I’m sorry boss
+
+
+ingametalk
+I’m sure you can handle it yourself!
+
+
+ingametalk
+I’m taking care of it
+
+
+ingametalk
+I’m taking half of your business, old man
+
+
+ingametalk
+I’m taking over now
+
+
+ingametalk
+I’m the man! Now come get some more.
+
+
+ingametalk
+I’m unbeatable!
+
+
+ingametalk
+I’m your man.
+
+
+ingametalk
+I’ve got a headache, baby...
+
+
+ingametalk
+I’ve got a headache...
+
+
+ingametalk
+Jarh!
+
+
+ingametalk
+Jeess!
+
+
+ingametalk
+Jesus Christ man, I’m being attacked here
+
+
+ingametalk
+Jesus mio, Jesus mio...
+
+
+ingametalk
+Jesus!
+
+
+ingametalk
+Just what I was waiting for.
+
+
+ingametalk
+Kamikaze...
+
+
+ingametalk
+Kazakee!
+
+
+ingametalk
+Keep the dough coming!
+
+
+ingametalk
+Keep your hands off.
+
+
+ingametalk
+Keep’em coming!
+
+
+ingametalk
+Kill that bastard!
+
+
+ingametalk
+Kill that bendejo!
+
+
+ingametalk
+Kill that mahalo!
+
+
+ingametalk
+Kill that punk!
+
+
+ingametalk
+Kill that sissyass!
+
+
+ingametalk
+Killed by a greaseball!?!
+
+
+ingametalk
+Killed by a punk...
+
+
+ingametalk
+Killing spree!
+
+
+ingametalk
+Knock, knock!
+
+
+ingametalk
+Latest news! Police intensifying manhunt!
+
+
+ingametalk
+Lay down your weapons, NOW!
+
+
+ingametalk
+Lay low.
+
+
+ingametalk
+Leave me alone...
+
+
+ingametalk
+Lemme just catch my breath, buddy...
+
+
+ingametalk
+Let me consider that.
+
+
+ingametalk
+Let me do a piece of work, boss.
+
+
+ingametalk
+Let me do the job, boss.
+
+
+ingametalk
+Let this make the peace!
+
+
+ingametalk
+Let's blow something uup!
+
+
+ingametalk
+Let's get the Geld.
+
+
+ingametalk
+Let's go honey!
+
+
+ingametalk
+Let's make some money!
+
+
+ingametalk
+Let's play some ball!
+
+
+ingametalk
+Let's raise this kid first...
+
+
+ingametalk
+Let's talk to the priest first...
+
+
+ingametalk
+Lets raise this kid first, ok?!
+
+
+ingametalk
+Light up the candles, honey...
+
+
+ingametalk
+Lock the doors. Don’t let anyone inside.
+
+
+ingametalk
+Lock yourself inside. Go, go, go!!
+
+
+ingametalk
+Look Dad! I've lost weight!
+
+
+ingametalk
+Look Mommy, I’m a princess!
+
+
+ingametalk
+Look out!! Watch out!!
+
+
+ingametalk
+Looking good today Boss!
+
+
+ingametalk
+Lunatics!
+
+
+ingametalk
+Madre mio!
+
+
+ingametalk
+Major FBI investigation in Paradise City!
+
+
+ingametalk
+Make your bets! Make your bets!
+
+
+ingametalk
+Mama Miaaaaa!
+
+
+ingametalk
+Mama!
+
+
+ingametalk
+Mamasita nothing is happening...
+
+
+ingametalk
+Mamma ain’t happy now
+
+
+ingametalk
+Mamma mia, we are attacked
+
+
+ingametalk
+Mamma...
+
+
+ingametalk
+Mamma’s on top of it
+
+
+ingametalk
+Man, I gotta get in shape...
+
+
+ingametalk
+Manja this maestro!
+
+
+ingametalk
+Marry me first honey...
+
+
+ingametalk
+Marry me first, baby.
+
+
+ingametalk
+Matalo!
+
+
+ingametalk
+May God curse you all.
+
+
+ingametalk
+Mbahh!
+
+
+ingametalk
+Meeet señor Bazooka!
+
+
+ingametalk
+Meet Mr. Bazooka!
+
+
+ingametalk
+Meet the Hammer!
+
+
+ingametalk
+Mm!?
+
+
+ingametalk
+Mmm, I feel invincible.
+
+
+ingametalk
+Mmph!
+
+
+ingametalk
+Mmpheheh!
+
+
+ingametalk
+Mmrr!
+
+
+ingametalk
+Money money money...
+
+
+ingametalk
+Money, treasures, cars. I can get it all for you!
+
+
+ingametalk
+Motherfu...
+
+
+ingametalk
+Must slow down boss san!
+
+
+ingametalk
+Must slow down boss. I'm sorry!
+
+
+ingametalk
+Must slow down...
+
+
+ingametalk
+My booty... oh, my body...
+
+
+ingametalk
+My dress!
+
+
+ingametalk
+My get up and go just got up and went.
+
+
+ingametalk
+My god, I'm bleeding!
+
+
+ingametalk
+My guns are rusting!
+
+
+ingametalk
+My legs are like rubber.
+
+
+ingametalk
+My legs are rubber, man.
+
+
+ingametalk
+My legs is wobbly.
+
+
+ingametalk
+My nose hairs are getting long.
+
+
+ingametalk
+My shades are busted...
+
+
+ingametalk
+My sunglasses are broken...
+
+
+ingametalk
+NOT interested!
+
+
+ingametalk
+Naaahhh!
+
+
+ingametalk
+Naahaarhg!
+
+
+ingametalk
+Nahh!
+
+
+ingametalk
+Nam-myoho-renge-kyo.
+
+
+ingametalk
+Naohg!
+
+
+ingametalk
+Need backup!
+
+
+ingametalk
+Need help Pops?
+
+
+ingametalk
+Ngddrr!
+
+
+ingametalk
+Nghh!
+
+
+ingametalk
+Nice and easy...
+
+
+ingametalk
+Nice piece.
+
+
+ingametalk
+Niehhh!
+
+
+ingametalk
+Njargh!
+
+
+ingametalk
+Nnaarghhh!
+
+
+ingametalk
+Nnauuuuwww!
+
+
+ingametalk
+Nnauuuw!
+
+
+ingametalk
+Nnnhhrghh!
+
+
+ingametalk
+Nnouhg!
+
+
+ingametalk
+No hanky panky till marriage.
+
+
+ingametalk
+No money!?... Kill that guinea greaseball!!
+
+
+ingametalk
+No more running, please...
+
+
+ingametalk
+No!
+
+
+ingametalk
+No!!
+
+
+ingametalk
+No!! Stoop!!
+
+
+ingametalk
+No...
+
+
+ingametalk
+Nobody gets protection for free, darling
+
+
+ingametalk
+Nobody will notice me.
+
+
+ingametalk
+Nohoaahh!
+
+
+ingametalk
+Noo!
+
+
+ingametalk
+Noo!!
+
+
+ingametalk
+Noo. I'm too young to die...
+
+
+ingametalk
+Noo...
+
+
+ingametalk
+Noooo!
+
+
+ingametalk
+Noooo!!
+
+
+ingametalk
+Noooooo!
+
+
+ingametalk
+Not in front of the child!
+
+
+ingametalk
+Not in front of the kid!
+
+
+ingametalk
+Not now. I've got a headache.
+
+
+ingametalk
+Not now...
+
+
+ingametalk
+Nothing beats this.
+
+
+ingametalk
+Nothing of ammo... we're doomed!
+
+
+ingametalk
+Now I blow you!
+
+
+ingametalk
+Now now... no need for speed man...
+
+
+ingametalk
+Now you work for me
+
+
+ingametalk
+Nrrhg!
+
+
+ingametalk
+Nyet!
+
+
+ingametalk
+OK, I'm convinced. Let's talk business.
+
+
+ingametalk
+OOeenn!
+
+
+ingametalk
+Oaah!
+
+
+ingametalk
+Oaahhu!
+
+
+ingametalk
+Oaar!
+
+
+ingametalk
+Oaar, ehh!
+
+
+ingametalk
+Oaarrghh!
+
+
+ingametalk
+Oaaudr!
+
+
+ingametalk
+Oaauu!
+
+
+ingametalk
+Oaehh!
+
+
+ingametalk
+Oahehh
+
+
+ingametalk
+Oahh!
+
+
+ingametalk
+Oaiii!
+
+
+ingametalk
+Oargh!
+
+
+ingametalk
+Oarrgh!
+
+
+ingametalk
+Oarrhh!
+
+
+ingametalk
+Oarrth!
+
+
+ingametalk
+Oeaahhghh!
+
+
+ingametalk
+Oeihr!
+
+
+ingametalk
+Of course I’ll be your girl!
+
+
+ingametalk
+Of course boss!!
+
+
+ingametalk
+Officer down...
+
+
+ingametalk
+Officer! Help! Help!
+
+
+ingametalk
+Ogh!
+
+
+ingametalk
+Oh he hehh!
+
+
+ingametalk
+Oh my god!
+
+
+ingametalk
+Oh my stomach is drowling.
+
+
+ingametalk
+Oh no!
+
+
+ingametalk
+Oh no! We're low on cash!
+
+
+ingametalk
+Oh no...
+
+
+ingametalk
+Oh noo!
+
+
+ingametalk
+Oh yeah? I hit you!
+
+
+ingametalk
+Oh!
+
+
+ingametalk
+Oh, Goodness.
+
+
+ingametalk
+Oh, drat!
+
+
+ingametalk
+Oh, look... I broke a nail.
+
+
+ingametalk
+Oh, my shillelagh!
+
+
+ingametalk
+Oh, this is sweet.
+
+
+ingametalk
+Oh, this so so boring. I need some... action.
+
+
+ingametalk
+Oh, you break my heart!
+
+
+ingametalk
+Oh, you gotta be kiddin' me...
+
+
+ingametalk
+Oh-yeah, right!
+
+
+ingametalk
+Oh... I'm comin' jesus...
+
+
+ingametalk
+Ohgh!
+
+
+ingametalk
+Ohh oh!
+
+
+ingametalk
+Ohh!
+
+
+ingametalk
+Ohhggh!
+
+
+ingametalk
+Ohhh!
+
+
+ingametalk
+Ohhh, right in the shillelagh!
+
+
+ingametalk
+Ohhh... Dumped by a douche bag...
+
+
+ingametalk
+Ohhhg!
+
+
+ingametalk
+Ohhhhhh!
+
+
+ingametalk
+Ohhhr!
+
+
+ingametalk
+Ohhnnn!
+
+
+ingametalk
+Ohhr!
+
+
+ingametalk
+Ohhrrhh!
+
+
+ingametalk
+Ohohhh!
+
+
+ingametalk
+Ohohouhh!
+
+
+ingametalk
+Ohouh!
+
+
+ingametalk
+Old man river...
+
+
+ingametalk
+One child at a time is enough!
+
+
+ingametalk
+One drop is enough.
+
+
+ingametalk
+Oohh!
+
+
+ingametalk
+Oohhggh!
+
+
+ingametalk
+Oohhh!
+
+
+ingametalk
+Oohlala what a man you are!
+
+
+ingametalk
+Oooaaarggh!
+
+
+ingametalk
+Oooh, look who just scored!
+
+
+ingametalk
+Oooorh, no air bags!
+
+
+ingametalk
+Ooouuhhhh!
+
+
+ingametalk
+Oooy...
+
+
+ingametalk
+Oorh!
+
+
+ingametalk
+Oouhh!
+
+
+ingametalk
+Open the gates, here I come...
+
+
+ingametalk
+Orh man...
+
+
+ingametalk
+Orh!
+
+
+ingametalk
+Orh, man.
+
+
+ingametalk
+Orrh!
+
+
+ingametalk
+Ouch!
+
+
+ingametalk
+Ouch! That really hurt!
+
+
+ingametalk
+Ouch. That was really painful!
+
+
+ingametalk
+Ouff!
+
+
+ingametalk
+Ough!
+
+
+ingametalk
+Ouh ouh ouh!
+
+
+ingametalk
+Ouh!
+
+
+ingametalk
+Ouhh!
+
+
+ingametalk
+Ourh!
+
+
+ingametalk
+Outta my way!
+
+
+ingametalk
+Ouu!
+
+
+ingametalk
+Ouuch!
+
+
+ingametalk
+Ouuh!
+
+
+ingametalk
+Ouuhahh!
+
+
+ingametalk
+Ouuog!
+
+
+ingametalk
+Over here, I got some news for you buddy.
+
+
+ingametalk
+Over my dead body!
+
+
+ingametalk
+Oy vey ismier.
+
+
+ingametalk
+Oy vey...
+
+
+ingametalk
+Oy, my aching bones.
+
+
+ingametalk
+Ozz!
+
+
+ingametalk
+Padre mio... this is it...
+
+
+ingametalk
+Pappa wouldn’t like you anyway...
+
+
+ingametalk
+Parles vous les hanky panky?
+
+
+ingametalk
+Pay attention when I talk, eh!
+
+
+ingametalk
+Pay or die
+
+
+ingametalk
+Pay up greaseball!
+
+
+ingametalk
+Pay up, old man.
+
+
+ingametalk
+Phew! This bag is heavy...
+
+
+ingametalk
+Phew! gotta catch my breath...
+
+
+ingametalk
+Please don't shoot me!
+
+
+ingametalk
+Please kill Carlos for me!
+
+
+ingametalk
+Please not now.
+
+
+ingametalk
+Please!!
+
+
+ingametalk
+Police!!!
+
+
+ingametalk
+Pop goes the weasel!
+
+
+ingametalk
+Praise the Lord!
+
+
+ingametalk
+Prepare to die!
+
+
+ingametalk
+Pretty.
+
+
+ingametalk
+Protect me!
+
+
+ingametalk
+Prrh!
+
+
+ingametalk
+Pssst I got some hot stuff for ya.
+
+
+ingametalk
+Put that away!
+
+
+ingametalk
+Que bella!
+
+
+ingametalk
+Que honda vato?
+
+
+ingametalk
+Read all about it! Police on high alert!
+
+
+ingametalk
+Real nice, man.
+
+
+ingametalk
+Remember the 10 commandments!
+
+
+ingametalk
+Remember to pay, now!
+
+
+ingametalk
+Rockabye baby…
+
+
+ingametalk
+Rrr!
+
+
+ingametalk
+Safe sex, baby, understood?
+
+
+ingametalk
+Salutations, Master Boss.
+
+
+ingametalk
+Samurai...
+
+
+ingametalk
+Save it for the honeymoon, honey.
+
+
+ingametalk
+Save it for the honeymoon...
+
+
+ingametalk
+Say good night!
+
+
+ingametalk
+Say goodbye to mamma for me...
+
+
+ingametalk
+Say goodbye to mamma!
+
+
+ingametalk
+Sayonara...
+
+
+ingametalk
+Seven points a week!
+
+
+ingametalk
+Shalom my friend.
+
+
+ingametalk
+Shhhhhh...
+
+
+ingametalk
+Shiit!
+
+
+ingametalk
+Shiit.
+
+
+ingametalk
+Shit!
+
+
+ingametalk
+Shit.
+
+
+ingametalk
+Shoot to kill!
+
+
+ingametalk
+Should I by you a hotel room, hot stuff?
+
+
+ingametalk
+Show me the money little girl
+
+
+ingametalk
+Show me the money!
+
+
+ingametalk
+Show me what you can do - upstairs!
+
+
+ingametalk
+Shut it off, now!!
+
+
+ingametalk
+Si si, of course.
+
+
+ingametalk
+Sign here and nobody gets hurt, capiche?
+
+
+ingametalk
+Sign me up for the special olympics.
+
+
+ingametalk
+Sign the contract if ya wanna stay in business
+
+
+ingametalk
+Sleep tight...
+
+
+ingametalk
+Slow down already...
+
+
+ingametalk
+Slow down you bastard!
+
+
+ingametalk
+Slow down!
+
+
+ingametalk
+Slow down! Agh!
+
+
+ingametalk
+Slow down!!
+
+
+ingametalk
+Slow down.
+
+
+ingametalk
+Slow that freakin' car down!
+
+
+ingametalk
+Smoke the wuss, pansy ass!
+
+
+ingametalk
+So close to my pension...
+
+
+ingametalk
+So, do we have a deal?!
+
+
+ingametalk
+Somebody has to stay and take care of business.
+
+
+ingametalk
+Sonnuva bitch, I’m dying here..
+
+
+ingametalk
+Sonnuva!
+
+
+ingametalk
+Sonnuva!...
+
+
+ingametalk
+Sonnuva...
+
+
+ingametalk
+Sonny's gonna take good care of you
+
+
+ingametalk
+Soon we'll meet my sweet lord...
+
+
+ingametalk
+Soon we'll meet, lord. I'm comin' Jesus..
+
+
+ingametalk
+Spirito santo.
+
+
+ingametalk
+Spread'em and weep, buster!!
+
+
+ingametalk
+Step outta the car now you bastard!
+
+
+ingametalk
+Stooooooooooop!
+
+
+ingametalk
+Stooop the vehicle!
+
+
+ingametalk
+Stop shooting. There’s no need for violence.
+
+
+ingametalk
+Stop the car!
+
+
+ingametalk
+Stop the car!!!
+
+
+ingametalk
+Stop the vehicle! Aargghh!
+
+
+ingametalk
+Stronso!...
+
+
+ingametalk
+Sunnovab...
+
+
+ingametalk
+Sunnovabitch!
+
+
+ingametalk
+Sure, I’ll do it!
+
+
+ingametalk
+Suzuki.
+
+
+ingametalk
+Suzuki...
+
+
+ingametalk
+Sweet Mamma!
+
+
+ingametalk
+Take care!
+
+
+ingametalk
+Take cover!
+
+
+ingametalk
+Take it easy man!
+
+
+ingametalk
+Take it like a man.
+
+
+ingametalk
+Take that you brute!
+
+
+ingametalk
+Take this you turd!!
+
+
+ingametalk
+Take this you turkey!!
+
+
+ingametalk
+Take your time comin' back.
+
+
+ingametalk
+Talk to the boss sweetheart!
+
+
+ingametalk
+Teejj!
+
+
+ingametalk
+Thaddaboy grease the palms!
+
+
+ingametalk
+Thank you so much boss san!
+
+
+ingametalk
+Thanks a lot boss!
+
+
+ingametalk
+Thanks boss!
+
+
+ingametalk
+Thanks boss.
+
+
+ingametalk
+Thanks man!
+
+
+ingametalk
+That didn't hurt!
+
+
+ingametalk
+That freak shouldn't be giving me freakin' orders!
+
+
+ingametalk
+That guy ain't one of ours!
+
+
+ingametalk
+That guy is not a friend of ours...
+
+
+ingametalk
+That hurt!
+
+
+ingametalk
+That's enough...
+
+
+ingametalk
+That's gonna leave a mark.
+
+
+ingametalk
+That's it... no more.
+
+
+ingametalk
+That's it... you're a joke.
+
+
+ingametalk
+That's not nice!
+
+
+ingametalk
+That's what I'm talkin'bout.
+
+
+ingametalk
+That’s a nice gun
+
+
+ingametalk
+The boss wants to see ya! Now!
+
+
+ingametalk
+The boss wants you to disappear!
+
+
+ingametalk
+The dragon whips its tail.
+
+
+ingametalk
+The dragon whips its tail...
+
+
+ingametalk
+The first sign is nausea.
+
+
+ingametalk
+The greaseball wont pay?! Kill that Italian bastard!
+
+
+ingametalk
+There go my wheels!
+
+
+ingametalk
+There goes transportation!
+
+
+ingametalk
+There you go!
+
+
+ingametalk
+There! There! A leader!
+
+
+ingametalk
+There's got to be a pocket to pick somewhere.
+
+
+ingametalk
+There's the criminal!
+
+
+ingametalk
+There's the culprit!
+
+
+ingametalk
+There's the guy!
+
+
+ingametalk
+There's their boss!
+
+
+ingametalk
+There’s the mole. Get him guys...
+
+
+ingametalk
+They are shooting at us!
+
+
+ingametalk
+They call me... unstoppable.
+
+
+ingametalk
+They haven't detected me...
+
+
+ingametalk
+They never covered this at the academy...
+
+
+ingametalk
+They won't recognize me!
+
+
+ingametalk
+They're crazy!
+
+
+ingametalk
+They're shootin'!
+
+
+ingametalk
+They’ll never notice the difference...
+
+
+ingametalk
+Things are going very well Boss.
+
+
+ingametalk
+Things are not looking so good.
+
+
+ingametalk
+Things that make you go boom!
+
+
+ingametalk
+This ain't your cup o' tea, sweetheart.
+
+
+ingametalk
+This dynamite is heavy...
+
+
+ingametalk
+This is good stuff!
+
+
+ingametalk
+This is killing me...
+
+
+ingametalk
+This is the house of the lord!
+
+
+ingametalk
+This sucks!
+
+
+ingametalk
+This will do nicely.
+
+
+ingametalk
+This will hurt!
+
+
+ingametalk
+This will work!
+
+
+ingametalk
+Throwin' in the towel.
+
+
+ingametalk
+Tick, tock, tick, tock. He he he he.
+
+
+ingametalk
+Time is money. What for am I just standing here?
+
+
+ingametalk
+Time is money...
+
+
+ingametalk
+Time sure is fun when you're havin' flies.
+
+
+ingametalk
+Time to die!
+
+
+ingametalk
+Time to get a whuppin'.
+
+
+ingametalk
+Time to meditate.
+
+
+ingametalk
+To serve and protect...
+
+
+ingametalk
+To the mattresses, a-ha!
+
+
+ingametalk
+To the mattresses, everybody!
+
+
+ingametalk
+To the mattresses, pronto pronto!
+
+
+ingametalk
+Too much borsch for breakfast...
+
+
+ingametalk
+Tsaargh!
+
+
+ingametalk
+Tseehg!
+
+
+ingametalk
+Tsh!
+
+
+ingametalk
+Tsseh!
+
+
+ingametalk
+Tssrrh!
+
+
+ingametalk
+Tsuegh!
+
+
+ingametalk
+U going doown sucker!
+
+
+ingametalk
+U one deadass sucker!
+
+
+ingametalk
+U-huh!
+
+
+ingametalk
+Uaaaadrr!
+
+
+ingametalk
+Uaaaarghh aaargh!
+
+
+ingametalk
+Uaaaarghh!
+
+
+ingametalk
+Uaaarggh!
+
+
+ingametalk
+Uaaarghh!
+
+
+ingametalk
+Uaadhh!
+
+
+ingametalk
+Uaar!
+
+
+ingametalk
+Uaargh!
+
+
+ingametalk
+Uaarh!
+
+
+ingametalk
+Uaarh, aah!
+
+
+ingametalk
+Uaauu!
+
+
+ingametalk
+Uaddr!
+
+
+ingametalk
+Uaddrr!
+
+
+ingametalk
+Uadrr!
+
+
+ingametalk
+Uahaha!
+
+
+ingametalk
+Uahh!
+
+
+ingametalk
+Uaih!
+
+
+ingametalk
+Uaoo!
+
+
+ingametalk
+Uar!
+
+
+ingametalk
+Udargh!
+
+
+ingametalk
+Uddr, ehh!
+
+
+ingametalk
+Udhhrr!
+
+
+ingametalk
+Udrhhh!
+
+
+ingametalk
+Udrhhhhh!
+
+
+ingametalk
+Udrr!
+
+
+ingametalk
+Udrrhhh!
+
+
+ingametalk
+Uggh!
+
+
+ingametalk
+Ugh!
+
+
+ingametalk
+Ugvv!
+
+
+ingametalk
+Uh
+
+
+ingametalk
+Uh!
+
+
+ingametalk
+Uhdrr!
+
+
+ingametalk
+Uhg!
+
+
+ingametalk
+Uhgh!
+
+
+ingametalk
+Uhh!
+
+
+ingametalk
+Uhhehrr!
+
+
+ingametalk
+Uhhh!
+
+
+ingametalk
+Uhhohhh!
+
+
+ingametalk
+Uhhr uhhh!
+
+
+ingametalk
+Uhhr!
+
+
+ingametalk
+Uhhrhh!
+
+
+ingametalk
+Uhhrr!
+
+
+ingametalk
+Uhr!
+
+
+ingametalk
+Uhrr!
+
+
+ingametalk
+Uhruh!
+
+
+ingametalk
+Uhudrr!
+
+
+ingametalk
+Uhuhg!
+
+
+ingametalk
+Ui!
+
+
+ingametalk
+Uncle told me what to do!
+
+
+ingametalk
+Uogh!
+
+
+ingametalk
+Uohg!
+
+
+ingametalk
+Uohh!
+
+
+ingametalk
+Uoogghhh!
+
+
+ingametalk
+Uoor, hdrr!
+
+
+ingametalk
+Uorgh!
+
+
+ingametalk
+Uorhh!
+
+
+ingametalk
+Ur!
+
+
+ingametalk
+Urg!
+
+
+ingametalk
+Urgh!
+
+
+ingametalk
+Urh!
+
+
+ingametalk
+Urhg!
+
+
+ingametalk
+Urr!
+
+
+ingametalk
+Urrg!
+
+
+ingametalk
+Urrgh!
+
+
+ingametalk
+Urrhg!
+
+
+ingametalk
+Urrhh!
+
+
+ingametalk
+Uu!
+
+
+ingametalk
+Uuaarr, Brrb!
+
+
+ingametalk
+Uughh!
+
+
+ingametalk
+Uuh, you are so romantic...
+
+
+ingametalk
+Uuh...
+
+
+ingametalk
+Uuhh!
+
+
+ingametalk
+Uui!
+
+
+ingametalk
+Uuo!
+
+
+ingametalk
+Uur!
+
+
+ingametalk
+Uurgh!
+
+
+ingametalk
+Uurr!
+
+
+ingametalk
+Uuuhrr!
+
+
+ingametalk
+Uuuuah...
+
+
+ingametalk
+Very nice man!
+
+
+ingametalk
+Vinnie is expecting me!
+
+
+ingametalk
+Violence doesn't solve anything!
+
+
+ingametalk
+Waddaya need bro?
+
+
+ingametalk
+Waddup man?
+
+
+ingametalk
+Wait for me pappa!
+
+
+ingametalk
+Walle walle.
+
+
+ingametalk
+Wanna fool around sweetheart?
+
+
+ingametalk
+Wanna party?
+
+
+ingametalk
+Watch out!
+
+
+ingametalk
+Watch out!!
+
+
+ingametalk
+Watch out!! Look out!!
+
+
+ingametalk
+Watch where you' goin'!!
+
+
+ingametalk
+Wauw!
+
+
+ingametalk
+Wazzup brother?
+
+
+ingametalk
+We are being attacked
+
+
+ingametalk
+We are under attack!
+
+
+ingametalk
+We gotta go to the church first!
+
+
+ingametalk
+We have problem, Mangano.
+
+
+ingametalk
+We must defend ourselves!
+
+
+ingametalk
+We must fight back!
+
+
+ingametalk
+We must talk Mangano san.
+
+
+ingametalk
+We'll meet soon, sweet lord...
+
+
+ingametalk
+We're not even married!
+
+
+ingametalk
+We're under fire!
+
+
+ingametalk
+We’ll make your business flourish
+
+
+ingametalk
+What a beautiful piece of work...
+
+
+ingametalk
+What am I a freakin' statue or somethin'?
+
+
+ingametalk
+What am I, his stooge?
+
+
+ingametalk
+What are we waitin' for dad!?
+
+
+ingametalk
+What do you think you'r doin' man?
+
+
+ingametalk
+What do you want me to do?
+
+
+ingametalk
+What the hell! A ninja!
+
+
+ingametalk
+What the hell!!
+
+
+ingametalk
+What the hell!?!
+
+
+ingametalk
+What the hell's he doin' with that dynamite!
+
+
+ingametalk
+What up?
+
+
+ingametalk
+What!? No more bullets!?
+
+
+ingametalk
+What'd I do to you?
+
+
+ingametalk
+What's goin' on man!?
+
+
+ingametalk
+What's that sissyass doin in here?
+
+
+ingametalk
+What? Yoo gonna bitch slap me now!?
+
+
+ingametalk
+Whatever you say.
+
+
+ingametalk
+Whatever. I need to go workout.
+
+
+ingametalk
+What’s with ya babbo, don’t wanna pay?
+
+
+ingametalk
+Where did I put my throwing star?
+
+
+ingametalk
+Where is Rudolf Nureyev when you need him?
+
+
+ingametalk
+Where was the backup...
+
+
+ingametalk
+Where's a rigshaw when you need one?
+
+
+ingametalk
+Where's the finish line?
+
+
+ingametalk
+Which way to the spaghetti factory?
+
+
+ingametalk
+Who are you? Jack the ripper?...
+
+
+ingametalk
+Who do I look like, Pele?
+
+
+ingametalk
+Who do you want me to wack Dad!
+
+
+ingametalk
+Who does this guy think he is bossin' me around?
+
+
+ingametalk
+Who taught you how to drive!?
+
+
+ingametalk
+Who the man!
+
+
+ingametalk
+Who wants to die next?
+
+
+ingametalk
+Whoa! Can't run any more...
+
+
+ingametalk
+Whoa! I need to exercise more...
+
+
+ingametalk
+Whoa! What a cool gun dad... Can I borrow it!?
+
+
+ingametalk
+Whoa, where did that go?
+
+
+ingametalk
+Whoo!
+
+
+ingametalk
+Why don't you just take care of that yourself, OK?
+
+
+ingametalk
+Why should I pay you for anything?
+
+
+ingametalk
+Why would I wanna pay you?
+
+
+ingametalk
+Why?...
+
+
+ingametalk
+Wiseguy...
+
+
+ingametalk
+Woouww!
+
+
+ingametalk
+Woow!
+
+
+ingametalk
+Woow!!
+
+
+ingametalk
+Wow!
+
+
+ingametalk
+Wow!!
+
+
+ingametalk
+Wow-wooow!!
+
+
+ingametalk
+Wudu!
+
+
+ingametalk
+Wuduuuu!!
+
+
+ingametalk
+Wuhahaa!
+
+
+ingametalk
+Ya bastard...
+
+
+ingametalk
+Yahh!
+
+
+ingametalk
+Yaiks!
+
+
+ingametalk
+Yeaahh shake it, baby!
+
+
+ingametalk
+Yeah sa-weet!
+
+
+ingametalk
+Yeah!
+
+
+ingametalk
+Yeah, I wanna be on top of it!
+
+
+ingametalk
+Yeah, take me home to mamma!
+
+
+ingametalk
+Yeah, these are my favourite guns.
+
+
+ingametalk
+Yeah, walking is not so bad you know.
+
+
+ingametalk
+Yeah, who the man! I said, who the man!
+
+
+ingametalk
+Yeah, who’s the big earner now?
+
+
+ingametalk
+Yeah.
+
+
+ingametalk
+Yeai!
+
+
+ingametalk
+Yeea-he he he!
+
+
+ingametalk
+Yeehaw!
+
+
+ingametalk
+Yes Boss san.
+
+
+ingametalk
+Yes boss?
+
+
+ingametalk
+Yes yes!
+
+
+ingametalk
+Yes!
+
+
+ingametalk
+Yes, yees..
+
+
+ingametalk
+Yes, yes of course…
+
+
+ingametalk
+Yes.
+
+
+ingametalk
+Yieeeehaaaaaaaaaaaa!
+
+
+ingametalk
+Yo brother.
+
+
+ingametalk
+Yo wazzup?
+
+
+ingametalk
+Yoehh!
+
+
+ingametalk
+You Two-timing sonnuva bitch!
+
+
+ingametalk
+You ain't so baad.
+
+
+ingametalk
+You ain't so bad-ass.
+
+
+ingametalk
+You are dealing with me now
+
+
+ingametalk
+You are doing business in my territory, so you pay
+
+
+ingametalk
+You are not fit for this kind of business.
+
+
+ingametalk
+You are not my type anyway...
+
+
+ingametalk
+You are so sweet...
+
+
+ingametalk
+You are under arreeeeeest!
+
+
+ingametalk
+You are under arrest!
+
+
+ingametalk
+You are wasting my time loser!
+
+
+ingametalk
+You beast!
+
+
+ingametalk
+You better leave now!
+
+
+ingametalk
+You better leave now.
+
+
+ingametalk
+You call me boss from now on!
+
+
+ingametalk
+You can count on me!
+
+
+ingametalk
+You can still surrender!
+
+
+ingametalk
+You can't escape!
+
+
+ingametalk
+You can’t do that in here!
+
+
+ingametalk
+You couldn’t afford me anyway!
+
+
+ingametalk
+You dare to fight Romano!
+
+
+ingametalk
+You do business with me from now on
+
+
+ingametalk
+You don't even have a safehouse!
+
+
+ingametalk
+You don't look like a business kinda guy.
+
+
+ingametalk
+You don't own me.
+
+
+ingametalk
+You done!?
+
+
+ingametalk
+You freakin' traitor! Die!!!
+
+
+ingametalk
+You get half and I get half.
+
+
+ingametalk
+You give me half of everything from now on
+
+
+ingametalk
+You goddamn...
+
+
+ingametalk
+You goin' doown sucker!
+
+
+ingametalk
+You gonna die hear me?
+
+
+ingametalk
+You got it!
+
+
+ingametalk
+You gotta spend money to earn money
+
+
+ingametalk
+You have dishonoured me.
+
+
+ingametalk
+You have received divine assistance!
+
+
+ingametalk
+You hit like a sissy!
+
+
+ingametalk
+You know the way to Chinatown?
+
+
+ingametalk
+You look like a weener anyway!
+
+
+ingametalk
+You look like you in need of some protection
+
+
+ingametalk
+You lookin' at me punk!?
+
+
+ingametalk
+You make O'Hara very happy!
+
+
+ingametalk
+You making problems, Muchacho!?
+
+
+ingametalk
+You messing up, Muchacho!?
+
+
+ingametalk
+You motherf...
+
+
+ingametalk
+You move to fast for an old man...
+
+
+ingametalk
+You probably can't even read!
+
+
+ingametalk
+You ready to talk about it!?
+
+
+ingametalk
+You ripped my nylon!
+
+
+ingametalk
+You shamed my family...
+
+
+ingametalk
+You shootin' at me punk!?
+
+
+ingametalk
+You should drive more carefully!
+
+
+ingametalk
+You still living at home!!?
+
+
+ingametalk
+You think that hurts Sonny!?
+
+
+ingametalk
+You think that hurts me?
+
+
+ingametalk
+You think that hurts!?
+
+
+ingametalk
+You think that hurts?!
+
+
+ingametalk
+You think you're a tough boss!
+
+
+ingametalk
+You want a piece of me?
+
+
+ingametalk
+You want me to use a stick?
+
+
+ingametalk
+You want more of this!?
+
+
+ingametalk
+You want some of this?
+
+
+ingametalk
+You want to fight O'Hara!?
+
+
+ingametalk
+You' going doown!!
+
+
+ingametalk
+You're a mamma's boy Mangano!
+
+
+ingametalk
+You're a sissy!
+
+
+ingametalk
+You're ass is mine thief!
+
+
+ingametalk
+You're crazy!? Watch out!!
+
+
+ingametalk
+You're dead dead dead!
+
+
+ingametalk
+You're goin' down!
+
+
+ingametalk
+You're going to say it, and I'll have sex elsewhere.
+
+
+ingametalk
+You're hurting me!
+
+
+ingametalk
+You're messin' me up!
+
+
+ingametalk
+You're my Italian stallion!
+
+
+ingametalk
+You're my prince...
+
+
+ingametalk
+You're not a gangster now are ya!
+
+
+ingametalk
+You're spoiling my suit here!
+
+
+ingametalk
+You've convinced me. We'll talk business.
+
+
+ingametalk
+Your ass is mine!
+
+
+ingametalk
+Your mutha!
+
+
+ingametalk
+Your wish is my command!
+
+
+ingametalk
+You’ll find that I can be very persuasive
+
+
+ingametalk
+You’ll never make partner here.
+
+
+ingametalk
+You’re a good greaseball. Make sure you stay that way.
+
+
+ingametalk
+You’re violating federal law!
+
+
+ingametalk
+You’re walking too fast, Mamma!
+
+
+ingametalk
+Yoyo-ma..
+
+
+ingametalk
+Yoyo-ma...
+
+
+ingametalk
+Yuahhh!
+
+
+ingametalk
+Yuhoh!
+
+
+ingametalk
+Yuorr, hddr!
+
+
+ingametalk
+asthma activated...
+
+
+ingametalk
+do do do do do doo,  do do do do doo!
+
+
+ingametalk
+eaahhh!
+
+
+ingametalk
+hehehe, handy little weapon I got here!
+
+
+ingametalk
+hmm mm doo hh hh thats amoree!
+
+
+ingametalk
+hmmm hmmm huhmmm!
+
+
+ingametalk
+jearr!
+
+
+ingametalk
+mphf!
+
+
+ingametalk
+nrrgh!
+
+
+ingametalk
+soon we’ll meet sweet lord...
+
+
+splashscreen
+LITTLE ITALY - ENTIRE AREA
+
+
+splashscreen
+START
+
+
+npcbossdialog
+First of all I want to thank you very much for your time Don! I hope your family is well and that business is good. For my part, I cannot complain except for a small... problem. Is it possible that the great Don would help me get rid of this... troublesome individual? If you help me, I will swear you allegiance.
+
+
+npcbossdialog
+Pick up that package now! And get a move on!
+
+
+internationaldialog
+Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill him you will get $%1 and %2 %3
+
+
+internationaldialog
+Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill the bastard I'll give you %1 %2
+
+
+onscreenmessage
+YOU COULD NOT AFFORD THIS OFFER!
+
+
+helptext
+Disable recruitment of %s
+
+
+helptext
+Embarrassing Pictures - Shot at the Hotels and Brothels
+
+
+helptext
+Luxury Food - Produced at the Import/Exports
+
+
+helptext
+Stolen Jewelry - Provided by the Jewelers
+
+
+charactertype
+Dancer
+
+
+charactertype
+Streetgirl
+
+
+ingameui
+$%d
+
+
+vehicletype
+Military Vehicle
+
+
+vehicletype
+Runabout
+
+
+vehicletype
+Sports Car
+
+
+hint
+Drive-by: Drive with "W, A, S, D" and shoot with the mouse!
+
+
+hint
+Steal: Select Thief and Right-Click on a car!
+
+
+ressourcetype
+Assassins
+
+
+ressourcetype
+Bazooka Units
+
+
+ressourcetype
+Black Widows
+
+
+ressourcetype
+Bodyguards
+
+
+ressourcetype
+PIECE
+
+
+ressourcetype
+Snipers
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_ADTakeOver.png
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_AlreadyExtorted.png
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_Extort.png
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_NotPossibleExtort.png
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_TakeOver.png
+
+
+filename
+data/user_interface/winlose/familygone.png
+
+
+ingameui
+Cost: $%d
+
+
+npcbossdialog
+I’ve been THINKING about getting into the eatin’ business! I want you to make a visit to this RESTAURANT and tell the owner that we want IN on his biz. If all HELL breaks loose, remember to hide behind anything you can find and take COVER!!! Look at your MAP to find it. Go!!!
+
+
+preplayui
+Favor Bouncer
+
+
+filename
+data/user_interface/dialogs/Dialog_NPC_RETakeOver.png
+
+
+npcbossdialog
+Did I tell you to make your OWN decisions?! Did I!?
+
+
+npcbossdialog
+He has ratted to the police you fool.
+
+
+npcbossdialog
+Hello there you old Scoundrel! Have you been busy beating up innocent civilians lately? Ha, ha, ha!  We'll as you know I too have a business to attend and I'll need a little donation from you as well to keep it running! Let's say... $3000. Pay up you freakin' Italian bastard or you'll feel the famous Irish hospitality!
+
+
+npcbossdialog
+Hi good looking! My interests are WATER SPORTS and para-gliding! But yesterday my surf board broke and I can't AFFORD to get it fixed. Can you PAY for it big guy? It only COSTS $%d, and if you pay I'll be yours FOREVER.
+
+
+npcbossdialog
+We're in TROUBLE again kiddo! It seems that more and more BASTARDS are willing to squeal to the POLICE about our business ACTIVITIES. We can't have that! I want you to kill those bastards right now! If you use the CAR you'll get around town faster. You up for a little DRIVE-BY SHOOTING?
+
+
+internationaldialog
+1 %2 and $%3
+
+
+internationaldialog
+A. Callas
+
+
+internationaldialog
+A. Minkowski
+
+
+internationaldialog
+F. Xiao
+
+
+internationaldialog
+G. King
+
+
+internationaldialog
+I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %2 worthy OPPONENTS and I'll will pay you $%1 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?
+
+
+internationaldialog
+I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %3 worthy OPPONENTS and I'll will pay you %1 %2 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?
+
+
+internationaldialog
+I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %4 worthy OPPONENTS and I'll will pay you $%1 and %2 %3 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?
+
+
+internationaldialog
+R. Fantino
+
+
+internationaldialog
+R. Teshigahara
+
+
+internationaldialog
+V. Schwarzchild
+
+
+onscreenmessage
+Chief of Police is getting impatient!
+
+
+onscreenmessage
+Chief of Police is waiting in your safehouse!
+
+
+onscreenmessage
+Only Vincenzo can use the phone!!
+
+
+onscreenmessage
+Time is up!
+
+
+onscreenmessage
+YOU GOT %d BULLETS!
+
+
+onscreenmessage
+YOU GOT %d DUMDUM BULLETS!
+
+
+onscreenmessage
+YOU GOT %d EXPLOSIVE BULLETS!
+
+
+onscreenmessage
+YOU GOT %d EXPLOSIVES!
+
+
+onscreenmessage
+YOU GOT %d MEDKITS!
+
+
+onscreenmessage
+YOU GOT %d POISON!
+
+
+onscreenmessage
+YOU HAVE COMPLETED YOUR TASK!
+
+
+onscreenmessage
+You do not have $%d!
+
+
+helptext
+Disarm bomb
+
+
+helptext
+Fake Designer Clothes - Tailored in the Fashion Boutiques
+
+
+helptext
+I wanna talk to you!
+
+
+helptext
+Place timebomb
+
+
+helptext
+[F5] Change all to hold-fire
+
+
+charactertype
+Croupier
+
+
+charactertype
+Distiller
+
+
+charactertype
+Loanshark
+
+
+charactertype
+Spouse
+
+
+weapontype
+2 Revolvers
+
+
+weapontype
+2 Revolvers (S)
+
+
+weapontype
+2 Semi-automatic
+
+
+weapontype
+2 Tommyguns
+
+
+weapontype
+2 Tommyguns (S)
+
+
+weapontype
+Semi-automatic
+
+
+weapontype
+Tommygun
+
+
+ingameui
+Are you sure you want to QUIT Gangland?
+
+
+preplayui
+Connection problems: Waiting for server to kick player in about %d s...
+
+
+preplayui
+Enter Serial Key
+
+
+preplayui
+Exit
+
+
+preplayui
+Family Units
+
+
+preplayui
+LAST CONQUEST RESULT
+
+
+preplayui
+LAST CONQUEST RESULTS
+
+
+preplayui
+Proceed
+
+
+preplayui
+Quit current session?
+
+
+preplayui
+Super Units
+
+
+preplayui
+born
+
+
+preplayui
+died
+
+
+ingameui
+Are you sure you want to END this game?
+
+
+ingameui
+Are you sure you want to RESTART this game?
+
+
+ingameui
+Bought
+
+
+ingameui
+Chief Of Police
+
+
+ingameui
+Here you are!
+
+
+ingameui
+I'll pay!
+
+
+ingameui
+Pay your 'taxes'
+
+
+mapdescription
+$1,000,000!
+
+
+mapdescription
+All Buildings
+
+
+mapdescription
+Marlon Twins
+
+
+mapdescription
+TEST
+
+
+mapdescription
+TEST MAP
+
+
+ingametalk
+Anything you say boss...
+
+
+ingametalk
+Cat rescued by brave fireman!
+
+
+ingametalk
+Gangland sells 10.000.000 copies!
+
+
+ingametalk
+Good work.
+
+
+ingametalk
+Here you go.
+
+
+ingametalk
+Here.
+
+
+ingametalk
+Horse wins national lottery!
+
+
+ingametalk
+My arm is hurting!
+
+
+ingametalk
+Ok.
+
+
+ingametalk
+Ok..
+
+
+ingametalk
+Peace and quiet in Paradise City!
+
+
+ingametalk
+The streets are safe in Paradise City!
+
+
+splashscreen
+A big fight is eminent... Sonny has barricaded himself in the southwest part of town, and you know he’s WAITING for you. You call up grandpa and ask his advice. Your heart says no to fighting Sonny, but grandpa says yes. As you hang up the phone, you WONDER how life would have been if you weren’t born in SICILY…You regain your composure and focus on the task at hand: The killing of your own brother...
+A big fight is imminent... Sonny has barricaded himself in the southwest part of town, and you know he’s WAITING for you. You call up grandpa and ask his advice. Your heart says no to fighting Sonny, but grandpa says yes. As you hang up the phone, you WONDER how life would have been if you weren’t born in SICILY…You regain your composure and focus on the task at hand: The killing of your own brother...
+
+splashscreen
+Adapt, improvise and OVERCOME to become KING of the SUBURBS!
+
+
+splashscreen
+BLACK BOSS
+
+
+splashscreen
+COLUMBIAN BOSS
+
+
+splashscreen
+DARK DREAMS...
+
+
+splashscreen
+DEATH OF A BROTHER...
+
+
+splashscreen
+FOUR GANGS ON A PICNIC!
+
+
+splashscreen
+GO ON!
+
+
+splashscreen
+I'm IMPRESSED my Friend! You can count on the help of my bombers in the future!
+
+
+splashscreen
+IT'S RAINING.
+
+
+splashscreen
+JEWISH BOSS
+
+
+splashscreen
+KILL ‘EM ALL!
+
+
+splashscreen
+LITTLE ITALY - SOUTH WEST AREA
+
+
+splashscreen
+Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \nThere are two SAFEHOUSES in this area.
+
+
+splashscreen
+NOTHING IS SACRED!
+
+
+splashscreen
+RUSSIAN BOSS
+
+
+splashscreen
+SAKURAI MUST DIE!...
+
+
+splashscreen
+SHOWDOWN IN THE HOOD!
+
+
+splashscreen
+SICILIAN BOSS
+
+
+splashscreen
+SWEET SONNY!
+
+
+splashscreen
+Steal some WHEELS and run down the COMPETITION!
+
+
+splashscreen
+THE DOCKS - ENTIRE AREA
+
+
+splashscreen
+THE DOCKS - NORTH AND CENTRAL AREA I
+
+
+splashscreen
+THE END.
+
+
+splashscreen
+THE SUBURBS - NORTH EAST AREA
+
+
+splashscreen
+That night, the NIGHTMARES return - Chico and Vincenzo screaming in the flames of hell. You wake up covered in sweat and fortunately your WIFE is there to comfort you. You fall into her arms resting peacefully until dawn. As you wake up, you realize this is the day you’ll have to take the LIFE of your second brother. SORROW and FEAR overwhelm you. You know that Marlon Twins lives to the southeast and decide to go there as soon as you’re mobilized.
+
+
+splashscreen
+The Strip - North Area
+
+
+splashscreen
+The Strip - Northwest Area
+
+
+splashscreen
+The Strip - South and Cental Area
+
+
+splashscreen
+The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \nThere are four SAFEHOUSES in the area.
+
+
+splashscreen
+The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \nThere are three SAFEHOUSES in the area.
+
+
+splashscreen
+There are lots of places to HIDE. But nowhere to RUN...
+
+
+splashscreen
+Very good! Infiltrators are POWERFUL units huh!? And now you can get them into your family!
+
+
+splashscreen
+Very good! Poison is very efficient huh? You can now get Assassins in the future.
+
+
+splashscreen
+Very good! You have earned my respect! From now on you can count on the help of my businessmen!
+
+
+splashscreen
+YOU WANNA PLAY CHICKEN?
+
+
+splashscreen
+YOU WILL BURN IN HELL!
+
+
+splashscreen
+You BURIED your love while the sky wept over the loss of her beauty. You feel cold inside. In your mind the only reasonable explanation to this tragedy is that Romano is RESPONSIBLE. Somehow, he must have gotten inside the safehouse and killed her. And Vincenzo --- where is he? Romano probably KIDNAPPED him to get the ransom that Yoshimutse never got. Can it be? Can your brother have transformed into a BEAST?
+
+
+splashscreen
+You do have balls Muchacho! My Bazooka Units will indeed HELP you in the future. Congratulations!
+
+
+vehicletype
+City Car
+
+
+vehicletype
+Street Car
+
+
+objective
+Kill Onesto Sabatini!
+
+
+missionshortdescription
+Kill storemanager [%1]
+
+
+missionshortdescription
+Kill your target! [%1]
+
+
+missionshortdescription
+You need %1 more %2 of %3 [%4]
+
+
+hint
+Blow up building: Select Bomber - ´Right-Click the main item in a building!
+
+
+hint
+Bodyguard: Select a bodyguard and Right-Click on Mario!
+
+
+hint
+Bouncers: Bouncers detect stealth units!
+
+
+hint
+Cover: Use the environment to take cover!
+
+
+hint
+Crouch: Crouching units have higher accuracy!
+
+
+hint
+Cyanide: Cyanide will kill a target over time!
+
+
+hint
+Dynamite: Is dangerous to use inside!
+
+
+hint
+Dynamite: Use Marios dynamite "F" when in trouble!
+
+
+hint
+Extra Revenue: Place the Businessmen inside shops to boost revenues.
+
+
+hint
+Extra ammo: Find crates with ammo if your running low!
+
+
+hint
+Heal: Press "E" to heal.
+
+
+hint
+Impersonate: Infiltrators can only impersonate enemy units their own size!
+
+
+hint
+Marriage: Select Mario Right-Click on suitable woman.
+
+
+hint
+Ninja Stealth: Always look out for sneaking Ninjas!
+
+
+hint
+Protect wife: Assign bodyguards
+
+
+hint
+Stamina: Always check Stamina! Press "Q".
+
+
+hint
+Stealth:  The bomber has stealth. Use it to sneak past enemies.
+
+
+hint
+Stun: Don't let the Super Bouncers get too close!
+
+
+hint
+Timing: Move when the Bazooka Units are reloading!
+
+
+hint
+Wife: Protect your wife from mercenaries!
+
+
+objective
+Earn $%1!
+
+
+objective
+Earn $%1! You need $%2!
+
+
+objective
+Go talk to Akimoto!
+
+
+objective
+Kill Angelo!
+
+
+objective
+Kill Romano!
+
+
+objective
+Kill Sakurai!
+
+
+objective
+Kill Sonny and Marlon Twins to the southeast!
+
+
+objective
+Kill Sonny to the southwest!
+
+
+objective
+Kill Vincenzo!
+
+
+objective
+Kill the Columbian boss to the East!
+
+
+ressourcetype
+Big Mammas
+
+
+ressourcetype
+Bombers
+
+
+ressourcetype
+GALLON
+
+
+ressourcetype
+Infiltrators
+
+
+ressourcetype
+PACKET
+
+
+ressourcetype
+Super Bouncers
+
+
+ressourcetype
+Super Ninjas
+
+
+npcbossdialog
+First of all I want to thank you very much for your time Don! I hope your family is well and that business is good. For my part, I cannot complain except for a small... problem. Is it possible that the great Don would help me get rid of these two... troublesome individuals? If you help me, I will swear you allegiance.
+
+
+npcbossdialog
+Hi there bad boy... I just love parties, caviar and men with MONEY. And yesterday I saw this BEAUTIFUL dress that I simply must HAVE. It only costs $%d, and if you buy it for me I'll be yours ETERNALLY.
+
+
+internationaldialog
+It’s time to pay the $%1 you owe me my friend.
+
+
+onscreenmessage
+YOU COULD NOT PAY YOUR DEBTS!
+
+
+onscreenmessage
+YOU HAVE REPAYED YOUR DEBTS!
+
+
+helptext
+Ammo
+
+
+helptext
+Kill Count
+
+
+helptext
+Put out contract
+
+
+preplayui
+<NOT SUPPORTED>
+
+
+preplayui
+Killed By Police
+
+
+preplayui
+You went out of sync
+
+
+ingameui
+I'll buy it!
+
+
+splashscreen
+ALONE AGAIN...
+
+
+splashscreen
+ANGEL FACE.
+
+
+splashscreen
+After a long uneventful JOURNEY, you've arrived in Paradise City. You've traveled all the way from PALERMO to hunt down and KILL your three brothers, who have FLED to this strange world. Right now, you're in LITTLE ITALY, and the first thing you should do is go see your uncle VINCENZO MANGANO. You were told he lives in a SAFEHOUSE in the northwest part of town.
+
+
+splashscreen
+Finally you have your OWN safehouse! As a TOKEN of respect and as thanks for your help Igor gave you a brand new Sports Car! It's red, fast has LEATHER seats and will make an excellent ride. You decide to cruise the neighborhood, open some BUSINESSES, get some members and find a SUITABLE woman to marry. All families need strong women and kids. Kids to help make the family grow BIGGER!
+
+
+splashscreen
+Hello friend! Are you in the mood for a little challenge and a little BOOM-BOOM? I’ll give you two Bombers and two Henchmen, then you must blow six buildings up BEFORE time runs out? Do you feel lucky?
+
+
+splashscreen
+NO HARM WILL EVER COME TO YOU MY LOVE...
+
+
+splashscreen
+TOM JONES IS DEAD...
+
+
+splashscreen
+The Russians have TURNED! Igor's "replacement, " Mikhail Zdenka holds you RESPONSIBLE for his comrade's death and has issued a bounty for anyone who brings him your head - preferably separated from your BODY. The cops are looking for you too, and to make things even worse, the FBI has been called in to maintain PEACE and QUIET. You can either hide or fight… You decide to kill the other bosses.
+
+
+splashscreen
+VENDETTA!
+
+
+splashscreen
+You arrive to the SUBURBS. Once a thriving part of town, the area is now nothing but a SHADOW of the past. You’re uneasy about bringing your family here, so you’ve BOUGHT a safehouse with the rest of your money.  From here, you’ll begin your search for Sonny. The first thing you should do is to ELIMINATE the local black boss TOM JONES and gain control of his safehouse. He lives to the east. You’ve heard that the black mob has some heavy duty bouncers you need to avoid… Yesterday you bought a TRUCK to make it easier to TRANSPORT your soldiers around the area.
+
+
+splashscreen
+You've decided to leave little Italy and move to the Docks to HUNT DOWN whoever was behind the Little Italy massacre and to find out what’s happened to Vincenzo. As you arrive a local Russian boss, IGOR IVANOV, impressed with your victories in Little Italy, contacts you because he needs help eliminating the Columbian boss, JUAN CARLOS. Igor promises you a HANDSOME REWARD if you do away with Carlos, and he lets you use his CITY CAR until the jobs done! Juan Carlos lives in the southwest part of town. You’ve heard of the Columbians. They’ve got BAZOOKA UNITS …
+
+
+splashscreen
+You've got you own safehouse, you've got a BEAUTIFUL wife and she's blessed you with a CHILD. Things are looking BETTER than ever before. You also begin to like the Docks. The smell of SALTWATER, the sound of ship bells ringing at night and the very low presence of police becomes you well. Naturally your wife is CHOCKED over the attack earlier but as you turn of the light that night you promise that no harm will EVER come to her. You fall asleep in each others arms.
+
+
+missionshortdescription
+Kill %1 OPPONENTS [%2]
+
+
+missionshortdescription
+Pay back $%1 [%2]
+
+
+missionshortdescription
+Time to pay the $%1 you owe!
+
+
+objective
+Get a child.
+
+
+objective
+Kill Consuelo Covos.
+
+
+npcbossdialog
+Hi Honey! My interests are mathematics, a nice glass of red wine and READING books. Now that we're talking about books I saw a really interesting one at the store yesterday. But it COSTS $%d. Will you buy it for me? If you do I'm yours FOREVER.
+
+
+npcbossdialog
+Kill the bastards now and don't come back before it's done!
+
+
+npcbossdialog
+You look GOOD in that SUIT kiddo but that doesn't mean I got time to chat with you when I've already given you ORDERS. Take out ALL the other bosses in the AREA. NOW!
+
+
+internationaldialog
+1 %1 and $%2
+
+
+internationaldialog
+Blow up %1 buildings
+
+
+internationaldialog
+Hello Italian Stallion! We're in need of extra %3! We will give you $%1 for %2 %4 of %3! Naturally you'll have TIME to deliver.
+
+
+internationaldialog
+Hello Italian Stallion! We're in need of extra %4! We will give you %1 %2 for %3 %5 of %4! Naturally you'll have TIME to deliver.
+
+
+internationaldialog
+Hello Italian Stallion! We're in need of extra %5! We will give you $%1 and %2 %3 for %4 %6 of %5! Naturally you'll have TIME to deliver.
+
+
+internationaldialog
+Hello friend! Are you interested in WHEELS? If you pay RIGHT NOW we can offer you a vehicle for a great price.\n\nRecieve:\n%1\n\nPrice:\n%2
+
+
+internationaldialog
+Hello friend! If you can pay RIGHT NOW we can offer a prime %1 for a nice price.\n\nRecieve:\n%2 %3\n\nPrice:\n%4
+
+
+internationaldialog
+Hello friend! If you can pay RIGHT NOW we can offer prime %1 for a nice price.\n\nRecieve:\n%2 %3\n\nPrice:\n%4
+
+
+internationaldialog
+Hello my Italian friend! Are you up for some MAJOR league action!? If you have the balls I will pay you to make a big BANG for me. If you have the balls I'll give you a BOMBER right now!\n\nTask: %1\n\nReward: %2
+
+
+internationaldialog
+Psst! I heard that someone was paid to blow up one of your %1s! Remember you didn't hear it from me!
+
+
+onscreenmessage
+%s just died!
+
+
+onscreenmessage
+Boss down!
+
+
+onscreenmessage
+Civilian killed!
+
+
+onscreenmessage
+Enemy wife killed!
+
+
+onscreenmessage
+Keep them alive and lead them to the escape car!
+
+
+onscreenmessage
+The Big Mammas are free!
+
+
+onscreenmessage
+The alliance between you and Akimoto is broken!
+
+
+onscreenmessage
+Vincenzo must survive!
+
+
+onscreenmessage
+YOU CANNOT RECIEVE ANY MORE SUPERUNITS!
+
+
+onscreenmessage
+YOU HAVE BORROWED $%1!
+
+
+onscreenmessage
+YOU HAVE FAILED YOUR TASK!
+
+
+onscreenmessage
+YOU HAVE MISSED YOUR CHANCE!
+
+
+onscreenmessage
+You recieved a %1 for your task!
+
+
+onscreenmessage
+You've located one sword! Two to go!
+
+
+onscreenmessage
+You've located two swords! Find the last one!
+
+
+helptext
+Skill Count
+
+
+charactertype
+Fake Cop
+
+
+preplayui
+Blocked Slots:
+
+
+preplayui
+Deaths:
+
+
+preplayui
+LIGHTING
+
+
+mapdescription
+A New Friend
+
+
+mapdescription
+Kill 'em All!
+
+
+mapdescription
+MULTIPLAYER CONQUEST
+
+
+mapdescription
+Streetgirls Missing
+
+
+ingametalk
+OK, I'll cough up the loot.
+
+
+splashscreen
+ASIANS!
+
+
+splashscreen
+After the fight, you find a NOTE on Benozzo's dead body that describes how the streetgirls were accidentally caught on their way home by VAGNI and SABATINI boys. The two girls were TORTURED to try and make them disclose the LOCATION of Vincenzo's safe house, but apparently they kept their vow of silence. Now they're silent forever. The note says the Sabatini safehouse lies to the southeast! You decide to WHACK the other boss before retuning to Vincenzo...
+
+
+splashscreen
+Ah, yeah!  I'm impressed man! You've definitely DESERVED the help of my Bodyguards in the future!
+
+
+splashscreen
+All other bosses are dead.  Only Romano remains alive. You decide to kill him as soon as you have the POWER to do so. You know he's heavily guarded by EXPERIENCED soldiers and that you need to be as strong AS YOU CAN BE to kill him.
+
+
+splashscreen
+As you arrive at the STRIP, you look up AARON DEMPSKY. Dempsky runs a small but powerful family in the strip making money on JEWELS and FASHIONABLE clothes. Dempsky has problems with both the Chinese and the Yakuza mobs. He sets you up in his SECONDARY safehouse and tells you he’ll reward you if you help. You agree. First mission is to take out KIYOSHI MATSUDA, a Yakuza warlord, and his Chinese allies, CHONG-WAI HAN. They both have safehouses to the EAST and have NINJAS and BLACK WIDOWS in the family. To show your grandpa RESPECT Aaron has given you two great PRESENTS! They're parked outside…
+
+
+splashscreen
+As you enter Vincenzo's safehouse you see something TERRIBLE. Your uncle's bodyguards lies dead on the ground, and Vincenzo himself is GONE! As you search the safehouse it becomes more and more clear who's behind the massacre. Everywhere you find shells from AK 47's, the preferred weapon of the Columbians. The South Americans are behind this! You decide to leave Little Italy in pursuit of the Latinos.  Everybody knows the BEST PLACE to look for the Latin Mob is at the harbor, better known as "THE DOCKS".
+
+
+splashscreen
+As you walk into the safehouse, Vincenzo greets you. "I'm so PROUD of you bambino that I've decided to give you a promotion! You are now CAPO SOTO! This means you'll get a new suit and also 25% of all income! Your first task as a Capo Soto is a very important one! I've decided to GAIN CONTROL of all safehouses in the whole of Little Italy once and for all, which means you have to WHACK the other THREE bosses in the area! You can use the Street Car and the TRUCK to get around. They're parked outside! You watch your back though! One of those bosses is RUSSIAN with some nasty SNIPERS!"
+
+
+splashscreen
+As you're about to leave Akimoto's old safehouse a Japanese boy approaches you. "I was told to give you this message Sir!" he says as he hands you a piece of paper and runs out the door. The note says: "You have killed my FRIEND and ALLY! For this you and your whole family will perish! I have surrounded your MISERABLE safehouse and will kill everyone inside if you do not OBEY me SICILIAN! Go to your safehouse and meet my men. You will not return fire but ACCEPT your punishment and die as an HONORABLE man. After your are dead I will let the rest of your family live. "Crap" you think to your self as you reload. "Come on guys we've got a threat to eliminate" you say as you head into the next battle.
+
+
+splashscreen
+BLOOD EVERYWHERE!
+
+
+splashscreen
+BRIGHT LIGHTS!
+
+
+splashscreen
+Both bosses are DEAD and you decide to go back to your safehouse. You MISS your wife terribly and you're looking forward to just being with your FAMILY. She has told you she doesn’t like Vincenzo hanging around the safehouse and you’ve decided to TALK to Vincenzo about it. Actually you’ve decided to ask him to MOVE out. As you see it you’ve repaid him any DEBT you may have OWED him.
+
+
+splashscreen
+Both bosses are dead! You've got a LOT of BLOOD on your hands and many lives on your conscience, but you know that this is the only way to stay ALIVE in Paradise City. You decide to go back to Vincenzo.
+
+
+splashscreen
+Ciao Bambino! I call you because something TERRIBLE has happened and SICILIAN FAMILIES must stick TOGETHER in times of trouble! Two BIG MAMMAS has been KIDNAPPED and they are bein’ held for ransom somewhere in Little Italy! Find them PRONTO and bring them back SAFE, capiche?  You help the Big Mammas now, an’ they gonna help you later when your in trouble…
+
+
+splashscreen
+Ciao Bambino! I want you to steal a very special car for me! Take this thief, get the red SPORTS CAR and drive it to the EXIT POINT! If you succeed the THIEVES will help you in your future quest!
+
+
+splashscreen
+Congratulations Mario San! You have my deepest RESPECT.  My SUPER NINJAS are at your disposal for future needs.
+
+
+splashscreen
+DAMN THIS LIFE!
+
+
+splashscreen
+GOING HOME.
+
+
+splashscreen
+Greetings Mario San! I find your skills most impressive. If you manage to SURVIVE this challenge, my SUPER NINJAS will assist you with future struggles.  I have hidden three SWORDS in the park, and you must find them before time runs out! But beware!  They are GUARDED by ninjas that will do everything in their power to keep you from getting the swords. Good luck!
+
+
+splashscreen
+HOME SWEET HOME.
+
+
+splashscreen
+Hello Boss! I have a little challenge for you if you have the COURAGE. Take some of my Black Widows and kill four bosses before time runs out.  You will enjoy the Black Widows’ FIRE POWER for sure, and if you SUCCEED they will help you in your FUTURE quest.
+
+
+splashscreen
+Hello comrade! I have a little challenge for you! SURVIVE until the time runs out, and you will earn both my respect and the use of my powerful SNIPERS! To help you I will give you four Snipers right away to help you get through this challenge ALIVE!
+
+
+splashscreen
+Holá Muchacho! I have a SPECIAL task for you. You must INFILTRATE a family and kill the boss for me. If you succeed I will offer you Infiltrators for future use.  I will now give you THREE Infiltrators. Use them to take over the IDENTITY of your opponents and to ASSASSINATE their leader! Be aware that they can only impersonate enemy units their OWN SIZE!
+
+
+splashscreen
+Holá Muchacho! I have heard you have CAJONES! Are they big enough to challenge my BAZOOKA UNITS!? If you succeed I will provide you with Bazooka Units during your future CONQUESTS. If you fail, don’t expect to see me at your FUNERAL! Ha ha ha!
+
+
+splashscreen
+I'm very PROUD of you Bambino! Not only have you RESCUED the Big Mammas but you've also taught those dirty CRIMINALS a lesson. I've talked to the Big Mammas who say they and thier friends will help your FAMILY in the future.
+
+
+splashscreen
+IT'S OVER!
+
+
+splashscreen
+It seems that somebody has killed three POLITICIANS and framed the Mangano family for the MURDERS. Vincenzo knows that two bosses to the SOUTH are responsible, and he wants you to FIND them and KILL them. To make it easier he suggests you kill 4 COPS and put on their UNIFORMS. That way, in disguise, you can get close enough to kill the two LEADERS. "I want you to go to the POLICE STATION and kill the four BAD COPS I've pointed out! Do it NOW!" Vincenzo says, as you're about to leave.
+
+
+splashscreen
+It's a beautiful morning! You've had a good night sleep and you’re ready for another day in Paradise City.
+
+
+splashscreen
+Leonid is dead! This was your first real FIGHT with the Russian Mafia, and you have the feeling it won't be the LAST. As you look down on Leonid's body LYING in a pool of BLOOD, you think about how quickly LIFE can change. The safehouse smells of DEATH, and you decide to leave immediately...
+
+
+splashscreen
+Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \nThere are six SAFEHOUSES in this area.
+
+
+splashscreen
+ONE DOWN...
+
+
+splashscreen
+ONLY ROMANO REMAINS...
+
+
+splashscreen
+REUNION.
+
+
+splashscreen
+Right on! You da man! You can definitely COUNT on my Super Bouncers in the future!
+
+
+splashscreen
+Romano is dead. But BEFORE he died he told you that Vincenzo was responsible for Chico's death. Apparently Chico and Vincenzo were doing business together and things went well. Actually so well that Vincenzo decided to have Chico killed so he didn't have to SHARE the profits. He made it look like your brothers COMMITED THE MURDER by using their guns and bribing civilians to be witnesses against them. Your brothers have died in vain. Nothing makes sense anymore. Except that Vincenzo must die. SLOWLY, PAINFULLY and IMMEDIATELY!
+
+
+splashscreen
+SUPREME YAKUZA BOSS - TAKAMORI KOWATZUZAKI
+
+
+splashscreen
+Sakurai is dead! You search his safehouse a FIND a note to a CHINESE boss living to the South. The note reads: "Honorable Kong Sheng! I am most grateful for your help surrounding the ITALIAN DOG'S safehouse! After he is dead I suggest you kill THE REST of his shameless family and BURN his safehouse to the ground. Then we will be rulers of the NORTH again my honorable FRIEND!" You leave the safehouse and head home. You know you'll need more muscle in order to kill KONG SHENG and his family. The Chinese are powerful opponents. You've heard they have some kind of super-women with machine guns. Black Widows they call them... As you look out the window you see Sakurai's TRUCK parked outside. "We've got a RIDE home boys" you say as you head out the door.
+
+
+splashscreen
+Shalom! Do you feel fit for a little challenge? If so I will give you three BUSINESSMEN. The businessmen must be kept alive long enough to earn $100,000! Place them INSIDE the businesses to enhance revenue and PROTECT them from the attacking forces!
+
+
+splashscreen
+Sonny is dead! GUILT overwhelms you and you feel sad and tired. As you search Sonny's belongings you find Romano's' ADDRESS. Apparently ROMANO has allied with the JAPANESE mafia and lives in the rich area at the seafront: The Casino Strip. You decide to leave this DEPRESSING part of town instantly and instead get a CONDO in the fancy part of town.
+
+
+splashscreen
+THE CHINESE CONNECTION.
+
+
+splashscreen
+THE MANGANO FAMILY NAME IS CLEARED!
+
+
+splashscreen
+THE SMELL OF DEATH...
+
+
+splashscreen
+TIRED!
+
+
+splashscreen
+The Asians are FORMIDABLE opponents! You've never fought them before and feel lucky to be alive after this first encounter. Dempsky suggests that since you're on a ROLL, you should also fight off the two Japanese warlords to the NORTH to take control of the very PROFITABLE business activities they manage.
+
+
+splashscreen
+The Japanese WARLORD is dead! You would have thought Vincenzo would be glad to be free, but he seems BITTER and doesn't talk much. You guess he's tired from being locked up for so long and decide to BRING HIM BACK to the safehouse right away. Just as you're about to leave, one of Dempsky's boys appears and tells you that most of Sakurai's men have prepared an AMBUSH near your safehouse. This will be a PERFECT time to conquer Sakurai's safehouse and take him out on the way home.
+
+
+splashscreen
+The smell of SMOKE and blood crawls up your nostrils like a drunken snake as you gaze upon the dead boss lying before your FEET. You decide to leave and get BACK to Vincenzo, when one of his SNITCHES walks into the safehouse with a note from your UNCLE. It says: "Kiddo! If you get this message it means you're still ALIVE! Good job! I need you to PICK UP a package on your way home. It's important so don't SCREW up! I'll see you in the safehouse, Mangano!"
+
+
+splashscreen
+The story ends here. All you have left are MEMORIES of people you once loved. They're gone forever. As you walk down the street, you gaze up into a black sky covered in sequins. The stillness is broken by the distant sound of gunfire and squealing tires. Somewhere in Paradise City there's a fight going on. You load your guns and start running.
+
+
+splashscreen
+Two of Vincenzo's Streetgirls have mysteriously DISAPPEARED. They were supposed to deliver some goods in the south end of town, but no one's heard from them since last night. Rumor has it they were killed by a LOCAL BOSS. So, Vincenzo wants you to start investigating the southwest part of the area, where the VAGNI FAMILY has a safehouse. "Kill that bastard if you see him!" he said and slammed his fists onto the table. "And don't do ANYTHING ELSE but that!"
+
+
+splashscreen
+VINCENZO IS GONE!
+
+
+splashscreen
+Very Good Bambino! This car will make me LOOK nice and stylish! I have spoken to the THIEVES LEADER and they will help you from now on!
+
+
+splashscreen
+Very Good Boss! You have EARNED my respect and I will offer you my Black Widows in the future. Good luck!
+
+
+splashscreen
+Very good! You have earned the HELP of my Snipers in the future! Good luck comrade!
+
+
+splashscreen
+Vincenzo is very PLEASED with the way the MORRICONE PROBLEM was handled and especially satisfied with the new Safehouse. Just before you went to sleep last night, he handed you the KEYS to an OLD RUNABOUT he bought when he first came to Paradise City. The car’s been repaired at the GARAGE and ready to roll again.  Go get her right away and COME BACK to Vincenzo. Drive safely!
+
+
+splashscreen
+Vincenzo is very PLEASED with your success. You've cleared his name by killing the two bosses BEHIND the setup, and Vincenzo can now explain to O'Hara that the Mangano family is INNOCENT in this scenario. You sleep well that night DREAMING of you and your brothers listening to old ITALIAN STORIES by the FIREPLACE in your grandparent's cottage.
+
+
+splashscreen
+Vincenzo the man behind ALL your miseries is still very much alive and is WAITING for you with his allies. There are no Yakuza left, but the Chinese are still going strong with the help of Vincenzo. They must all die to HONOR your wife and your brothers. You decide to end it all now! There is nothing left to lose…
+
+
+splashscreen
+WITH A LITTLE LUCK...
+
+
+splashscreen
+Waddup’ Brutha? I got a little challenge for ya’!  If you can kill FOUR BOSSES before time runs out, I’ll offer you my fine BODYGUARDS in the future! Come to think of it, I’ll let a couple of them help you right now!
+
+
+splashscreen
+Yo Brutha! I heard a lot ‘bout you! If you’s HALF as TOUGH as they say you is you won’t have any trouble completin’ this little CHALLENGE! Get through the city without getting killed by my SUPER BOUNCERS. Then I’ll help you in the future by providing Super Bouncers to your family! Good luck brutha!
+
+
+splashscreen
+You take the package and decide to go straight back to the safehouse. You're tired and worn and you're looking forward to hot RAVIOLI and nice chianti, just sitting in the RESTAURANT talking to the guys -- listening to Italian CLASSICS.
+
+
+splashscreen
+You tell Vincenzo that BOTH bosses are dead, and he seems pleased with your SUCCESS. He taps you on the shoulder, orders you to go get some Ravioli and get a good night's sleep. As your head hits the pillow and your eyes close, you see images of you, Chico, Angelo, Romano and Sonny as kids PLAYING on the beach in the sun. Those voices from the PAST become fainter and fainter until you nod off.
+
+
+splashscreen
+You've killed VENTURA BACCO, one of the bosses behind the setup! As you search his safehouse, you find several LETTERS from another local boss called Nichola Sabatini, who apparently had something to do with the cop killings. You fortunately also find $7,500 that you decide to keep as payment for hard labor. On one of the letters you find Nichola Sabatini's address and it appears he has a safehouse nearby.
+
+
+splashscreen
+You've killed the cops and 4 of Vincenzo's men have put on the police UNIFORMS. Now it's time to head SOUTH and find the two bosses! Before you leave, Vincenzo hands you the keys to a POLICE CAR some of his guys stole yesterday. "Don't park the car too CLOSE to their safehouse though or they might get SUSPICOUS!" he says, tapping you on the shoulder. "The wheels are parked just outside kiddo".
+
+
+splashscreen
+Your wife was in the safehouse. Suddenly she fell to the ground and was having difficulty BREATHING. Her body began to shake uncontrollably and after 20 seconds... SHE DIED!!! Your world collapses as you see her beautiful hair, spread like a FLOWER on the cold floor and as you carry her into your bed, your TEARS fall on her lifeless face. You call the Doctor and within minutes he concludes that she's been POISONED! Filled with RAGE you search for Vincenzo but he is nowhere to be found. He was supposed to PROTECT her! Now she’s gone. Gone forever...
+
+
+splashscreen
+You’ve decided to follow Dempskys advice and PREPARE to confront Eijiro Akimoto and Hitoshi Sakurai. Hitoshi Sakurai is notorious for his fighting SKILLS, and your heart pounds as you plan your attack. With a little luck, you could find CLUES about where to find Romano. As you ready for battle, the phone RINGS. It’s Akimoto calling you to tell you he’s holding Vincenzo HOSTAGE, and that he wants to see you to discuss ransom. You agree. Vincenzo is not dead! Akimoto orders you to come alone or Vincenzo will die. He also warns you that if you hurt his FRIEND and ALLY Sakurai Vincenzo will pay with his life! Akimoto lives to the EAST...
+
+
+missionshortdescription
+Blow building. [%1]
+
+
+missionshortdescription
+Hurry back!
+
+
+missionshortdescription
+Kill all the bosses!
+
+
+objective
+Kill the 4 dirty cops!
+
+
+missionshortdescription
+Pickup the package!
+
+
+missionshortdescription
+Someone was paid to blow up one of your buildings.
+
+
+hint
+Dynamite: Mario can throw dynamite!
+
+
+hint
+Hint 1
+
+
+hint
+Walk/Run:  Single-click to walk Double-click to run.
+
+
+hint
+Warning: Don't use dynamite in Vincenzo's house!
+
+
+objective
+Drive the Runabout back to the safehouse and do as Vincenzo orders!
+
+
+objective
+Find the right woman and engage her and get a child.
+
+
+objective
+Kill Kong Sheng!
+
+
+objective
+Pick up package.
+
+
+objective
+Return to your wife!
+
+
+ressourcetype
+CLOTHING
+
+
+ressourcetype
+EMBARRASSING PICTURES
+
+
+ressourcetype
+JEWELLERY
+
+
+credits
+ATI
+
+
+credits
+Absolute Quality, Inc.
+
+
+credits
+Anthony Sideris
+
+
+credits
+Calvin Grove (QA Manager)
+
+
+credits
+Clint McCaul
+
+
+credits
+Dan Gleason
+
+
+credits
+ETERNAL THANKS TO
+
+
+credits
+Eric "Da Cap'M" Konzal (Project Lead)
+
+
+credits
+Fran Katsimpiris (Project Second)
+
+
+credits
+Gala, Arthur & Ilfur
+
+
+credits
+Joe Aliberti
+
+
+credits
+John Kuhn
+
+
+credits
+LINE PRODUCERS
+
+
+credits
+MUSIC COMPOSED AND PRODUCED BY
+
+
+credits
+Mads Nyholm
+
+
+credits
+Matt Kutrik
+
+
+credits
+NVIDIA
+
+
+credits
+Nathan Briggs
+
+
+credits
+PUBLISHED BY
+
+
+credits
+Paul Stone
+
+
+credits
+QA TESTERS
+
+
+credits
+TECHNICAL SUPPORT BY
+
+
+credits
+Timothy Lamb
+
+
+credits
+Whiptail Interactive
+
+
+npcbossdialog
+Listen up! As we previously discussed, it's time old man Jimmy shows the Mangano Family a little respect! My INTELLIGENCE tells me that some of Jimmy's guys HANG out around the neighborhood playin' TOUGH thinkin' they own the place. They don't!  I've POINTED out one of them I want DEAD!  Take your guys and KILL the bastard now! Use your MAP to find him.
+
+
+weapontype
+Uzi
+
+
+splashscreen
+22 APPLES!
+
+
+splashscreen
+A BEAUTIFUL CHILD!
+
+
+splashscreen
+Alas! Angelo is dead! He died in your ARMS! Before his LAST BREATH he swore he didn't have Chico's blood on his hands. Before you got the chance to ask him why, he fled to AMERICA, he died. But he managed to tell you that Sonny lives in the POOR SUBURBS. With your heart full of sorrow, you decide there's nothing more to do at the Docks so you'll go to the suburbs to look for SONNY...
+
+
+splashscreen
+Igor contacts you and asks you to JOIN him in the fight against another Columbian boss living in a safehouse to the EAST. You agree since it’s getting more and more IMPERATIVE that you find some CLUES about your brother, and maybe getting close to the Columbians will provide you with just that. You pray for no BAZOOKA UNITS.
+
+
+splashscreen
+It appears that some BOSS calling himself "T-Gun" is doin' BUSINESS in the northeast area. That PISSES me off! Let's teach him some LESSONS he won't forget! Here's a couple of grand you can use to recruit some muscle in the restaurant.
+
+
+splashscreen
+Just after you kill Tom Jones, his PHONE rings. It's Marlon Twins, one of the big bosses of the "Black Brotherhood" who lives in the southeast part of town. Because of your extremely convincing IMPRESSION of a middle aged black man and a very BAD connection, he thinks you're Jones and suggests you meet him in his safehouse to DISCUSS a business proposition. Something about SMUGGLING liquor. Another guy attending the meeting will be SONNY MANGANO!
+
+
+splashscreen
+NO FEAR!
+
+
+splashscreen
+Sonny ESCAPED! He looked TIRED and WORN out. Seeing Sonny again brought back memories. Being the "wild child", Sonny always got into trouble. You remember how he stole a barrel of apples, was caught and was forced to eat them all.  He ate 22 and was PARDONED with a stomachache to remind him of his crime. You realize he fled to the southwest, and decide you might as well get it over with right now.
+
+
+splashscreen
+THE SUBURBS.
+
+
+splashscreen
+They're all dead… You never thought you'd get SO MUCH BLOOD on your hands when you first came to Paradise City that beautiful morning so long ago. You figure it's time for a vacation, so you buy tickets to Palermo. As you leave the North American COAST, you feel FREE for the first time in a long while. It'll be good to see grandpa again. Only problem is, he'll be disappointed you still haven't found your brothers.
+
+
+splashscreen
+Those bastards tried to kill your WIFE! After you search the bodies of the mercenaries, it's obvious that it's the other Columbian Boss, Consuelo Covos, who's responsible for this hideous act! Filled with hate and anger, you swear he will pay with his life, and that you'll write your wife's name in his blood.
+
+
+splashscreen
+VACATION!
+
+
+splashscreen
+Vincenzo has decided that "T Gun" gotta DIE and he wants it done RIGHT NOW! "He's got some pretty NASTY Bouncers and Henchmen, but they shouldn't be a problem for a BADASS like you. I'll tell BIG MAMMA to go with you! She's pretty tough with that SHOTGUN and she can HEAL your guys if they get hurt! Get the job done PRONTO!
+
+
+splashscreen
+What a bloodbath! Xzavier Fernandéz is dead, but IGOR was killed too! Your relationship with the Russians was primarily based on your FRIENDSHIP with Igor. How will the Russians REACT to Igor's death? As you close your eyes that night, dark images haunt your NIGHTMARES about Vincenzo and Chico burning in the FLAMES of hell... crying for mercy. You wake up bathed in sweat!
+
+
+splashscreen
+You killed both of the syndicate bosses and the note will surely CLEAR Vincenzo's name. You search Ventura's safehouse, and on his answering machine you hear an interesting MESSAGE from someone named "El Torro". The message confirms a meeting between Ventura and some some PRETTY BOY from Palermo. It could mean Angelo, who was always famous for his GOOD LOOKS. Unfortunately it doesn't say where the meeting takes place. "El Torro"... Could it be the COLUMBIANS? You decide to go back to Vincenzo.
+
+
+splashscreen
+You succeeded in killing one of the bosses that set Vincenzo up. It was Onesto's cousin, NICHOLA, who apparently killed the cops and FRAMED Vincenzo to AVENGE Onesto's death. And it seems he wasn't ALONE! You spot an envelope on Onesto's desk with his name on it. Inside the envelope you FIND $9000 and a note saying "Thank you for a job well done on the cops," signed by someone with the initials V.B. You decide to CONTINUE your investigation and search the neighborhood before returning to Vincenzo. You also end up pocketing the $9000...
+
+
+splashscreen
+You've been BLESSED with a strong and healthy child and as you gaze upon your offspring you're AMAZED at how fast kids grow up these days. You know that you have some TOUGH battles a head in your search for your brothers but lately you've had an ever bigger CONCERN. There are rumours that someone will try to kill your WIFE to prevent your family from growing. You decide to protect her with all your might and power...
+
+
+splashscreen
+You've eliminated two of the five bosses in the area. So far so good! In the SAFE of one of the bosses you find information about a handsome Italian NEWCOMER nicknamed "Angel Face". It must be Angelo! The note describes how Angelo has ALLIED with the Columbians and is living in his safehouse in the southeast part of town.
+
+
+splashscreen
+You’ve been back home to visit grandpa on Sicily. He said a guy called AARON DEMPSKY could help you if you ever visited the CASINO STRIP. For now you look forward to getting back to The Docks but as you return you REALIZE that your family is almost WIPED out by the Columbians and the Russians and all that is left is one safehouse! Fortunately you hired three HENCHMEN and two BIG MAMAS back in Sicily and before you left Grandpa gave you a very special gift: A military vehicle! The car arrived yesterday, your soldiers are impatient and it's time to clean this neighborhood for good and RIGHT AWAY! And somewhere out there in the DARK Angelo is hiding...
+
+
+helptext
+Antiques
+
+
+helptext
+Explosive Bullets
+
+
+helptext
+Liquor
+
+
+helptext
+Normal Bullets
+
+
+helptext
+Stolen Goods
+
+
+charactertype
+Super Bouncer
+
+
+preplayui
+CASH
+
+
+preplayui
+QUIT
+
+
+charactertype
+Vincenzo
+
+
+charactertype
+Bodyguard
+
+
+charactertype
+Bomber
+
+
+charactertype
+Businessman
+
+
+charactertype
+Infiltrator
+
+
+charactertype
+Ninja
+
+
+charactertype
+Romano
+
+
+charactertype
+Sonny
+
+
+charactertype
+Assassin
+
+
+charactertype
+Big Mamma
+
+
+charactertype
+Black Widow
+
+
+charactertype
+Sniper
+
+
+charactertype
+Thief
+
+
+charactertype
+Assassins
+
+
+charactertype
+Bazooka Units
+
+
+charactertype
+Black Widows
+
+
+charactertype
+Bodyguards
+
+
+charactertype
+Snipers
+
+
+charactertype
+Bombers
+
+
+charactertype
+Super Bouncers
+
+
+charactertype
+Super Ninjas
+
+
+charactertype
+Black Priest
+
+
+charactertype
+Boy Enforcer
+
+
+charactertype
+CHIEFOFPOLICE
+
+
+charactertype
+CIVILIAN_FEMALE
+
+
+charactertype
+CIVILIAN_MALE
+
+
+charactertype
+CONSTRUCTIONWORKER
+
+
+charactertype
+FBI-Agent
+
+
+charactertype
+Girl
+
+
+charactertype
+Heavy Store Manager
+
+
+charactertype
+Hoodlum
+
+
+charactertype
+Hoodlum Leader
+
+
+charactertype
+Japanese Boss
+
+
+charactertype
+Lawyer Boy
+
+
+charactertype
+Newspaper boy
+
+
+charactertype
+Priest
+
+
+charactertype
+Prostitute
+
+
+charactertype
+Receptionist
+
+
+charactertype
+Streetcop
+
+
+weapontype
+Baseball Bat
+
+
+weapontype
+Baseball Bat (S)
+
+
+weapontype
+Sniper Rifle (S)
+
+
+weapontype
+Sniper Rifle (SS)
+
+
+mapdescription
+North And Central Area
+
+
+mapdescription
+North And Central Area I
+
+
+mapdescription
+North And Central Area II
+
+
+splashscreen
+Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \nThere are four SAFEHOUSES in the area.
+
+
+splashscreen
+Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \nThere are three SAFEHOUSES in the area.
+
+
+splashscreen
+Years ago, the suburbs thrived, but that’s no longer true.  The streets are mostly bare except for the hoards of criminals swarming everywhere.  The most predominant businesses are distilleries, pawnshops, garages and brothels. \nThere are two SAFEHOUSES in the area.
+
+
+preplayui
+WARNING!  All existing keybindings will be set to default values. Proceed?
+
+
+mapdescription
+Central Area
+
+
+splashscreen
+The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \nThere are six SAFEHOUSES in the area.
+
+
+preplayui
+Angelo is the youngest and the most charismatic of the brothers. He has a gentle nature, and doesn’t believe in violence, but will defend his interests if necessary. He’s a good businessman and a competent leader.
+
+
+mapdescription
+Five Too Many
+
+
+mapdescription
+Four Gangs, One Picnic
+
+
+mapdescription
+MULTIPLAYER SHOOTOUT
+
+
+mapdescription
+Party Of Two
+
+
+mapdescription
+Seven Must Die
+
+
+mapdescription
+South And Central Area
+
+
+splashscreen
+Little Italy is a peaceful part of town whose narrow streets are lined with many different businesses, including jewelers, distilleries, garages, gourmet food shops and more. The best way to navigate the quaint narrow alleyways is on foot or in a small car. \nThere are four SAFEHOUSES in this area.
+
+
+splashscreen
+The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \nThere are eight SAFEHOUSES in the area.
+
+
+splashscreen
+The Strip blazes bright by night and bustles by day. It’s teeming with everything from gamblers and hookers to members of the mob.  Law enforcement is present, but who knows who is getting money legally here?  You can win or lose plenty on the strip. Businesses include distilleries, jewelers, brothels and high fashion clothing stores. \nThere are six SAFEHOUSES in the area.
+
+
+splashscreen
+The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \nThere are five SAFEHOUSES in the area.
+
+
+splashscreen
+The harbor is no place for the weak and timid.  Even the police try to stay clear of this part of town.  Businesses here such as distilleries, warehouses, garages, and pawnshops are so far apart, you really need a car to get around. \nThere are four SAFEHOUSES in the area.
+
+
+npcbossdialog
+GOOD job kiddo! That SONNUVABITCH won't be talking to ANYONE anymore!
+
+
+npcbossdialog
+Good job kiddo! Those sonnuvabitches won't be talking to anyone anymore!
+
+
+npcbossdialog
+Good work Kiddo! I'm very proud of you. Come back when you're ready to do some more work!
+
+
+internationaldialog
+Hello Italian Stallion! We're in need of extra %3! We will give you $%1 for %2 extra gallons! Do we have a deal!?
+
+
+internationaldialog
+Hello Italian Stallion! We're in need of extra %5! We will give you $%1 and %2 %3 for %4 extra gallons! Do we have a deal!?
+
+
+helptext
+Cash
+
+
+preplayui
+Business
+
+
+preplayui
+Cancel
+
+
+preplayui
+Combat
+
+
+preplayui
+Hall Of Shame
+
+
+preplayui
+OK
+
+
+preplayui
+Slots:
+
+
+preplayui
+kills
+
+
+ingameui
+DRIVING
+
+
+ingameui
+Quit
+
+
+splashscreen
+LITTLE ITALY - NORTH AREA
+
+
+vehicletype
+Mini
+
+
+vehicletype
+Truck
+
+
+ressourcetype
+ANTIQUES
+
+
+charactertype
+Businessmans
+Businessmen
+
+ressourcetype
+INFORMATION
+
+
+ressourcetype
+LIQUOR
+
+
+ressourcetype
+QUALITY FOOD
+
+
+ressourcetype
+STOLEN GOODS
+
+
+charactertype
+Thiefs
+Thieves
+
+credits
+Absolute Quality
+
+
+charactertype
+Black Boss
+
+
+charactertype
+Chinese Boss
+
+
+charactertype
+Columbian Boss
+
+
+charactertype
+Jewish Boss
+
+
+charactertype
+PROSPECT
+
+
+charactertype
+Russian Boss
+
+
+charactertype
+Sicilian Boss
+
+
+filename
+data/user_interface/startup/loaderpic.png
+
+
+internationaldialog
+Rat
+
+
+helptext
+Bodyguard
+
+
+preplayui
+XP:
+
+
+mapdescription
+Assassin
+
+
+mapdescription
+Big Mamma
+
+
+mapdescription
+Infiltrator
+
+
+mapdescription
+Sniper
+
+
+mapdescription
+Super Bouncer
+
+
+mapdescription
+Thief
+
+
+ingametalk
+Nice and easy
+
+
+ingametalk
+Rockabye baby
+
+
+splashscreen
+Hello friend! Are you in the mood for a little challenge and a little BOOM-BOOM? I’ll give you one Bomber and two Henchmen, then you must blow six buildings up BEFORE time runs out? Do you feel lucky?
+
+
+splashscreen
+The BAZOOKA UNIT comes from the COLUMBIAN MAFIA and is a LONG RANGED unit. He is equipped with an ARMY BAZOOKA that is lethal to anybody it impacts and can fight with his FISTS if he needs to take care of units in close range. \n\nHis main weakness is his SLOW MOVEMENT, which is compensated for by high-level ARMOR and HITPOINTS..
+
+
+splashscreen
+The BLACK WIDOW comes from the CHINESE MAFIA and is equipped with two UZI machine guns. She can deliver a lot of LEAD in a very short time making her one of the DEADLIEST of the Super Units. She is FAST with excellent STAMINA. \n\nHer main weakness is a low amount of HITPOINTS.
+
+
+splashscreen
+The BOMBER comes from the RUSSIAN MAFIA and has the ability to BLOW UP houses. He's also a competent CLOSE COMBAT unit, throwing sticks of dynamite at his opponents.  He also uses explosives to OPEN DOORS. \n\nHis main weakness is his low amount of HITPOINTS.
+
+
+splashscreen
+The BUSINESS MAN comes from the JEWISH MAFIA. He's exceptional at earning money and will ENHANCE revenue in any store he enters.\n\nHis main weakness is SLOW MOVEMENT.
+
+
+splashscreen
+The SUPER BOUNCER comes from the BLACK FAMILY and is the ultimate CLOSE COMBAT unit. He can use FISTS and BASEBALL BATS, and STUNS opponents with his powerful strokes. \n\nHis main weakness is low STAMINA.
+
+
+hint
+Boost Accuracy: Order Snipers to crouch!
+
+
+hint
+Take over safehouse: Select Mario, Right-Click on desk
+
+
+hint
+Wife: Always protect your wife
+
+
+ressourcetype
+dumdum bullets
+
+
+ressourcetype
+explosive bullets
+
+
+ressourcetype
+normal bullets
+
+
+onscreenmessage
+We're low on cash!
+
+
+weapontype
+Shotgun
+
+
+splashscreen
+The BODYGUARD comes from the BLACK FAMILY and has the ability to PROTECT anyone in the family. He is a MARKSMAN and is deadly in both close - and long range combat. \n\nHis main weakness is a low amount of ARMOR
+
+
+splashscreen
+The SUPER NINJA comes from the YAKUZA and is a deadly CLOSE COMBAT unit. His STEALTH ABILITY often catches opponents off guard.  He uses KUNG FU as his primary attack and his secondary attack is with devastating blows from two DEADLY SWORDS. The Super Ninja is FAST and well CAMOUFLAGED by night.  \n\nHis only real weakness is a moderate amount of HITPOINTS.
+
+
+missionshortdescription
+Kill Jimmy "T-Gun"!
+
+
+npcbossdialog
+Did I tell you to make your own decisions?! Did I!?
+
+
+npcbossdialog
+He has ratted to the police you stupid punk! Don't ever let me down again!
+
+
+onscreenmessage
+You stole %d liquer
+
+
+onscreenmessage
+You stole a total of %d ammunition
+
+
+onscreenmessage
+You’ve used force against Vincenzo’s family!
+
+
+onscreenmessage
+and a total of %d ammunition
+
+
+helptext
+Pickup money
+
+
+weapontype
+Gas grenade
+
+
+preplayui
+Are you sure you want to QUIT Gangland?
+
+
+splashscreen
+BIG MAMMA is a part of the SICILIAN MAFIA. She carries a SHOTGUN and can HEAL injured family members FOR FREE. \n\nHer main weakness is how SLOW she MOVES...
+
+
+splashscreen
+The SNIPER comes from the RUSSIAN MAFIA is the ultimate LONG RANGE combat unit. With his RIFLE he can take down enemies over long distances and be gone before anyone knows what hits them. \n\nHis main weakness is a LONG RELOAD TIME.
+
+
+splashscreen
+The THIEF is a must for any mafia family. He steals CARS, RESOURCES and MONEY.  In close combat, his GAS GRENADES can STUN everyone within a 30 ft range. \n\nHis main weakness is low HITPOINTS.
+
+
+missionshortdescription
+Kill Onesto Sabatini!
+
+
+missionshortdescription
+Kill all the bosses to the south!
+
+
+missionshortdescription
+Kill the 4 dirty cops!
+
+
+missionshortdescription
+Talk to Vincenzo!
+
+
+ressourcetype
+Black Widow
+
+
+ressourcetype
+Bomber
+
+
+ressourcetype
+Super Ninja
+
+
+ressourcetype
+Thiefs
+
+
+charactertype
+ASSASSIN
+
+
+charactertype
+BAZOOKAUNIT
+
+
+charactertype
+BLACKBOSS
+
+
+charactertype
+BLACKPRIEST
+
+
+charactertype
+JAPANESEBOSS
+
+
+charactertype
+SUPERBOUNCER
+
+
+charactertype
+SUPERNINJA
+
+
+npcbossdialog
+Good to see you kiddo. What!? You didn't get the PACKAGE!? Go get it NOW!!!
+
+
+npcbossdialog
+You fool! You didn't PICK UP the package on TIME! Now I have to get someone else to CLEAN up your mess!
+
+
+internationaldialog
+Are you trying to provoke me!? I thought we had a deal! Only dollars will help me forget your little mistake. If you don't pay the $%1 I swear you will pay with something more valuable!
+
+
+onscreenmessage
+The Big Mammas must survive. You mission have failed!
+
+
+onscreenmessage
+The car was destroyed!
+
+
+charactertype
+Big Mammas
+
+
+preplayui
+Enter Password
+
+
+preplayui
+The password is incorrect!
+
+
+splashscreen
+If you want intelligence about opponents, the INFILTRATOR is your man. He can slit the throat of an opponent and take over the IDENTITY of that dead soldier. He then ENTERS the family as a spy and delivers INFORMATION about everything that family does, owns and plans. \n\nOnce inside a family he has no real weakness
+
+
+splashscreen
+The ASSASSIN comes from the JEWISH MAFIA and can stun opponents for long periods of time with his chemicals. He has the STEALTH ABILITY and can sneak up on enemies without being noticed. \n\nHis biggest weakness is his low amount of STAMINA.
+
+
+splashscreen
+Two more down! One to go. Angelo... Your KID BROTHER. You've always loved Angelo for his kind heart, and you wonder how you'll ever be able to look yourself in the mirror after the DEED is done. But Chico must be avenged! So says the CODE of "Vendetta".
+
+
+missionshortdescription
+Go takeover the nearby %1
+
+
+ressourcetype
+Bazooka Unit
+
+
+ressourcetype
+Bodyguard
+
+
+ressourcetype
+Businessman
+
+
+ressourcetype
+Businessmans
+
+
+ingametalk
+..officer down ...
+
+
+onscreenmessage
+Your thief was killed!
+
+
+hint
+Blow up building: Select Bomber - Right-Click the main item in a building!
+
+
+hint
+Blow up building: Takes 10 sticks of dynamite!
+
+
+hint
+Stealth: The bomber has stealth. Use it to sneak past enemies.
+
+
+filename
+data/user_interface/startup/gl-logo-loading.png
+
+

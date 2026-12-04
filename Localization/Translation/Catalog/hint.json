@@ -1,0 +1,294 @@
+[
+  {
+    "source": "Ammo:  Always keep an eye on your ammo stash!",
+    "zh": "彈藥：隨時注意彈藥存量！"
+  },
+  {
+    "source": "Bouncer: The Bouncer is tough. Keep him up front!",
+    "zh": "看場保鑣：他很耐打，讓他站在隊伍前面！"
+  },
+  {
+    "source": "Cover:  Everything can be used as cover in a gunfight!",
+    "zh": "掩護：槍戰時，場景中的物件都能當掩護！"
+  },
+  {
+    "source": "Crouch: Units are more accurate when crouching.",
+    "zh": "蹲下：單位蹲下時，命中率會提高。"
+  },
+  {
+    "source": "Demolition: Big cars smash small cars!",
+    "zh": "衝撞：大車可以撞爛小車！"
+  },
+  {
+    "source": "Extra Ammo: Look for ammo crates around the park!",
+    "zh": "補充彈藥：找找公園附近的彈藥箱！"
+  },
+  {
+    "source": "Map: There is no Mini Map so mark your way...",
+    "zh": "地圖：這裡沒有小地圖，記好走過的路……"
+  },
+  {
+    "source": "Mini map:  Alerts and targets are shown in the mini map!",
+    "zh": "小地圖：警報和目標都會顯示在小地圖上！"
+  },
+  {
+    "source": "Reload:  Always reload your weapons at the right time!",
+    "zh": "裝彈：記得找對時機重新裝彈！"
+  },
+  {
+    "source": "Reload: Remember to reload at the right time.",
+    "zh": "裝彈：別忘了適時裝彈。"
+  },
+  {
+    "source": "Resources:  Keep an eye on your ammo, medkits etc.",
+    "zh": "資源：留意彈藥、急救包等物資的存量。"
+  },
+  {
+    "source": "Rotate Camera 90: Press “V” and “B” to rotate camera!",
+    "zh": "視角轉向：按 V 或 B，視角就會轉動 90 度！"
+  },
+  {
+    "source": "Slow movement: Move slowly and beware of ambushes!",
+    "zh": "慢行：放慢腳步，小心埋伏！"
+  },
+  {
+    "source": "Status: Press TAB to see Game Stats.",
+    "zh": "戰況：按 Tab 查看遊戲統計。"
+  },
+  {
+    "source": "Stun: Bouncers can stun targets!",
+    "zh": "擊暈：看場保鑣可以擊暈目標！"
+  },
+  {
+    "source": "Zoom: Use mouse wheel to zoom",
+    "zh": "縮放：轉動滑鼠滾輪調整遠近。"
+  },
+  {
+    "source": "Extra ammo: Find crates with ammo if running low!",
+    "zh": "補充彈藥：子彈不夠時，找找彈藥箱！"
+  },
+  {
+    "source": "Ammo: Black Widows use a lot of ammo!",
+    "zh": "彈藥：黑寡婦的彈藥消耗量很大！"
+  },
+  {
+    "source": "Bouncers: Bouncers can detect Infiltrators!",
+    "zh": "看場保鑣：他們能識破滲透者的偽裝！"
+  },
+  {
+    "source": "Catch Running Targets: Use Streetgirls!",
+    "zh": "追人：派街頭女郎去攔下逃跑的目標！"
+  },
+  {
+    "source": "Collect: Collect the money with Mario!",
+    "zh": "收款：派馬里奧去收錢！"
+  },
+  {
+    "source": "Extra ammo: Find the ammo crates if you run out of lead!",
+    "zh": "補充彈藥：子彈打光了就去找彈藥箱！"
+  },
+  {
+    "source": "Find target: See the target buildings in the mini map.",
+    "zh": "尋找目標：小地圖上會標出目標建築。"
+  },
+  {
+    "source": "Heal: Big Mama can heal your units!",
+    "zh": "治療：大媽可以治療你的單位！"
+  },
+  {
+    "source": "Inside: Once inside a family you can move around freely!",
+    "zh": "潛入：成功混進家族後，就能自由走動！"
+  },
+  {
+    "source": "Protection: Bodyguards enhance their boss's armor!",
+    "zh": "保護：貼身保鑣可以提高老大的護甲！"
+  },
+  {
+    "source": "Reload: Be sure to reload at the right time!",
+    "zh": "裝彈：記得抓準時機重新裝彈！"
+  },
+  {
+    "source": "Stealth: Assassins have stealth!",
+    "zh": "潛行：刺客擁有潛行能力！"
+  },
+  {
+    "source": "Take cover: Use the environment as you move along!",
+    "zh": "找掩護：前進時可利用場景中的物件掩護隊伍！"
+  },
+  {
+    "source": "Control Car:  Use \"W, A, S, D\" & shoot with the mouse.",
+    "zh": "開車：用 W、A、S、D 開車，用滑鼠射擊。"
+  },
+  {
+    "source": "Crouch:  Press \"C\" to crouch! It boosts accuracy!",
+    "zh": "蹲下：按 C 蹲下，可提高命中率！"
+  },
+  {
+    "source": "Dough: Never ever misuse the dough Vincenzo gives you!",
+    "zh": "經費：千萬別亂花文森佐給你的錢！"
+  },
+  {
+    "source": "Enter Car:  Select characters and Right-Click on a car.",
+    "zh": "上車：選取角色，再用滑鼠右鍵點車。"
+  },
+  {
+    "source": "Heal:  Press \"E\" to heal!",
+    "zh": "治療：按 E 治療！"
+  },
+  {
+    "source": "Money bags: Right-click a money bag to pick it up!",
+    "zh": "錢袋：用滑鼠右鍵點錢袋即可拾取！"
+  },
+  {
+    "source": "Rotate Camera:   Hold down \"ALT\" and move the mouse.",
+    "zh": "旋轉視角：按住 Alt 並移動滑鼠。"
+  },
+  {
+    "source": "Secondary Attack:  Use \"F\" if things heat up!",
+    "zh": "副攻擊：戰況吃緊時，按 F 使用副攻擊！"
+  },
+  {
+    "source": "Select:  To select either Left-Click or drag selection.",
+    "zh": "選取：按滑鼠左鍵點選，或拖曳框選。"
+  },
+  {
+    "source": "Stamina:  Running uses Stamina! Press \"Q\" to monitor!",
+    "zh": "耐力：跑步會消耗耐力！按 Q 查看。"
+  },
+  {
+    "source": "Talk:  Select Mario and Right-Click on target.",
+    "zh": "交談：選取馬里奧，再用滑鼠右鍵點交談對象。"
+  },
+  {
+    "source": "Zoom: Use mouse wheel to zoom in and out",
+    "zh": "縮放：轉動滑鼠滾輪即可拉近或拉遠視角。"
+  },
+  {
+    "source": "Drive-by: Drive with \"W, A, S, D\" and shoot with the mouse!",
+    "zh": "飛車射擊：用 W、A、S、D 開車，用滑鼠射擊！"
+  },
+  {
+    "source": "Steal: Select Thief and Right-Click on a car!",
+    "zh": "偷車：選取小偷，再用滑鼠右鍵點車！"
+  },
+  {
+    "source": "Blow up building: Select Bomber - ´Right-Click the main item in a building!",
+    "zh": "破壞建築：選取爆破手，用滑鼠右鍵點建築內的主要物件！"
+  },
+  {
+    "source": "Bodyguard: Select a bodyguard and Right-Click on Mario!",
+    "zh": "貼身保鑣：選取保鑣，再用滑鼠右鍵點馬里奧！"
+  },
+  {
+    "source": "Bouncers: Bouncers detect stealth units!",
+    "zh": "看場保鑣：他們能發現潛行中的單位！"
+  },
+  {
+    "source": "Cover: Use the environment to take cover!",
+    "zh": "掩護：利用場景物件掩護士兵！"
+  },
+  {
+    "source": "Crouch: Crouching units have higher accuracy!",
+    "zh": "蹲下：蹲下的單位命中率較高！"
+  },
+  {
+    "source": "Cyanide: Cyanide will kill a target over time!",
+    "zh": "毒藥：中毒的單位會持續失去生命值，直到死亡！"
+  },
+  {
+    "source": "Dynamite: Is dangerous to use inside!",
+    "zh": "炸藥：在室內使用很危險！"
+  },
+  {
+    "source": "Dynamite: Use Marios dynamite \"F\" when in trouble!",
+    "zh": "炸藥：遇到麻煩時，按 F 使用馬里奧的炸藥！"
+  },
+  {
+    "source": "Extra Revenue: Place the Businessmen inside shops to boost revenues.",
+    "zh": "增加收入：派商人進駐商店，可以提高收入。"
+  },
+  {
+    "source": "Extra ammo: Find crates with ammo if your running low!",
+    "zh": "補充彈藥：庫存不足時，找找彈藥箱！"
+  },
+  {
+    "source": "Heal: Press \"E\" to heal.",
+    "zh": "治療：按 E 治療。"
+  },
+  {
+    "source": "Impersonate: Infiltrators can only impersonate enemy units their own size!",
+    "zh": "假扮身分：滲透者只能假扮體型相同的敵方單位！"
+  },
+  {
+    "source": "Marriage: Select Mario Right-Click on suitable woman.",
+    "zh": "結婚：選取馬里奧，再用滑鼠右鍵點合適的對象。"
+  },
+  {
+    "source": "Ninja Stealth: Always look out for sneaking Ninjas!",
+    "zh": "忍者潛行：隨時留心偷偷接近的忍者！"
+  },
+  {
+    "source": "Protect wife: Assign bodyguards",
+    "zh": "保護妻子：替她安排貼身保鑣。"
+  },
+  {
+    "source": "Stamina: Always check Stamina! Press \"Q\".",
+    "zh": "耐力：隨時留意耐力，按 Q 查看。"
+  },
+  {
+    "source": "Stealth:  The bomber has stealth. Use it to sneak past enemies.",
+    "zh": "潛行：爆破手也能潛行，可以悄悄通過敵人身邊。"
+  },
+  {
+    "source": "Stun: Don't let the Super Bouncers get too close!",
+    "zh": "擊暈：別讓超級保鑣靠得太近！"
+  },
+  {
+    "source": "Timing: Move when the Bazooka Units are reloading!",
+    "zh": "時機：趁火箭筒兵重新裝彈時移動單位！"
+  },
+  {
+    "source": "Wife: Protect your wife from mercenaries!",
+    "zh": "妻子：別讓傭兵傷到你的妻子！"
+  },
+  {
+    "source": "Dynamite: Mario can throw dynamite!",
+    "zh": "炸藥：馬里奧能投擲炸藥！"
+  },
+  {
+    "source": "Hint 1",
+    "zh": "提示 1"
+  },
+  {
+    "source": "Walk/Run:  Single-click to walk Double-click to run.",
+    "zh": "步行／跑步：點一下走路，點兩下跑步。"
+  },
+  {
+    "source": "Warning: Don't use dynamite in Vincenzo's house!",
+    "zh": "警告：別在文森佐家裡用炸藥！"
+  },
+  {
+    "source": "Boost Accuracy: Order Snipers to crouch!",
+    "zh": "提高命中率：讓狙擊手蹲下！"
+  },
+  {
+    "source": "Take over safehouse: Select Mario, Right-Click on desk",
+    "zh": "接管據點：選取馬里奧，再用滑鼠右鍵點書桌。"
+  },
+  {
+    "source": "Wife: Always protect your wife",
+    "zh": "妻子：別忘了保護你的妻子。"
+  },
+  {
+    "source": "Blow up building: Select Bomber - Right-Click the main item in a building!",
+    "zh": "破壞建築：選取爆破手，再用滑鼠右鍵點建築內的主要物件！"
+  },
+  {
+    "source": "Blow up building: Takes 10 sticks of dynamite!",
+    "zh": "破壞建築：遊戲中需要消耗 10 份炸藥！"
+  },
+  {
+    "source": "Stealth: The bomber has stealth. Use it to sneak past enemies.",
+    "zh": "潛行：爆破手也能潛行，用這招避開敵人。"
+  }
+]

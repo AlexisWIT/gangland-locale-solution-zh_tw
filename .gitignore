@@ -1,0 +1,30 @@
+# This repository lives inside the game installation. Ignore everything by default.
+*
+!/.gitignore
+!/README.md
+!/Localization/
+!/config/
+
+!/config/system.ini
+
+# Localization tools, tests, and documentation.
+!/Localization/*.cjs
+!/Localization/*.ps1
+!/Localization/*.asm
+!/Localization/*.txt
+!/Localization/Docs/
+!/Localization/Docs/**
+
+# Redistributable font input and its license.
+!/Localization/FontSource/
+!/Localization/FontSource/*.otf
+!/Localization/FontSource/LICENSE.txt
+
+# Editable translations and the two original locale inputs required by the builder.
+!/Localization/Translation/
+!/Localization/Translation/Catalog/
+!/Localization/Translation/Catalog/*.json
+!/Localization/Translation/Reference/
+!/Localization/Translation/Reference/locale/
+!/Localization/Translation/Reference/locale/default.lcl
+!/Localization/Translation/Reference/locale/settings.ini

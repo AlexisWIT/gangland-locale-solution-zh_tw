@@ -1,0 +1,5878 @@
+[
+  {
+    "source": "We're low on cash!",
+    "zh": "我們手頭快沒錢了！"
+  },
+  {
+    "source": "Bye...",
+    "zh": "再見啦……"
+  },
+  {
+    "source": "Can you help me?",
+    "zh": "你能幫幫我嗎？"
+  },
+  {
+    "source": "C’ya...",
+    "zh": "回頭見……"
+  },
+  {
+    "source": "Do as the boss ordered",
+    "zh": "照老大的吩咐做。"
+  },
+  {
+    "source": "Dodge this, dog!",
+    "zh": "有種就躲啊，狗東西！"
+  },
+  {
+    "source": "Eerrh...",
+    "zh": "呃……"
+  },
+  {
+    "source": "Err, let me think... NO!",
+    "zh": "呃，讓我想想……才不要！"
+  },
+  {
+    "source": "Glad to be in the family!",
+    "zh": "真高興能加入家族！"
+  },
+  {
+    "source": "Go back to mamma you sissyass!",
+    "zh": "回去找你媽吧，膽小鬼！"
+  },
+  {
+    "source": "Go do ya thing",
+    "zh": "去忙你的吧。"
+  },
+  {
+    "source": "He he. I'll crush his scull boss!",
+    "zh": "嘿嘿。老大，我會打爛他的腦袋！"
+  },
+  {
+    "source": "He'll get mad if I don't do it...",
+    "zh": "我要是不做，他會火大……"
+  },
+  {
+    "source": "I am all yours!",
+    "zh": "我聽你差遣！"
+  },
+  {
+    "source": "I better go see the old man!",
+    "zh": "我得去見老爺子了！"
+  },
+  {
+    "source": "I better go see uncle Vinnie!",
+    "zh": "我得去見文森佐叔叔了！"
+  },
+  {
+    "source": "I can hit them with my eyes shut…",
+    "zh": "我閉著眼也打得中他們……"
+  },
+  {
+    "source": "I have my own protection.",
+    "zh": "我有人罩。"
+  },
+  {
+    "source": "I must go see uncle!",
+    "zh": "我非去見叔叔不可！"
+  },
+  {
+    "source": "I need a favor",
+    "zh": "我想請你幫個忙。"
+  },
+  {
+    "source": "I need some action!",
+    "zh": "我想找點刺激！"
+  },
+  {
+    "source": "I should carry out the orders!",
+    "zh": "我該照命令行事！"
+  },
+  {
+    "source": "I will enhance revenue!",
+    "zh": "我會讓收入增加！"
+  },
+  {
+    "source": "I will make you rich!",
+    "zh": "我會讓你發大財！"
+  },
+  {
+    "source": "I'll die for ya boss!",
+    "zh": "老大，我願意為你賣命！"
+  },
+  {
+    "source": "I'll make you a lot of money!",
+    "zh": "我會替你賺大錢！"
+  },
+  {
+    "source": "I'll run the business well!",
+    "zh": "我會把生意打理好！"
+  },
+  {
+    "source": "I'm going now!",
+    "zh": "我這就去！"
+  },
+  {
+    "source": "I'm ready boss! He he.",
+    "zh": "老大，我準備好了！嘿嘿。"
+  },
+  {
+    "source": "I'm ready!",
+    "zh": "我準備好了！"
+  },
+  {
+    "source": "I've never paid for anything!",
+    "zh": "我拿東西從來不付錢！"
+  },
+  {
+    "source": "If you need muscle, I’m here.",
+    "zh": "需要人動手，就找我。"
+  },
+  {
+    "source": "I’ll put’em on ice",
+    "zh": "我會送他們上西天。"
+  },
+  {
+    "source": "I’m on it!",
+    "zh": "我這就辦！"
+  },
+  {
+    "source": "I’m ready to join the gang",
+    "zh": "我準備好入幫了。"
+  },
+  {
+    "source": "I’m your man",
+    "zh": "找我就對了。"
+  },
+  {
+    "source": "Just what I was waiting for",
+    "zh": "我就等這個。"
+  },
+  {
+    "source": "Kill him!!!",
+    "zh": "幹掉他！！！"
+  },
+  {
+    "source": "Leave me alone!",
+    "zh": "別煩我！"
+  },
+  {
+    "source": "Let's party!",
+    "zh": "來狂歡吧！"
+  },
+  {
+    "source": "Nice and easy…",
+    "zh": "慢慢來，別急……"
+  },
+  {
+    "source": "Of course I'll pay you!",
+    "zh": "我當然會付錢給你！"
+  },
+  {
+    "source": "Of course.",
+    "zh": "那當然。"
+  },
+  {
+    "source": "Okay, I’ll pay.",
+    "zh": "好啦，我付。"
+  },
+  {
+    "source": "Okay, we split 50-50.",
+    "zh": "好，我們五五分。"
+  },
+  {
+    "source": "Please leave immediately!",
+    "zh": "請馬上離開！"
+  },
+  {
+    "source": "Smokin!",
+    "zh": "帥呆了！"
+  },
+  {
+    "source": "Sure I'll pay the family.",
+    "zh": "我當然會付錢給家族。"
+  },
+  {
+    "source": "Sweet dreams!",
+    "zh": "做個好夢！"
+  },
+  {
+    "source": "Uncle's probably expecting me",
+    "zh": "叔叔大概在等我了。"
+  },
+  {
+    "source": "What do we need?",
+    "zh": "我們缺什麼？"
+  },
+  {
+    "source": "Whatever...",
+    "zh": "隨便啦……"
+  },
+  {
+    "source": "Yeeeeeehaw!",
+    "zh": "呀——呼！"
+  },
+  {
+    "source": "Yes Sir?",
+    "zh": "長官，有什麼吩咐？"
+  },
+  {
+    "source": "Yes boss!",
+    "zh": "是，老大！"
+  },
+  {
+    "source": "You bet boss!",
+    "zh": "那還用說，老大！"
+  },
+  {
+    "source": "You can’t bully me.",
+    "zh": "別想欺負我。"
+  },
+  {
+    "source": "You need me in your gang",
+    "zh": "你們幫裡需要我。"
+  },
+  {
+    "source": "You need my services?",
+    "zh": "需要我效勞嗎？"
+  },
+  {
+    "source": "You'll get 25% from now on!",
+    "zh": "從現在起，你抽 25%！"
+  },
+  {
+    "source": "You’re the boss",
+    "zh": "你是老大。"
+  },
+  {
+    "source": "Damn. I gotta go see Vinnie!",
+    "zh": "可惡，我得去見文森佐了！"
+  },
+  {
+    "source": "I gotta talk to uncle Vinnie!",
+    "zh": "我得找文森佐叔叔談談！"
+  },
+  {
+    "source": "I have my elixir ready!",
+    "zh": "我的靈藥準備好了！"
+  },
+  {
+    "source": "Yes Sir!",
+    "zh": "是，長官！"
+  },
+  {
+    "source": "You want information? I'll get it!",
+    "zh": "想要情報？我去弄！"
+  },
+  {
+    "source": "Ah yeah!",
+    "zh": "啊，太好了！"
+  },
+  {
+    "source": "Count down to blast-off!",
+    "zh": "準備倒數發射！"
+  },
+  {
+    "source": "Eat this!",
+    "zh": "吃我這一招！"
+  },
+  {
+    "source": "Eerrh... OK",
+    "zh": "呃……好吧。"
+  },
+  {
+    "source": "Eh, can I ask you a favour. Please...",
+    "zh": "欸，能請你幫個忙嗎？拜託……"
+  },
+  {
+    "source": "Goin' now.",
+    "zh": "這就去。"
+  },
+  {
+    "source": "I like to exercise!",
+    "zh": "我喜歡運動！"
+  },
+  {
+    "source": "I need a favor.",
+    "zh": "我想請你幫個忙。"
+  },
+  {
+    "source": "I need to talk to the boss...",
+    "zh": "我得跟老大談談……"
+  },
+  {
+    "source": "I should go talk to Uncle Vinnie...",
+    "zh": "我該去找文森佐叔叔談談……"
+  },
+  {
+    "source": "I will do it!",
+    "zh": "我來做！"
+  },
+  {
+    "source": "I'll hit hard.",
+    "zh": "我下手可不輕。"
+  },
+  {
+    "source": "I'll kill him good.",
+    "zh": "我會宰了他，絕不手軟。"
+  },
+  {
+    "source": "I'll spy for you.",
+    "zh": "我幫你當眼線。"
+  },
+  {
+    "source": "I'll take the chance.",
+    "zh": "我願意賭一把。"
+  },
+  {
+    "source": "I'm on it boss!",
+    "zh": "老大，我這就辦！"
+  },
+  {
+    "source": "If you need muscle, I’m here...",
+    "zh": "需要人動手，就找我……"
+  },
+  {
+    "source": "It's cool!",
+    "zh": "酷斃了！"
+  },
+  {
+    "source": "I’ll work hard for ya!",
+    "zh": "我會賣力替你幹活！"
+  },
+  {
+    "source": "I’m ready to join the gang.",
+    "zh": "我準備好入幫了。"
+  },
+  {
+    "source": "Let mamma take good care of you!",
+    "zh": "讓大媽好好疼你！"
+  },
+  {
+    "source": "Locked and loaded!",
+    "zh": "上好膛了！"
+  },
+  {
+    "source": "Mamma is here!",
+    "zh": "大媽來啦！"
+  },
+  {
+    "source": "Naturalmente!",
+    "zh": "那當然！"
+  },
+  {
+    "source": "Now I'm packin' heat!",
+    "zh": "這下我也有槍了！"
+  },
+  {
+    "source": "On my way.",
+    "zh": "這就過去。"
+  },
+  {
+    "source": "Shoot!",
+    "zh": "開火！"
+  },
+  {
+    "source": "Si. Bene bene.",
+    "zh": "是，好、好。"
+  },
+  {
+    "source": "Thank you boss!",
+    "zh": "謝了，老大！"
+  },
+  {
+    "source": "Uncle doesn't like to wait!",
+    "zh": "叔叔可不喜歡等人！"
+  },
+  {
+    "source": "Uncle's probably expecting me...",
+    "zh": "叔叔大概在等我了……"
+  },
+  {
+    "source": "Yeaah.",
+    "zh": "對啦。"
+  },
+  {
+    "source": "Yeah boss!",
+    "zh": "是啊，老大！"
+  },
+  {
+    "source": "You bet!",
+    "zh": "那還用說！"
+  },
+  {
+    "source": "You need a guy like me.",
+    "zh": "你需要我這種人。"
+  },
+  {
+    "source": "You need me in your gang.",
+    "zh": "你們幫裡需要我。"
+  },
+  {
+    "source": "Your wish is my command.",
+    "zh": "你一句話，我就照辦。"
+  },
+  {
+    "source": "You’re the boss.",
+    "zh": "你是老大。"
+  },
+  {
+    "source": "Get 'em!",
+    "zh": "收拾他們！"
+  },
+  {
+    "source": "Go to the mattresses. Hurry, hurry.",
+    "zh": "準備開戰。快，快！"
+  },
+  {
+    "source": "I’ll put’em on ice!",
+    "zh": "我會送他們上西天！"
+  },
+  {
+    "source": "OK, I'll pay you.",
+    "zh": "好，我付錢給你。"
+  },
+  {
+    "source": "Sign me up!",
+    "zh": "算我一個！"
+  },
+  {
+    "source": "...officer down ...",
+    "zh": "……有警員倒下了……"
+  },
+  {
+    "source": "A drop is all it takes.",
+    "zh": "一滴就夠了。"
+  },
+  {
+    "source": "A drop is enough...",
+    "zh": "一滴就夠……"
+  },
+  {
+    "source": "A little target practice would be nice.",
+    "zh": "能打個靶練練手就好了。"
+  },
+  {
+    "source": "AArrgh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Aaaaaaaaaahhhh!",
+    "zh": "啊啊啊——！"
+  },
+  {
+    "source": "Aaaaahhgrr!",
+    "zh": "啊啊呃！"
+  },
+  {
+    "source": "Aaaarggh!",
+    "zh": "啊啊嘎！"
+  },
+  {
+    "source": "Aaaargh!",
+    "zh": "啊呃啊！"
+  },
+  {
+    "source": "Aaagh!",
+    "zh": "啊嘎！"
+  },
+  {
+    "source": "Aaah, a little quiet time.",
+    "zh": "啊，總算清靜一下了。"
+  },
+  {
+    "source": "Aaah, my weapon of choice.",
+    "zh": "啊，我最愛用這把。"
+  },
+  {
+    "source": "Aaahh!",
+    "zh": "啊啊！"
+  },
+  {
+    "source": "Aaarggh!",
+    "zh": "啊啊呃！"
+  },
+  {
+    "source": "Aaargh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Aaarh!",
+    "zh": "啊嗚！"
+  },
+  {
+    "source": "Aaarhh aaarh arghh!",
+    "zh": "啊嗚、啊嗚、呃啊！"
+  },
+  {
+    "source": "Aaarrrggh!",
+    "zh": "啊——呃！"
+  },
+  {
+    "source": "Aaauo!",
+    "zh": "啊嗷！"
+  },
+  {
+    "source": "Aaauu, Brrb!",
+    "zh": "啊嗚，噗嚕！"
+  },
+  {
+    "source": "Aagh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Aaghhhg!",
+    "zh": "啊呃呃！"
+  },
+  {
+    "source": "Aaghhhhhh!",
+    "zh": "啊呃——！"
+  },
+  {
+    "source": "Aah arrgh!",
+    "zh": "啊，呃啊！"
+  },
+  {
+    "source": "Aah yeah!",
+    "zh": "啊，太棒了！"
+  },
+  {
+    "source": "Aahh!",
+    "zh": "啊！"
+  },
+  {
+    "source": "Aahhh!",
+    "zh": "啊啊！"
+  },
+  {
+    "source": "Aahr!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Aai!",
+    "zh": "哎！"
+  },
+  {
+    "source": "Aaigh!",
+    "zh": "哎呀！"
+  },
+  {
+    "source": "Aaii!",
+    "zh": "哎喲！"
+  },
+  {
+    "source": "Aaiiijarrgh!",
+    "zh": "哎——呀啊！"
+  },
+  {
+    "source": "Aarg!",
+    "zh": "啊嘎！"
+  },
+  {
+    "source": "Aargh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Aarr!",
+    "zh": "啊嗚！"
+  },
+  {
+    "source": "Aarrggghh!",
+    "zh": "啊呃——！"
+  },
+  {
+    "source": "Aarrh!",
+    "zh": "啊嗷！"
+  },
+  {
+    "source": "Aau!",
+    "zh": "嗷！"
+  },
+  {
+    "source": "Aauauur!",
+    "zh": "嗷、嗷嗚！"
+  },
+  {
+    "source": "Aauh!",
+    "zh": "嗷嗚！"
+  },
+  {
+    "source": "Aghaggh!",
+    "zh": "呃啊呃！"
+  },
+  {
+    "source": "Aghoghoohh!",
+    "zh": "呃齁、齁嗚！"
+  },
+  {
+    "source": "Ah yeaah!",
+    "zh": "啊，太好啦！"
+  },
+  {
+    "source": "Ah, a blade with the soul of a dragon!",
+    "zh": "啊，這把刀可藏著龍魂！"
+  },
+  {
+    "source": "Ah, it feels so good.",
+    "zh": "啊，真舒服。"
+  },
+  {
+    "source": "Ah-yeah. I owe you little buddy, eh?",
+    "zh": "啊，對了。小兄弟，我欠你一次，對吧？"
+  },
+  {
+    "source": "Ahehhhhh!",
+    "zh": "啊嘿——！"
+  },
+  {
+    "source": "Ahgh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Ahh!",
+    "zh": "啊！"
+  },
+  {
+    "source": "Ahhh!",
+    "zh": "啊啊！"
+  },
+  {
+    "source": "Ahrrg!",
+    "zh": "啊嘎！"
+  },
+  {
+    "source": "Ai chihuaua...",
+    "zh": "哎喲，我的天……"
+  },
+  {
+    "source": "Ai!",
+    "zh": "哎！"
+  },
+  {
+    "source": "Aigh!",
+    "zh": "哎呀！"
+  },
+  {
+    "source": "Aii ai ai!",
+    "zh": "哎唷唷！"
+  },
+  {
+    "source": "Aii!",
+    "zh": "哎喲！"
+  },
+  {
+    "source": "Aiigh!",
+    "zh": "唉呀！"
+  },
+  {
+    "source": "Aiih!",
+    "zh": "咿啊！"
+  },
+  {
+    "source": "Aiihhr!",
+    "zh": "咿呃！"
+  },
+  {
+    "source": "Ain't no blood left in this brother.",
+    "zh": "兄弟我一滴血也不剩啦。"
+  },
+  {
+    "source": "Ain’t nobody seen nothing yet.",
+    "zh": "好戲還在後頭呢。"
+  },
+  {
+    "source": "Ain’t nothing like a special edition tommygun!",
+    "zh": "還有什麼比得上特別版湯普森衝鋒槍！"
+  },
+  {
+    "source": "All dressed up and nowhere to go.",
+    "zh": "都打扮好了，卻沒地方去。"
+  },
+  {
+    "source": "All right boss!",
+    "zh": "好，老大！"
+  },
+  {
+    "source": "All right man!",
+    "zh": "好啊，兄弟！"
+  },
+  {
+    "source": "All stocked up and no-one to kill.",
+    "zh": "傢伙都備齊了，卻沒人可殺。"
+  },
+  {
+    "source": "All you ever think about is sex.",
+    "zh": "你滿腦子就只想著上床。"
+  },
+  {
+    "source": "Alright already, I'll pay.",
+    "zh": "好啦好啦，我付就是。"
+  },
+  {
+    "source": "Alto alto!",
+    "zh": "站住，站住！"
+  },
+  {
+    "source": "Ameeen!",
+    "zh": "阿——們！"
+  },
+  {
+    "source": "Any day!",
+    "zh": "隨時奉陪！"
+  },
+  {
+    "source": "Anything for you boss...",
+    "zh": "為了老大，我什麼都願意……"
+  },
+  {
+    "source": "Aogh!",
+    "zh": "嗷呃！"
+  },
+  {
+    "source": "Aorgh!",
+    "zh": "嗷嘎！"
+  },
+  {
+    "source": "Aough!",
+    "zh": "嗷啊！"
+  },
+  {
+    "source": "Aouu!",
+    "zh": "嗷嗚！"
+  },
+  {
+    "source": "Ar!",
+    "zh": "啊！"
+  },
+  {
+    "source": "Are YOU rejecting ME!!",
+    "zh": "你竟敢拒絕我！！"
+  },
+  {
+    "source": "Are you proud of me daddy!",
+    "zh": "爸，你以我為榮吧！"
+  },
+  {
+    "source": "Arg!",
+    "zh": "啊嘎！"
+  },
+  {
+    "source": "Argh!",
+    "zh": "啊呃！"
+  },
+  {
+    "source": "Arghh!",
+    "zh": "啊呃啊！"
+  },
+  {
+    "source": "Arghhhhhh!",
+    "zh": "啊呃——！"
+  },
+  {
+    "source": "Arh!",
+    "zh": "啊嗚！"
+  },
+  {
+    "source": "Arhhgh!",
+    "zh": "啊嗚呃！"
+  },
+  {
+    "source": "Arr!",
+    "zh": "啊！"
+  },
+  {
+    "source": "Arrg!",
+    "zh": "呃啊！"
+  },
+  {
+    "source": "Arrgh!",
+    "zh": "啊嘎！"
+  },
+  {
+    "source": "Arrh!",
+    "zh": "啊嗷！"
+  },
+  {
+    "source": "Arrivaderci, baby!",
+    "zh": "再見啦，寶貝！"
+  },
+  {
+    "source": "Arrivaderci, it's over...",
+    "zh": "再見了，一切都結束了……"
+  },
+  {
+    "source": "Arrrgh!",
+    "zh": "啊——呃！"
+  },
+  {
+    "source": "As you wish.",
+    "zh": "如你所願。"
+  },
+  {
+    "source": "Ask you mother for money!",
+    "zh": "找你媽要錢去！"
+  },
+  {
+    "source": "Aspetto momento. I'm so tired.",
+    "zh": "等一下。我好累。"
+  },
+  {
+    "source": "Au!",
+    "zh": "嗷！"
+  },
+  {
+    "source": "Auhh!",
+    "zh": "嗷啊！"
+  },
+  {
+    "source": "Auoo!",
+    "zh": "嗷嗚！"
+  },
+  {
+    "source": "Aurrhh!",
+    "zh": "嗷呃啊！"
+  },
+  {
+    "source": "Auu!",
+    "zh": "嗚！"
+  },
+  {
+    "source": "Auugh!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Auuh!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Auuuhh!",
+    "zh": "嗚——啊！"
+  },
+  {
+    "source": "Avenge me!",
+    "zh": "替我報仇！"
+  },
+  {
+    "source": "Ay-chihuahua!",
+    "zh": "哎喲，我的天！"
+  },
+  {
+    "source": "Ayudame!",
+    "zh": "救我！"
+  },
+  {
+    "source": "Bada-bing bada-boom.",
+    "zh": "砰一下，轟一聲。"
+  },
+  {
+    "source": "Badaboom!!",
+    "zh": "轟隆！！"
+  },
+  {
+    "source": "Bah, humbug!",
+    "zh": "呸，鬼扯！"
+  },
+  {
+    "source": "Balalaika!",
+    "zh": "巴拉萊卡琴！"
+  },
+  {
+    "source": "Bambino bambino, what were you thinking?",
+    "zh": "孩子啊，孩子，你到底在想什麼？"
+  },
+  {
+    "source": "Bastard!",
+    "zh": "混蛋！"
+  },
+  {
+    "source": "Bastards!",
+    "zh": "一群混蛋！"
+  },
+  {
+    "source": "Bastards...",
+    "zh": "這群混蛋……"
+  },
+  {
+    "source": "Beat that, sucker.",
+    "zh": "有本事就贏過我啊，蠢蛋。"
+  },
+  {
+    "source": "Better do as uncle said!",
+    "zh": "最好照叔叔說的做！"
+  },
+  {
+    "source": "Better get ear plugs.",
+    "zh": "最好找副耳塞。"
+  },
+  {
+    "source": "Big Mama must slow down!",
+    "zh": "大媽得慢下來啦！"
+  },
+  {
+    "source": "Big Mamma will do it!",
+    "zh": "大媽來搞定！"
+  },
+  {
+    "source": "Bigger and better!",
+    "zh": "更大、更好！"
+  },
+  {
+    "source": "Blarrh!",
+    "zh": "噗呃！"
+  },
+  {
+    "source": "Bless you both and praise the Lord.",
+    "zh": "願你們兩位蒙福，讚美主。"
+  },
+  {
+    "source": "Blessed be thy soul.",
+    "zh": "願你的靈魂蒙福。"
+  },
+  {
+    "source": "Block all entrances. We are going to war now...",
+    "zh": "封住所有入口。我們要開戰了……"
+  },
+  {
+    "source": "Block the doors! This means war!",
+    "zh": "把門堵上！這下要開戰了！"
+  },
+  {
+    "source": "Bloody hell.",
+    "zh": "他媽的，見鬼了。"
+  },
+  {
+    "source": "Bonzai...",
+    "zh": "萬歲……"
+  },
+  {
+    "source": "Boom, boom, go shake the room.",
+    "zh": "砰、砰，把整間屋子震起來。"
+  },
+  {
+    "source": "Boomstick!",
+    "zh": "好一把大炮！"
+  },
+  {
+    "source": "Breaking news! Building blown sky-high, causing panic!",
+    "zh": "快訊！一棟建築遭炸毀，引發恐慌！"
+  },
+  {
+    "source": "Breaking news! Chief of Police murdered in cold blood!",
+    "zh": "快訊！警察局長遭人冷血殺害！"
+  },
+  {
+    "source": "Breaking news! Gangster Boss killed!",
+    "zh": "快訊！幫派老大遭到殺害！"
+  },
+  {
+    "source": "Breaking news! Innocent civilians killed in brutal gang war!",
+    "zh": "快訊！無辜市民在血腥幫派火拼中喪生！"
+  },
+  {
+    "source": "Breaking news! Local shop owner extorted by brutal gangsters!",
+    "zh": "快訊！本地店家遭凶狠幫派分子勒索！"
+  },
+  {
+    "source": "Breaking news! Police looking for local criminals!",
+    "zh": "快訊！警方正追緝本地罪犯！"
+  },
+  {
+    "source": "Brrr!",
+    "zh": "嘶——！"
+  },
+  {
+    "source": "Building go boom! Boom boom, down goes the room.",
+    "zh": "房子轟隆！砰砰兩下，房間就垮啦。"
+  },
+  {
+    "source": "Bury me in mother-land...",
+    "zh": "把我葬在祖國……"
+  },
+  {
+    "source": "Buy me a weapon, Mommy! Pleeease!",
+    "zh": "媽咪，買把武器給我嘛！拜託啦！"
+  },
+  {
+    "source": "Bvdrr!",
+    "zh": "噗嚕！"
+  },
+  {
+    "source": "Bvllrrr!",
+    "zh": "噗嚕嚕！"
+  },
+  {
+    "source": "Bvvdrr!",
+    "zh": "噗、噗嚕！"
+  },
+  {
+    "source": "Bye!",
+    "zh": "掰啦！"
+  },
+  {
+    "source": "Caatch!",
+    "zh": "接——著！"
+  },
+  {
+    "source": "Call the mortician...",
+    "zh": "叫殯葬業者來吧……"
+  },
+  {
+    "source": "Can I help you?",
+    "zh": "需要幫忙嗎？"
+  },
+  {
+    "source": "Can't run anymore...",
+    "zh": "跑不動了……"
+  },
+  {
+    "source": "Can't run no more...",
+    "zh": "再也跑不動啦……"
+  },
+  {
+    "source": "Can't you see I'm busy!!",
+    "zh": "沒看我在忙嗎！！"
+  },
+  {
+    "source": "Can't you see I'm busy?",
+    "zh": "沒看我在忙嗎？"
+  },
+  {
+    "source": "Caramba!",
+    "zh": "哎呀！"
+  },
+  {
+    "source": "Chop chop.",
+    "zh": "快，動作快。"
+  },
+  {
+    "source": "Ciao bambino!",
+    "zh": "嗨，孩子！"
+  },
+  {
+    "source": "Ciao bambino.",
+    "zh": "嗨，孩子。"
+  },
+  {
+    "source": "Come get some!",
+    "zh": "有種就來！"
+  },
+  {
+    "source": "Come on!... Geez.",
+    "zh": "拜託！……真是的。"
+  },
+  {
+    "source": "Come on, give up already!",
+    "zh": "拜託，你就認輸吧！"
+  },
+  {
+    "source": "Come out'n fight sucker!",
+    "zh": "有種出來打啊，孬種！"
+  },
+  {
+    "source": "Come taste Big Mamma’s gun!",
+    "zh": "來嚐嚐大媽的槍！"
+  },
+  {
+    "source": "Come to mama.",
+    "zh": "到大媽這兒來。"
+  },
+  {
+    "source": "Confucious say... I'm dead.",
+    "zh": "子曰……吾命休矣。"
+  },
+  {
+    "source": "Confucious say... game over.",
+    "zh": "子曰……遊戲結束。"
+  },
+  {
+    "source": "Confucious say... later dude.",
+    "zh": "子曰……兄弟，回見。"
+  },
+  {
+    "source": "Cornuto!",
+    "zh": "戴綠帽的傢伙！"
+  },
+  {
+    "source": "Crap!",
+    "zh": "可惡！"
+  },
+  {
+    "source": "Crime in Paradise City is out of control. FBI is investigating!",
+    "zh": "天堂市治安失控，聯邦調查局已介入調查！"
+  },
+  {
+    "source": "C’ya!",
+    "zh": "回頭見！"
+  },
+  {
+    "source": "Da, right away!",
+    "zh": "是，馬上就去！"
+  },
+  {
+    "source": "Daaaaaaaaaaaaad!",
+    "zh": "爸——！"
+  },
+  {
+    "source": "Daahgh!",
+    "zh": "呃啊嘎！"
+  },
+  {
+    "source": "Daahheh!",
+    "zh": "呃啊嘿！"
+  },
+  {
+    "source": "Daddy, wait for me!",
+    "zh": "爸，等等我！"
+  },
+  {
+    "source": "Daddy... I miss Mommy!",
+    "zh": "爸……我好想媽！"
+  },
+  {
+    "source": "Daehh!",
+    "zh": "呃嘿！"
+  },
+  {
+    "source": "Dagh!",
+    "zh": "呃嘎！"
+  },
+  {
+    "source": "Dah!",
+    "zh": "噠！"
+  },
+  {
+    "source": "Dahh!",
+    "zh": "噠啊！"
+  },
+  {
+    "source": "Dam da dam da da dam, do do do do do doo!",
+    "zh": "噹噠噹噠噠噹，嘟嘟嘟嘟嘟嘟！"
+  },
+  {
+    "source": "Damn I look good!",
+    "zh": "我可真他媽好看！"
+  },
+  {
+    "source": "Damn it!",
+    "zh": "該死！"
+  },
+  {
+    "source": "Damn!",
+    "zh": "可惡！"
+  },
+  {
+    "source": "Damn! No bullets left!",
+    "zh": "該死！子彈沒了！"
+  },
+  {
+    "source": "Damn! Not enough dough!",
+    "zh": "該死！錢不夠！"
+  },
+  {
+    "source": "Damn! We need more ammo!",
+    "zh": "該死！我們需要更多彈藥！"
+  },
+  {
+    "source": "Damn, I gotta pump some more iron!",
+    "zh": "可惡，我還得多舉點鐵！"
+  },
+  {
+    "source": "Damn...",
+    "zh": "該死……"
+  },
+  {
+    "source": "Damnit I'm hit!",
+    "zh": "該死，我中彈了！"
+  },
+  {
+    "source": "Damnit all to hell!",
+    "zh": "真他媽的見鬼！"
+  },
+  {
+    "source": "Death is coming!",
+    "zh": "死神來了！"
+  },
+  {
+    "source": "Die punk!",
+    "zh": "去死吧，小混混！"
+  },
+  {
+    "source": "Die scumbag. Die!!",
+    "zh": "去死吧，人渣。去死！！"
+  },
+  {
+    "source": "Dios mio...",
+    "zh": "我的天啊……"
+  },
+  {
+    "source": "Dios!",
+    "zh": "天啊！"
+  },
+  {
+    "source": "Dmm!",
+    "zh": "嗯！"
+  },
+  {
+    "source": "Do I look good today daddy?",
+    "zh": "爸，我今天好看嗎？"
+  },
+  {
+    "source": "Do as the boss ordered punk!",
+    "zh": "小子，照老大的吩咐做！"
+  },
+  {
+    "source": "Do de do de doo!",
+    "zh": "嘟嘀嘟嘀嘟！"
+  },
+  {
+    "source": "Do it yourself",
+    "zh": "自己去做。"
+  },
+  {
+    "source": "Do we have a deal?",
+    "zh": "說定了嗎？"
+  },
+  {
+    "source": "Do you like my dress daddy?",
+    "zh": "爸，你喜歡我的洋裝嗎？"
+  },
+  {
+    "source": "Do you mind!",
+    "zh": "拜託，別這樣！"
+  },
+  {
+    "source": "Doehh!",
+    "zh": "呃欸！"
+  },
+  {
+    "source": "Doing it now.",
+    "zh": "我正要辦。"
+  },
+  {
+    "source": "Dolly Parton, eat your heart out.",
+    "zh": "桃莉・巴頓，羨慕吧。"
+  },
+  {
+    "source": "Don't do that!",
+    "zh": "別那樣！"
+  },
+  {
+    "source": "Don't hurt me!",
+    "zh": "別傷害我！"
+  },
+  {
+    "source": "Don't make me open a can of whoop-ass on you!",
+    "zh": "別逼我把你揍個半死！"
+  },
+  {
+    "source": "Don't shoot, I got 9 kids!",
+    "zh": "別開槍，我有九個小孩！"
+  },
+  {
+    "source": "Don’t shoot.",
+    "zh": "別開槍。"
+  },
+  {
+    "source": "Don’t shoot. I have 9 children!",
+    "zh": "別開槍，我有九個孩子！"
+  },
+  {
+    "source": "Don’t talk to me fool. Go talk to the boss!",
+    "zh": "別找我說，笨蛋。去找老大！"
+  },
+  {
+    "source": "Don’t you think we ought to get married first...",
+    "zh": "你不覺得我們應該先結婚嗎……"
+  },
+  {
+    "source": "Drat!",
+    "zh": "可惡！"
+  },
+  {
+    "source": "Dropping like flies...",
+    "zh": "一個接一個倒下了……"
+  },
+  {
+    "source": "Duuhgh!",
+    "zh": "嘟呃！"
+  },
+  {
+    "source": "Duuhrgh!",
+    "zh": "嘟啊呃！"
+  },
+  {
+    "source": "Duuuhhgh!",
+    "zh": "嘟——呃！"
+  },
+  {
+    "source": "Duuuuuuuuhhh!",
+    "zh": "嘟——啊！"
+  },
+  {
+    "source": "Dvggh!",
+    "zh": "嗚嘎！"
+  },
+  {
+    "source": "Dynamite is my mistress…",
+    "zh": "炸藥就是我的情人……"
+  },
+  {
+    "source": "Eaaaaaaaahhhh!",
+    "zh": "咿啊——！"
+  },
+  {
+    "source": "Eaahhggh!",
+    "zh": "咿啊呃！"
+  },
+  {
+    "source": "Eaargh!",
+    "zh": "咿呃啊！"
+  },
+  {
+    "source": "Eahh!",
+    "zh": "咿啊！"
+  },
+  {
+    "source": "Eahiii!",
+    "zh": "咿呀咿！"
+  },
+  {
+    "source": "Earhh!",
+    "zh": "咿呃！"
+  },
+  {
+    "source": "Easy! He probably just wants to talk...",
+    "zh": "別緊張！他大概只是想談談……"
+  },
+  {
+    "source": "Easy, my feet are killing me.",
+    "zh": "慢點，我的腳快痛死了。"
+  },
+  {
+    "source": "Eat shit and die!",
+    "zh": "吃屎去死吧！"
+  },
+  {
+    "source": "Eat this you fat dope!",
+    "zh": "吃我這招，胖蠢蛋！"
+  },
+  {
+    "source": "Eeeh!? You talking to me!?",
+    "zh": "欸！？你在跟我說話嗎！？"
+  },
+  {
+    "source": "Eegh!",
+    "zh": "咿呃！"
+  },
+  {
+    "source": "Eehg!",
+    "zh": "咿嘎！"
+  },
+  {
+    "source": "Egh! Ow!",
+    "zh": "呃！好痛！"
+  },
+  {
+    "source": "Eh stoopidoo!",
+    "zh": "喂，蠢蛋！"
+  },
+  {
+    "source": "Eh, not right now.Oh just kidding.",
+    "zh": "呃，現在不行。逗你的啦。"
+  },
+  {
+    "source": "Eh, you couldn't afford me.",
+    "zh": "欸，你可請不起我。"
+  },
+  {
+    "source": "Ehe uhh!",
+    "zh": "欸嘿，呃！"
+  },
+  {
+    "source": "Ehh it's nice to relax...",
+    "zh": "唉，放鬆一下真舒服……"
+  },
+  {
+    "source": "Ehh, too much spaghetti...",
+    "zh": "呃，義大利麵吃太多了……"
+  },
+  {
+    "source": "Errh!",
+    "zh": "呃啊！"
+  },
+  {
+    "source": "Everybody finds me irresistible.",
+    "zh": "誰都抵擋不了我的魅力。"
+  },
+  {
+    "source": "Everybody! Hit the mattresses!",
+    "zh": "各位！準備開戰！"
+  },
+  {
+    "source": "Everybody, we are going to the mattresses...",
+    "zh": "大夥兒，我們要開戰了……"
+  },
+  {
+    "source": "Extra extra!!",
+    "zh": "號外！號外！！"
+  },
+  {
+    "source": "Extra extra!! Read all about it!!",
+    "zh": "號外！號外！！詳情都在報上！！"
+  },
+  {
+    "source": "Eyhh!",
+    "zh": "欸呀！"
+  },
+  {
+    "source": "FBI says: Paradise City has highest crime rate!",
+    "zh": "聯邦調查局表示：天堂市犯罪率高居第一！"
+  },
+  {
+    "source": "FBI! Get down!",
+    "zh": "聯邦調查局！趴下！"
+  },
+  {
+    "source": "Fhrrh!",
+    "zh": "呼嚕！"
+  },
+  {
+    "source": "Finally I’ll be going back to Russia.",
+    "zh": "我終於能回俄羅斯了。"
+  },
+  {
+    "source": "Finally something interesting happens around here!",
+    "zh": "這裡總算有點有趣的事了！"
+  },
+  {
+    "source": "Follow the shallow path my son!",
+    "zh": "孩子，往水淺的那條路走吧！"
+  },
+  {
+    "source": "Fools...",
+    "zh": "蠢貨……"
+  },
+  {
+    "source": "Fore!",
+    "zh": "小心球！"
+  },
+  {
+    "source": "Forget it. I won't do this!",
+    "zh": "免談。我不幹！"
+  },
+  {
+    "source": "From now on it’s payday every day",
+    "zh": "從今以後，天天都是發薪日。"
+  },
+  {
+    "source": "Gaahg!",
+    "zh": "嘎啊呃！"
+  },
+  {
+    "source": "Gaarrh!",
+    "zh": "嘎啊嗷！"
+  },
+  {
+    "source": "Gag on this, dimwit!!",
+    "zh": "嚐嚐這個，噎死你這蠢蛋！！"
+  },
+  {
+    "source": "Garh!",
+    "zh": "嘎呃！"
+  },
+  {
+    "source": "Geah!",
+    "zh": "嘎啊！"
+  },
+  {
+    "source": "Get a room.",
+    "zh": "去開房間啦。"
+  },
+  {
+    "source": "Get a safehouse first Valentino!",
+    "zh": "情聖，先找個據點吧！"
+  },
+  {
+    "source": "Get a shovel. We'll need to dig a hole...",
+    "zh": "拿把鏟子來。我們得挖個坑……"
+  },
+  {
+    "source": "Get down!!",
+    "zh": "趴下！！"
+  },
+  {
+    "source": "Get em' in the air! Now!!",
+    "zh": "手給我舉高！快！！"
+  },
+  {
+    "source": "Get lost scumbag!",
+    "zh": "滾開，人渣！"
+  },
+  {
+    "source": "Get lost! Loser!",
+    "zh": "滾啦！廢物！"
+  },
+  {
+    "source": "Get out now!",
+    "zh": "馬上出去！"
+  },
+  {
+    "source": "Get out of my way...",
+    "zh": "別擋路……"
+  },
+  {
+    "source": "Get out of the car Sir and shut it off, now!!",
+    "zh": "先生，熄火、下車，快！！"
+  },
+  {
+    "source": "Get out of the car!",
+    "zh": "下車！"
+  },
+  {
+    "source": "Get out while you can!",
+    "zh": "趁還來得及，快走！"
+  },
+  {
+    "source": "Get outta here!",
+    "zh": "滾出去！"
+  },
+  {
+    "source": "Get outta here!!",
+    "zh": "給我滾出去！！"
+  },
+  {
+    "source": "Get outta that car!",
+    "zh": "給我下車！"
+  },
+  {
+    "source": "Get outta that damn car!",
+    "zh": "給我從那輛破車裡滾出來！"
+  },
+  {
+    "source": "Get outta the car Sir!",
+    "zh": "先生，下車！"
+  },
+  {
+    "source": "Get ready to be blown away!!!",
+    "zh": "等著被轟飛吧！！！"
+  },
+  {
+    "source": "Get the heck outta here!",
+    "zh": "快給我滾！"
+  },
+  {
+    "source": "Get the hell outa here!",
+    "zh": "給我滾遠點！"
+  },
+  {
+    "source": "Get the thief! He’s right there, boss.",
+    "zh": "抓小偷！老大，他就在那兒。"
+  },
+  {
+    "source": "Get yar ass outta here!",
+    "zh": "給我滾蛋！"
+  },
+  {
+    "source": "Get your hands off me!",
+    "zh": "把手拿開！"
+  },
+  {
+    "source": "Ggglhdr!",
+    "zh": "咕嚕呃！"
+  },
+  {
+    "source": "Ghh, urr!",
+    "zh": "嘎，呃！"
+  },
+  {
+    "source": "Gimme some bread already!",
+    "zh": "快給我點鈔票吧！"
+  },
+  {
+    "source": "Give mama kiss.",
+    "zh": "親大媽一下。"
+  },
+  {
+    "source": "Give me moore. Give me mooooore!",
+    "zh": "再給我一點，再多——給點！"
+  },
+  {
+    "source": "Glad to have you as my partner.",
+    "zh": "真高興能跟你搭檔。"
+  },
+  {
+    "source": "Go away. Get out of here!",
+    "zh": "走開。快滾！"
+  },
+  {
+    "source": "Go do ya thing!",
+    "zh": "去忙你的吧！"
+  },
+  {
+    "source": "Go inside and lock the doors.",
+    "zh": "進去，把門鎖上。"
+  },
+  {
+    "source": "Go on. Get out of here!",
+    "zh": "去去去，給我走！"
+  },
+  {
+    "source": "Go talk to the boss!",
+    "zh": "去找老大談！"
+  },
+  {
+    "source": "Go to the mattresses. Go, go, go!",
+    "zh": "準備開戰。快快快！"
+  },
+  {
+    "source": "God!",
+    "zh": "天啊！"
+  },
+  {
+    "source": "Goddamn sonnuva bi...",
+    "zh": "你這該死的王八……"
+  },
+  {
+    "source": "Goddamnit!",
+    "zh": "他媽的！"
+  },
+  {
+    "source": "Gohh!",
+    "zh": "咕啊！"
+  },
+  {
+    "source": "Gonna meet my maker...",
+    "zh": "要去見上帝了……"
+  },
+  {
+    "source": "Good enough to sleep with.",
+    "zh": "好到我都想摟著睡了。"
+  },
+  {
+    "source": "Good riddance.",
+    "zh": "總算擺脫了。"
+  },
+  {
+    "source": "Good to see you Boss!",
+    "zh": "老大，見到你真好！"
+  },
+  {
+    "source": "Good to see you laddy, do you have a little gold for your old friend O'Hara?",
+    "zh": "小伙子，見到你真好。你有沒有帶點金子給老朋友歐哈拉啊？"
+  },
+  {
+    "source": "Goodbye.",
+    "zh": "再見。"
+  },
+  {
+    "source": "Gotta get the money back!",
+    "zh": "得把錢拿回來！"
+  },
+  {
+    "source": "Gotta slow down a bit...",
+    "zh": "得放慢點……"
+  },
+  {
+    "source": "Gotta slow down man...",
+    "zh": "兄弟，得慢下來啦……"
+  },
+  {
+    "source": "Gotta slow down...",
+    "zh": "得慢下來……"
+  },
+  {
+    "source": "Grazie bambino!",
+    "zh": "謝啦，孩子！"
+  },
+  {
+    "source": "Great!",
+    "zh": "太棒了！"
+  },
+  {
+    "source": "Greetings boss san.",
+    "zh": "老大閣下，您好。"
+  },
+  {
+    "source": "Greetings great leader.",
+    "zh": "偉大的領袖，您好。"
+  },
+  {
+    "source": "Grrgh!",
+    "zh": "咕呃！"
+  },
+  {
+    "source": "Guarghhhhh!",
+    "zh": "咕啊——！"
+  },
+  {
+    "source": "Guarrgh!",
+    "zh": "咕啊呃！"
+  },
+  {
+    "source": "HA HA HA HA!",
+    "zh": "哈哈哈哈！"
+  },
+  {
+    "source": "HOihg!",
+    "zh": "齁咿呃！"
+  },
+  {
+    "source": "Ha ha, I'm good!",
+    "zh": "哈哈，我真行！"
+  },
+  {
+    "source": "Ha ha. Some action at last!",
+    "zh": "哈哈，總算有架打了！"
+  },
+  {
+    "source": "Haaargh!",
+    "zh": "哈啊呃！"
+  },
+  {
+    "source": "Haahaha!",
+    "zh": "哈哈哈！"
+  },
+  {
+    "source": "Haarrgh!",
+    "zh": "哈啊嘎！"
+  },
+  {
+    "source": "Hagh!",
+    "zh": "哈呃！"
+  },
+  {
+    "source": "Haghhh!",
+    "zh": "哈呃啊！"
+  },
+  {
+    "source": "Haghrr!",
+    "zh": "哈呃嗚！"
+  },
+  {
+    "source": "Hahg!",
+    "zh": "哈嘎！"
+  },
+  {
+    "source": "Hai!",
+    "zh": "是！"
+  },
+  {
+    "source": "Hai.",
+    "zh": "是。"
+  },
+  {
+    "source": "Haiiggh!",
+    "zh": "嘿咿呃！"
+  },
+  {
+    "source": "Haiior!",
+    "zh": "嘿咿呀！"
+  },
+  {
+    "source": "Hang tight!",
+    "zh": "撐住！"
+  },
+  {
+    "source": "Hargh!",
+    "zh": "哈嘎！"
+  },
+  {
+    "source": "Harhg!",
+    "zh": "哈呃！"
+  },
+  {
+    "source": "Hasta la vista, baby.",
+    "zh": "下次見啦，寶貝。"
+  },
+  {
+    "source": "Have bomb, will travel.",
+    "zh": "有炸彈在手，哪兒都能走。"
+  },
+  {
+    "source": "Hdaargh!",
+    "zh": "喝啊呃！"
+  },
+  {
+    "source": "Hddrr!",
+    "zh": "喝嚕！"
+  },
+  {
+    "source": "Hdrr!",
+    "zh": "喝呃！"
+  },
+  {
+    "source": "Hdrrah!",
+    "zh": "喝嚕啊！"
+  },
+  {
+    "source": "He ain't one of us.",
+    "zh": "他不是自己人。"
+  },
+  {
+    "source": "He ehh!",
+    "zh": "嘿，欸！"
+  },
+  {
+    "source": "He he he he...",
+    "zh": "嘿嘿嘿嘿……"
+  },
+  {
+    "source": "He he he, it’s gonna go boom!",
+    "zh": "嘿嘿嘿，要爆炸啦！"
+  },
+  {
+    "source": "He he he...",
+    "zh": "嘿嘿嘿……"
+  },
+  {
+    "source": "He he!",
+    "zh": "嘿嘿！"
+  },
+  {
+    "source": "He he.",
+    "zh": "嘿嘿。"
+  },
+  {
+    "source": "He he. I sure owe you one.",
+    "zh": "嘿嘿。我可真欠你一次。"
+  },
+  {
+    "source": "He won't know what hit him...",
+    "zh": "他連誰動的手都不會知道……"
+  },
+  {
+    "source": "He's running me over!",
+    "zh": "他要開車撞死我！"
+  },
+  {
+    "source": "Heeelp!",
+    "zh": "救——命！"
+  },
+  {
+    "source": "Heelp me!",
+    "zh": "救救我！"
+  },
+  {
+    "source": "Heelp, someone help mee!",
+    "zh": "救命，誰來救救我啊！"
+  },
+  {
+    "source": "Heh! That's nothing!",
+    "zh": "嘿！那算什麼！"
+  },
+  {
+    "source": "Hehe yeah, this is nice.",
+    "zh": "嘿嘿，對嘛，這才舒服。"
+  },
+  {
+    "source": "Hello comrad.",
+    "zh": "你好，同志。"
+  },
+  {
+    "source": "Hello friend.",
+    "zh": "你好，朋友。"
+  },
+  {
+    "source": "Help me!",
+    "zh": "救我！"
+  },
+  {
+    "source": "Help!",
+    "zh": "救命！"
+  },
+  {
+    "source": "Help! Help!",
+    "zh": "救命！救命！"
+  },
+  {
+    "source": "Hey Pops!",
+    "zh": "嘿，老爸！"
+  },
+  {
+    "source": "Hey boss.",
+    "zh": "嘿，老大。"
+  },
+  {
+    "source": "Hey hey heeey!",
+    "zh": "嘿、嘿、嘿——！"
+  },
+  {
+    "source": "Hey how you doin'?",
+    "zh": "嘿，最近好嗎？"
+  },
+  {
+    "source": "Hey look where you're goin' scumbag!",
+    "zh": "喂，走路看路啊，人渣！"
+  },
+  {
+    "source": "Hey my jacket!!",
+    "zh": "喂，我的外套！！"
+  },
+  {
+    "source": "Hey want a hot tip?",
+    "zh": "嘿，想聽個獨家消息嗎？"
+  },
+  {
+    "source": "Hey wazzup man?",
+    "zh": "嘿，兄弟，最近怎樣？"
+  },
+  {
+    "source": "Hey!",
+    "zh": "嘿！"
+  },
+  {
+    "source": "Hey, how 'bout some chimmy for my changa?",
+    "zh": "嘿，我這墨西哥捲餅，誰來給我加點辣啊？"
+  },
+  {
+    "source": "Hey, slow dooooooooown!",
+    "zh": "喂，慢——點！"
+  },
+  {
+    "source": "Hey, you ruined my shirt here.",
+    "zh": "喂，你把我的襯衫給毀了。"
+  },
+  {
+    "source": "Hey... I gave at the office, ok?",
+    "zh": "欸……我在公司就捐過了，好嗎？"
+  },
+  {
+    "source": "Heyhh!",
+    "zh": "嘿呀！"
+  },
+  {
+    "source": "Heyyy!",
+    "zh": "嘿——！"
+  },
+  {
+    "source": "Hh ohhh!",
+    "zh": "呼，喔喔！"
+  },
+  {
+    "source": "Hhddrrr!",
+    "zh": "呼嘟嚕！"
+  },
+  {
+    "source": "Hhh!",
+    "zh": "呼！"
+  },
+  {
+    "source": "Hhhhoohh!",
+    "zh": "呼喔喔！"
+  },
+  {
+    "source": "Hhhhrr!",
+    "zh": "呼嚕！"
+  },
+  {
+    "source": "Hhhohohohohoo!",
+    "zh": "齁齁齁齁齁！"
+  },
+  {
+    "source": "Hi Boss!",
+    "zh": "嗨，老大！"
+  },
+  {
+    "source": "Hi Boss! You're looking sharp today!",
+    "zh": "嗨，老大！你今天真有型！"
+  },
+  {
+    "source": "Hi Daddy...",
+    "zh": "嗨，爸……"
+  },
+  {
+    "source": "Hi there handsome!",
+    "zh": "嗨，帥哥！"
+  },
+  {
+    "source": "Hi there.",
+    "zh": "嗨。"
+  },
+  {
+    "source": "Hit the breaks!",
+    "zh": "踩煞車！"
+  },
+  {
+    "source": "Hit the bricks, mister!!",
+    "zh": "先生，給我滾遠點！！"
+  },
+  {
+    "source": "Hmm I'll give that a thought.",
+    "zh": "嗯，我會考慮一下。"
+  },
+  {
+    "source": "Hmm let’s get the party going!",
+    "zh": "嗯，派對該開場了！"
+  },
+  {
+    "source": "Ho ho hoo!",
+    "zh": "齁齁齁！"
+  },
+  {
+    "source": "Ho-hum.",
+    "zh": "唉，好無聊。"
+  },
+  {
+    "source": "Ho-humm...",
+    "zh": "唉，好悶啊……"
+  },
+  {
+    "source": "Hogghhhh!",
+    "zh": "齁呃——！"
+  },
+  {
+    "source": "Hoh shi...",
+    "zh": "喔，幹……"
+  },
+  {
+    "source": "Hola Muchacho!",
+    "zh": "嗨，小伙子！"
+  },
+  {
+    "source": "Hold your fire!",
+    "zh": "別開火！"
+  },
+  {
+    "source": "Holy mother...",
+    "zh": "聖母啊……"
+  },
+  {
+    "source": "Holy shiiiit!",
+    "zh": "他媽的——！"
+  },
+  {
+    "source": "Holy smokes.",
+    "zh": "我的老天。"
+  },
+  {
+    "source": "Hoooouhh!",
+    "zh": "齁——嗚！"
+  },
+  {
+    "source": "Hooou!",
+    "zh": "齁嗚！"
+  },
+  {
+    "source": "Hoooy!",
+    "zh": "齁咿！"
+  },
+  {
+    "source": "Hoooy...",
+    "zh": "齁咿……"
+  },
+  {
+    "source": "Hoooya!",
+    "zh": "齁呀！"
+  },
+  {
+    "source": "Horale holmes!",
+    "zh": "來吧，老兄！"
+  },
+  {
+    "source": "Houhg!",
+    "zh": "齁呃！"
+  },
+  {
+    "source": "How 'bout a date?",
+    "zh": "要不要跟我約會？"
+  },
+  {
+    "source": "How about one kid at a time, OK?",
+    "zh": "孩子一個一個生，好嗎？"
+  },
+  {
+    "source": "How d'you like my new piece?",
+    "zh": "我這把新槍如何？"
+  },
+  {
+    "source": "How d'you like the piece, baby?",
+    "zh": "寶貝，這把槍怎麼樣？"
+  },
+  {
+    "source": "How dare you!",
+    "zh": "你好大的膽子！"
+  },
+  {
+    "source": "How dare you!!?",
+    "zh": "你怎麼敢！！？"
+  },
+  {
+    "source": "How do you like my decollate?",
+    "zh": "我的低胸裝好看嗎？"
+  },
+  {
+    "source": "Hoy vey!! It's an attack!!",
+    "zh": "哎唷我的天！！有人襲擊我們！！"
+  },
+  {
+    "source": "Hoy!",
+    "zh": "嘿！"
+  },
+  {
+    "source": "Hoyh!",
+    "zh": "齁咿！"
+  },
+  {
+    "source": "Hrrgh!",
+    "zh": "呼呃！"
+  },
+  {
+    "source": "Huaargh!",
+    "zh": "呼啊呃！"
+  },
+  {
+    "source": "Huaarr!",
+    "zh": "呼啊嗚！"
+  },
+  {
+    "source": "Huargh!",
+    "zh": "呼啊嘎！"
+  },
+  {
+    "source": "Hudrr!",
+    "zh": "呼嘟嚕！"
+  },
+  {
+    "source": "Huerhg!",
+    "zh": "呼欸呃！"
+  },
+  {
+    "source": "Huh!",
+    "zh": "哼！"
+  },
+  {
+    "source": "Huhg!",
+    "zh": "呼呃！"
+  },
+  {
+    "source": "Huhh!",
+    "zh": "呼啊！"
+  },
+  {
+    "source": "Huhr!",
+    "zh": "呼嗚！"
+  },
+  {
+    "source": "Huhrgh!",
+    "zh": "呼嗚呃！"
+  },
+  {
+    "source": "Huhrr!",
+    "zh": "呼嚕！"
+  },
+  {
+    "source": "Huii!",
+    "zh": "咻咿！"
+  },
+  {
+    "source": "Hunka-hunka burnin' love, baby.",
+    "zh": "寶貝，我的愛火可燒得旺啊。"
+  },
+  {
+    "source": "Huohr!",
+    "zh": "呼喔呃！"
+  },
+  {
+    "source": "Hurgh!",
+    "zh": "呼嘎！"
+  },
+  {
+    "source": "Hurr!",
+    "zh": "呼嚕！"
+  },
+  {
+    "source": "Hurr!!",
+    "zh": "呼嚕！！"
+  },
+  {
+    "source": "Hurrgh!",
+    "zh": "呼嚕呃！"
+  },
+  {
+    "source": "Hurrh!",
+    "zh": "呼嚕啊！"
+  },
+  {
+    "source": "Hurts doesn't it!?!",
+    "zh": "會痛了吧！？！"
+  },
+  {
+    "source": "Huuurah I'm engaged!",
+    "zh": "萬歲——我訂婚啦！"
+  },
+  {
+    "source": "Huuwee, I is weak!",
+    "zh": "哎唷喂，我沒力啦！"
+  },
+  {
+    "source": "I ain't no streetwalker, but d'ya like the way I strut my stuff?",
+    "zh": "我可不是站街的，不過我扭起腰來，好看吧？"
+  },
+  {
+    "source": "I ain't no streetwalker, honey, but d'you like the way I strut my stuff?",
+    "zh": "親愛的，我可不是站街的，不過我扭起腰來，好看吧？"
+  },
+  {
+    "source": "I ain’t nobody’s errand boy",
+    "zh": "我才不給人跑腿。"
+  },
+  {
+    "source": "I all yours, baby!",
+    "zh": "寶貝，我全是你的！"
+  },
+  {
+    "source": "I always get my way.",
+    "zh": "我要什麼，總能如願。"
+  },
+  {
+    "source": "I am better than Zorro!",
+    "zh": "我比蘇洛還厲害！"
+  },
+  {
+    "source": "I am getting old!",
+    "zh": "我老啦！"
+  },
+  {
+    "source": "I am immune to cyanide! Ha ha ha!",
+    "zh": "氰化物毒不死我！哈哈哈！"
+  },
+  {
+    "source": "I am invincible!",
+    "zh": "我是無敵的！"
+  },
+  {
+    "source": "I am master thief!",
+    "zh": "我是神偷！"
+  },
+  {
+    "source": "I am not ready yet.",
+    "zh": "我還沒準備好。"
+  },
+  {
+    "source": "I am offended.",
+    "zh": "我可被你冒犯了。"
+  },
+  {
+    "source": "I am the greatest!",
+    "zh": "我最厲害！"
+  },
+  {
+    "source": "I am your worst nightmare! hahaha!",
+    "zh": "我就是你最可怕的噩夢！哈哈哈！"
+  },
+  {
+    "source": "I ask you kindly to pay",
+    "zh": "我好聲好氣請你付錢。"
+  },
+  {
+    "source": "I better carry out the orders!",
+    "zh": "我還是照命令行事吧！"
+  },
+  {
+    "source": "I better do as Uncle Vinnie says!",
+    "zh": "我最好照文森佐叔叔說的做！"
+  },
+  {
+    "source": "I better go see Vinnie!",
+    "zh": "我最好去見文森佐一趟！"
+  },
+  {
+    "source": "I better go see the old goat!",
+    "zh": "我最好去見見那老傢伙！"
+  },
+  {
+    "source": "I better stay and take care of the business Boss.",
+    "zh": "老大，我還是留下來照顧生意吧。"
+  },
+  {
+    "source": "I can increase our revenue Dad!",
+    "zh": "爸，我能讓我們賺更多錢！"
+  },
+  {
+    "source": "I can pay civilians to spy for us Pappa!",
+    "zh": "爸，我能花錢請市民當我們的眼線！"
+  },
+  {
+    "source": "I can recruit prospects directly of the street!",
+    "zh": "我可以直接在街上招攬新人！"
+  },
+  {
+    "source": "I can steal anything.",
+    "zh": "我什麼都偷得到。"
+  },
+  {
+    "source": "I can't believe it...",
+    "zh": "我不敢相信……"
+  },
+  {
+    "source": "I can't die like this...",
+    "zh": "我不能就這樣死掉……"
+  },
+  {
+    "source": "I can't feel my legs papa...",
+    "zh": "爸，我的腿沒知覺了……"
+  },
+  {
+    "source": "I can't get my breath...",
+    "zh": "我喘不過氣來……"
+  },
+  {
+    "source": "I can't go on... pooped.",
+    "zh": "走不下去了……累癱啦。"
+  },
+  {
+    "source": "I can't just lock up.",
+    "zh": "我總不能說關門就關門。"
+  },
+  {
+    "source": "I can't run anymore!",
+    "zh": "我跑不動了！"
+  },
+  {
+    "source": "I can't run anymore...",
+    "zh": "我跑不動了……"
+  },
+  {
+    "source": "I can't run in this dress...",
+    "zh": "穿這件洋裝沒辦法跑啦……"
+  },
+  {
+    "source": "I can't see...",
+    "zh": "我看不見了……"
+  },
+  {
+    "source": "I can’t help you",
+    "zh": "我幫不了你。"
+  },
+  {
+    "source": "I can’t hold on any longer...",
+    "zh": "我快撐不住了……"
+  },
+  {
+    "source": "I can’t leave the business.",
+    "zh": "我不能放著生意不管。"
+  },
+  {
+    "source": "I could do as he says. Or I could kill him...",
+    "zh": "我可以照他的話做。也可以宰了他……"
+  },
+  {
+    "source": "I could go for a nice combo plate right now!",
+    "zh": "我現在真想來份豐盛的綜合拼盤！"
+  },
+  {
+    "source": "I could never fall for a guy like you...",
+    "zh": "我才不可能愛上你這種人……"
+  },
+  {
+    "source": "I d... I don't believe this!",
+    "zh": "我不……我不敢相信！"
+  },
+  {
+    "source": "I do appreciate a fine rifle...",
+    "zh": "我還真懂得欣賞好步槍……"
+  },
+  {
+    "source": "I don't believe this!",
+    "zh": "我不敢相信！"
+  },
+  {
+    "source": "I don't believe this! No money!?",
+    "zh": "不會吧！沒錢！？"
+  },
+  {
+    "source": "I don't get paid enough for this...",
+    "zh": "這點錢哪值得我幹這種事……"
+  },
+  {
+    "source": "I don't have time to mess around now.",
+    "zh": "我現在沒空瞎混。"
+  },
+  {
+    "source": "I don't like to hurt you!",
+    "zh": "我不想傷害你！"
+  },
+  {
+    "source": "I don't pay for nothing.",
+    "zh": "我買什麼都不付錢。"
+  },
+  {
+    "source": "I don't... like to sweat...",
+    "zh": "我不……喜歡流汗……"
+  },
+  {
+    "source": "I don’t have time to mess around now...",
+    "zh": "我現在沒空瞎混……"
+  },
+  {
+    "source": "I feel like one of Jerry's kids.",
+    "zh": "我覺得自己就像傑瑞募款幫助的那些孩子。"
+  },
+  {
+    "source": "I feel pretty, oh so pretty...",
+    "zh": "我好美，噢，美極了……"
+  },
+  {
+    "source": "I find the silent type very attractive...",
+    "zh": "我就喜歡你這種沉默寡言的……"
+  },
+  {
+    "source": "I gave, all I got",
+    "zh": "我有的全給了。"
+  },
+  {
+    "source": "I got a job to do!",
+    "zh": "我還有活兒要幹！"
+  },
+  {
+    "source": "I got my lasagne in the oven.",
+    "zh": "我烤箱裡還烤著千層麵呢。"
+  },
+  {
+    "source": "I got work to do.",
+    "zh": "我還有事要做。"
+  },
+  {
+    "source": "I gotta do his freakin' dirty work?!",
+    "zh": "我還得替那傢伙幹這種髒活？！"
+  },
+  {
+    "source": "I gotta go see my uncle.",
+    "zh": "我得去見我叔叔。"
+  },
+  {
+    "source": "I hate being ignored! I freakin' hate it!!!",
+    "zh": "我最恨別人不理我！我他媽恨死了！！！"
+  },
+  {
+    "source": "I have a duty.",
+    "zh": "我有職責在身。"
+  },
+  {
+    "source": "I have failed you boss",
+    "zh": "老大，我讓你失望了。"
+  },
+  {
+    "source": "I have your insurance policy right here",
+    "zh": "你的保單就在我手上。"
+  },
+  {
+    "source": "I hope no one sees me...",
+    "zh": "但願沒人看見我……"
+  },
+  {
+    "source": "I just crapped myself...",
+    "zh": "我剛拉在褲子裡了……"
+  },
+  {
+    "source": "I just love getting presents.",
+    "zh": "我最喜歡收禮物了。"
+  },
+  {
+    "source": "I just wet myself...",
+    "zh": "我剛尿褲子了……"
+  },
+  {
+    "source": "I like to walk sometimes...",
+    "zh": "有時我也喜歡用走的……"
+  },
+  {
+    "source": "I looooove this!",
+    "zh": "我愛——死這個了！"
+  },
+  {
+    "source": "I looove this!",
+    "zh": "我好愛這個！"
+  },
+  {
+    "source": "I love my job.",
+    "zh": "我愛我的工作。"
+  },
+  {
+    "source": "I may look tough... but I'm not.",
+    "zh": "別看我好像很兇……其實我不兇。"
+  },
+  {
+    "source": "I miss Russia...",
+    "zh": "我好想念俄羅斯……"
+  },
+  {
+    "source": "I miss mamma.",
+    "zh": "我好想媽媽。"
+  },
+  {
+    "source": "I miss my uncle!",
+    "zh": "我好想叔叔！"
+  },
+  {
+    "source": "I must not spill a drop!",
+    "zh": "一滴都不能灑！"
+  },
+  {
+    "source": "I need a haircut...",
+    "zh": "我該剪頭髮了……"
+  },
+  {
+    "source": "I need a nail job...",
+    "zh": "我該修指甲了……"
+  },
+  {
+    "source": "I need an espresso.",
+    "zh": "我需要一杯濃縮咖啡。"
+  },
+  {
+    "source": "I need backup!",
+    "zh": "我需要支援！"
+  },
+  {
+    "source": "I need my nails done.",
+    "zh": "我得去做指甲。"
+  },
+  {
+    "source": "I now pronounce you man and wife.",
+    "zh": "我現在宣布你們正式結為夫妻。"
+  },
+  {
+    "source": "I now pronounce you soon to be divorced.",
+    "zh": "我現在宣布你們很快就要離婚了。"
+  },
+  {
+    "source": "I really like my job...",
+    "zh": "我真的很喜歡這份工作……"
+  },
+  {
+    "source": "I see him. One of those damn ninjas, boss.",
+    "zh": "我看到他了。老大，是那群該死的忍者之一。"
+  },
+  {
+    "source": "I see one of their leaders man!",
+    "zh": "兄弟，我看到他們其中一個頭目了！"
+  },
+  {
+    "source": "I should do the job!",
+    "zh": "我該去把活兒辦了！"
+  },
+  {
+    "source": "I should visit uncle!",
+    "zh": "我該去看看叔叔了！"
+  },
+  {
+    "source": "I spit on you!",
+    "zh": "我呸！"
+  },
+  {
+    "source": "I sure could go for some chimmy in my changa.",
+    "zh": "我這墨西哥捲餅，要是能加點辣就好了。"
+  },
+  {
+    "source": "I think the boss is cute...",
+    "zh": "我覺得老大挺可愛的……"
+  },
+  {
+    "source": "I want my damn money! Now!!!",
+    "zh": "把我的錢給我！他媽的，現在就給！！！"
+  },
+  {
+    "source": "I want some action Pops!",
+    "zh": "老爸，我想找點刺激！"
+  },
+  {
+    "source": "I want to do that again.",
+    "zh": "我想再來一次。"
+  },
+  {
+    "source": "I wet myself!",
+    "zh": "我尿褲子了！"
+  },
+  {
+    "source": "I will blow them away!",
+    "zh": "我會把他們全轟飛！"
+  },
+  {
+    "source": "I will blow you uuup!",
+    "zh": "我會把你炸上天——！"
+  },
+  {
+    "source": "I will obey.",
+    "zh": "我會服從。"
+  },
+  {
+    "source": "I will slit his throat...",
+    "zh": "我會割了他的喉嚨……"
+  },
+  {
+    "source": "I will treasure it!",
+    "zh": "我會好好珍惜的！"
+  },
+  {
+    "source": "I wish I had ma huang.",
+    "zh": "要是我有麻黃就好了。"
+  },
+  {
+    "source": "I won't ask you twice",
+    "zh": "我不會再問第二次。"
+  },
+  {
+    "source": "I won't do your dirty work no more",
+    "zh": "我再也不替你幹髒活了。"
+  },
+  {
+    "source": "I'll be back greaseball!",
+    "zh": "我還會回來的，油頭鬼！"
+  },
+  {
+    "source": "I'll do anything!",
+    "zh": "我做什麼都行！"
+  },
+  {
+    "source": "I'll do as uncle ordered!",
+    "zh": "我會照叔叔的吩咐做！"
+  },
+  {
+    "source": "I'll do the job, boss.",
+    "zh": "老大，這件事我來辦。"
+  },
+  {
+    "source": "I'll do whatever you want.",
+    "zh": "你要我做什麼都行。"
+  },
+  {
+    "source": "I'll go slow for a little while...",
+    "zh": "我先慢慢走一會兒……"
+  },
+  {
+    "source": "I'll go!",
+    "zh": "我去！"
+  },
+  {
+    "source": "I'll help us make profit pappa.",
+    "zh": "爸，我會幫咱們賺錢。"
+  },
+  {
+    "source": "I'll hit hard!",
+    "zh": "我下手可不輕！"
+  },
+  {
+    "source": "I'll ice'em for ya.",
+    "zh": "我會替你幹掉他們。"
+  },
+  {
+    "source": "I'll just slip by here.",
+    "zh": "我從這裡悄悄溜過去就好。"
+  },
+  {
+    "source": "I'll keep my eyes open!",
+    "zh": "我會留心看著！"
+  },
+  {
+    "source": "I'll kill ya! Ha ha ha ha!",
+    "zh": "我會宰了你！哈哈哈哈！"
+  },
+  {
+    "source": "I'll make you proud, you'll see.",
+    "zh": "等著瞧，我會讓你以我為榮。"
+  },
+  {
+    "source": "I'll never give you the keys.",
+    "zh": "我絕不會把鑰匙交給你。"
+  },
+  {
+    "source": "I'll watch your back bro!",
+    "zh": "兄弟，我罩你！"
+  },
+  {
+    "source": "I'm a chemist. Not a gymnast...",
+    "zh": "我是化學家，不是體操選手……"
+  },
+  {
+    "source": "I'm a nice girl. I'll get even nicer though when we're married!",
+    "zh": "我是個好女孩。等我們結了婚，我還會對你更好呢！"
+  },
+  {
+    "source": "I'm all yours sugar...",
+    "zh": "親愛的，我全是你的……"
+  },
+  {
+    "source": "I'm all yours sweety...",
+    "zh": "小甜心，我全是你的……"
+  },
+  {
+    "source": "I'm already falling for you...",
+    "zh": "我已經開始愛上你了……"
+  },
+  {
+    "source": "I'm bored...",
+    "zh": "好無聊……"
+  },
+  {
+    "source": "I'm busy darlin'...",
+    "zh": "親愛的，我正忙著呢……"
+  },
+  {
+    "source": "I'm concentrating on my career!",
+    "zh": "我現在一心拚事業！"
+  },
+  {
+    "source": "I'm dancing my pants off!",
+    "zh": "我跳得褲子都快掉啦！"
+  },
+  {
+    "source": "I'm deep, deep, deep undercover!",
+    "zh": "我的臥底身分藏得可深、可深、可深了！"
+  },
+  {
+    "source": "I'm down with my bad self.",
+    "zh": "我就是這麼壞，我喜歡。"
+  },
+  {
+    "source": "I'm feelin' verklempt...",
+    "zh": "我激動得說不出話了……"
+  },
+  {
+    "source": "I'm feklempt.",
+    "zh": "我激動得說不出話了。"
+  },
+  {
+    "source": "I'm gettin' kinda hungry here.",
+    "zh": "我有點餓了。"
+  },
+  {
+    "source": "I'm gonna' get medieval on that ass!",
+    "zh": "我非狠狠修理你不可！"
+  },
+  {
+    "source": "I'm kinda booked already.",
+    "zh": "我已經有約了耶。"
+  },
+  {
+    "source": "I'm kinda low on main here...",
+    "zh": "我這邊有點後繼無力了……"
+  },
+  {
+    "source": "I'm not exactly marathon material, you know.",
+    "zh": "你也知道，我可不是跑馬拉松的料。"
+  },
+  {
+    "source": "I'm on a roll!",
+    "zh": "我現在手氣正旺！"
+  },
+  {
+    "source": "I'm on it man!",
+    "zh": "兄弟，我這就辦！"
+  },
+  {
+    "source": "I'm pumped and powerful.",
+    "zh": "我渾身是勁，充滿力量。"
+  },
+  {
+    "source": "I'm sorry there's just... nothing left...",
+    "zh": "對不起，真的……什麼都沒了……"
+  },
+  {
+    "source": "I'm stunning!",
+    "zh": "我美呆了！"
+  },
+  {
+    "source": "I'm sure you can handle it yourself.",
+    "zh": "你一定能自己搞定。"
+  },
+  {
+    "source": "I'm the best!",
+    "zh": "我是最棒的！"
+  },
+  {
+    "source": "I'm the boss here! Get it!?",
+    "zh": "這裡我才是老大！懂了沒！？"
+  },
+  {
+    "source": "I'm tired...",
+    "zh": "我累了……"
+  },
+  {
+    "source": "I'm too tired to be unemployed....",
+    "zh": "我累成這樣，哪像是個沒工作的人……"
+  },
+  {
+    "source": "I'm too tired to tap dance.",
+    "zh": "我累到連踢踏舞都跳不動。"
+  },
+  {
+    "source": "I'm unstopable!",
+    "zh": "誰也擋不住我！"
+  },
+  {
+    "source": "I'm your man.",
+    "zh": "找我就對了。"
+  },
+  {
+    "source": "I'm... dying here...",
+    "zh": "我……快死了……"
+  },
+  {
+    "source": "I've got a headache... Just kidding!",
+    "zh": "我頭痛……開玩笑的啦！"
+  },
+  {
+    "source": "I've got a responsibility!",
+    "zh": "我有責任在身！"
+  },
+  {
+    "source": "I've got nachas.",
+    "zh": "我打從心底覺得驕傲。"
+  },
+  {
+    "source": "I've got somthin' for ya, baby, come 'n get it.",
+    "zh": "寶貝，我有好東西給你，快來拿。"
+  },
+  {
+    "source": "I... cannot... jog another step.",
+    "zh": "我……一步也……跑不動了。"
+  },
+  {
+    "source": "Iagggh!",
+    "zh": "咿啊呃！"
+  },
+  {
+    "source": "Iarr!",
+    "zh": "咿啊！"
+  },
+  {
+    "source": "Ieeeeeeeeeah!",
+    "zh": "咿——呀！"
+  },
+  {
+    "source": "If somebody doesn't pay me real soon I swear I'll tear this place apart!",
+    "zh": "再沒人給我錢，我發誓非拆了這地方不可！"
+  },
+  {
+    "source": "If you can’t beat’em, join’em.",
+    "zh": "打不過他們，就加入他們。"
+  },
+  {
+    "source": "Irgh!",
+    "zh": "咿呃！"
+  },
+  {
+    "source": "Is that a gun or are you just happy to see me!",
+    "zh": "那是槍，還是你見到我太興奮啦！"
+  },
+  {
+    "source": "Is that a pickle in your pocket or are you happy to see me?",
+    "zh": "你口袋裡揣著一根酸黃瓜，還是見到我太興奮了？"
+  },
+  {
+    "source": "Is that all u got?",
+    "zh": "你就這點本事？"
+  },
+  {
+    "source": "Is that all you got?!",
+    "zh": "你就這點本事？！"
+  },
+  {
+    "source": "Is that my blood...",
+    "zh": "這是我的血嗎……"
+  },
+  {
+    "source": "It seems we have a problem.",
+    "zh": "看來我們有點麻煩。"
+  },
+  {
+    "source": "It was opening night...",
+    "zh": "那可是首演之夜……"
+  },
+  {
+    "source": "It will be bad business to say no",
+    "zh": "拒絕我，對你的生意可沒好處。"
+  },
+  {
+    "source": "It will be painless...",
+    "zh": "不會痛的……"
+  },
+  {
+    "source": "It will be slow but painful...",
+    "zh": "會慢慢來，不過會很痛……"
+  },
+  {
+    "source": "It will start with a feeling of nausea...",
+    "zh": "一開始，你會有點想吐……"
+  },
+  {
+    "source": "It won't be long now...",
+    "zh": "快了，就快了……"
+  },
+  {
+    "source": "It's a catastrophe! We're low on ammo!",
+    "zh": "這下慘了！我們的彈藥快用完了！"
+  },
+  {
+    "source": "It's about time, where's the cash!?",
+    "zh": "你總算來了，錢呢！？"
+  },
+  {
+    "source": "It's all mine...",
+    "zh": "全是我的……"
+  },
+  {
+    "source": "It's getting dark mom...",
+    "zh": "媽，天色暗下來了……"
+  },
+  {
+    "source": "It's getting dark...",
+    "zh": "天色暗下來了……"
+  },
+  {
+    "source": "It's like a part of my arm.",
+    "zh": "它就像是我手臂的一部分。"
+  },
+  {
+    "source": "It's over...",
+    "zh": "結束了……"
+  },
+  {
+    "source": "It's too hard to run in this dress!",
+    "zh": "穿這件洋裝實在太難跑了！"
+  },
+  {
+    "source": "It’ll be worth the extra cost",
+    "zh": "多花這點錢很值得。"
+  },
+  {
+    "source": "It’s a bomber! A bomber!",
+    "zh": "是爆破手！爆破手！"
+  },
+  {
+    "source": "It’s a one time offer",
+    "zh": "機會只有這一次。"
+  },
+  {
+    "source": "It’s an attack",
+    "zh": "有人來襲！"
+  },
+  {
+    "source": "I’ll be back in no time",
+    "zh": "我一下就回來。"
+  },
+  {
+    "source": "I’ll be loyal to you, boss.",
+    "zh": "老大，我會對你忠心耿耿。"
+  },
+  {
+    "source": "I’ll do it for ya!",
+    "zh": "我替你辦！"
+  },
+  {
+    "source": "I’ll let you in on a piece of the action",
+    "zh": "我會讓你分一杯羹。"
+  },
+  {
+    "source": "I’ll pay you back!",
+    "zh": "我會還你錢的！"
+  },
+  {
+    "source": "I’ll pay you.",
+    "zh": "我會付錢給你。"
+  },
+  {
+    "source": "I’ll return your favor.",
+    "zh": "我會還你這個人情。"
+  },
+  {
+    "source": "I’ll settle for 25% of what you get",
+    "zh": "你拿到的錢，我抽 25% 就好。"
+  },
+  {
+    "source": "I’ll teach you the hard way!",
+    "zh": "我會讓你吃點苦頭，學個教訓！"
+  },
+  {
+    "source": "I’m dying...",
+    "zh": "我快死了……"
+  },
+  {
+    "source": "I’m gonna blow it sky high!",
+    "zh": "我要把它炸上天！"
+  },
+  {
+    "source": "I’m on it",
+    "zh": "我這就辦。"
+  },
+  {
+    "source": "I’m sorry boss",
+    "zh": "對不起，老大。"
+  },
+  {
+    "source": "I’m sure you can handle it yourself!",
+    "zh": "你一定能自己搞定！"
+  },
+  {
+    "source": "I’m taking care of it",
+    "zh": "這事我來處理。"
+  },
+  {
+    "source": "I’m taking half of your business, old man",
+    "zh": "老頭，你的生意我要分一半。"
+  },
+  {
+    "source": "I’m taking over now",
+    "zh": "現在換我接管。"
+  },
+  {
+    "source": "I’m the man! Now come get some more.",
+    "zh": "老子才是最強的！不服再來啊。"
+  },
+  {
+    "source": "I’m unbeatable!",
+    "zh": "沒人打得贏我！"
+  },
+  {
+    "source": "I’m your man.",
+    "zh": "找我就對了。"
+  },
+  {
+    "source": "I’ve got a headache, baby...",
+    "zh": "寶貝，我頭痛……"
+  },
+  {
+    "source": "I’ve got a headache...",
+    "zh": "我頭痛……"
+  },
+  {
+    "source": "Jarh!",
+    "zh": "呀呃！"
+  },
+  {
+    "source": "Jeess!",
+    "zh": "天哪！"
+  },
+  {
+    "source": "Jesus Christ man, I’m being attacked here",
+    "zh": "我的天，兄弟，有人在打我！"
+  },
+  {
+    "source": "Jesus mio, Jesus mio...",
+    "zh": "耶穌啊，耶穌啊……"
+  },
+  {
+    "source": "Jesus!",
+    "zh": "天啊！"
+  },
+  {
+    "source": "Just what I was waiting for.",
+    "zh": "我就等這個。"
+  },
+  {
+    "source": "Kamikaze...",
+    "zh": "神風……"
+  },
+  {
+    "source": "Kazakee!",
+    "zh": "哥薩克！"
+  },
+  {
+    "source": "Keep the dough coming!",
+    "zh": "鈔票繼續拿來！"
+  },
+  {
+    "source": "Keep your hands off.",
+    "zh": "手別亂碰。"
+  },
+  {
+    "source": "Keep’em coming!",
+    "zh": "再來啊！"
+  },
+  {
+    "source": "Kill that bastard!",
+    "zh": "幹掉那個混蛋！"
+  },
+  {
+    "source": "Kill that bendejo!",
+    "zh": "宰了那個蠢蛋！"
+  },
+  {
+    "source": "Kill that mahalo!",
+    "zh": "宰了那個傢伙！"
+  },
+  {
+    "source": "Kill that punk!",
+    "zh": "宰了那個小混混！"
+  },
+  {
+    "source": "Kill that sissyass!",
+    "zh": "宰了那個膽小鬼！"
+  },
+  {
+    "source": "Killed by a greaseball!?!",
+    "zh": "我竟然死在一個油頭鬼手上！？！"
+  },
+  {
+    "source": "Killed by a punk...",
+    "zh": "竟然被個小混混幹掉了……"
+  },
+  {
+    "source": "Killing spree!",
+    "zh": "大開殺戒！"
+  },
+  {
+    "source": "Knock, knock!",
+    "zh": "叩叩！"
+  },
+  {
+    "source": "Latest news! Police intensifying manhunt!",
+    "zh": "最新消息！警方擴大追捕行動！"
+  },
+  {
+    "source": "Lay down your weapons, NOW!",
+    "zh": "放下武器，馬上！"
+  },
+  {
+    "source": "Lay low.",
+    "zh": "先避避風頭。"
+  },
+  {
+    "source": "Leave me alone...",
+    "zh": "別煩我……"
+  },
+  {
+    "source": "Lemme just catch my breath, buddy...",
+    "zh": "老兄，讓我喘口氣……"
+  },
+  {
+    "source": "Let me consider that.",
+    "zh": "讓我考慮一下。"
+  },
+  {
+    "source": "Let me do a piece of work, boss.",
+    "zh": "老大，派件差事給我吧。"
+  },
+  {
+    "source": "Let me do the job, boss.",
+    "zh": "老大，讓我來辦這件事。"
+  },
+  {
+    "source": "Let this make the peace!",
+    "zh": "就用這個來講和吧！"
+  },
+  {
+    "source": "Let's blow something uup!",
+    "zh": "咱們找個東西來炸吧！"
+  },
+  {
+    "source": "Let's get the Geld.",
+    "zh": "咱們拿錢去。"
+  },
+  {
+    "source": "Let's go honey!",
+    "zh": "走吧，親愛的！"
+  },
+  {
+    "source": "Let's make some money!",
+    "zh": "來賺點錢吧！"
+  },
+  {
+    "source": "Let's play some ball!",
+    "zh": "來打球吧！"
+  },
+  {
+    "source": "Let's raise this kid first...",
+    "zh": "先把這孩子養大再說……"
+  },
+  {
+    "source": "Let's talk to the priest first...",
+    "zh": "我們先去找神父談談……"
+  },
+  {
+    "source": "Lets raise this kid first, ok?!",
+    "zh": "先把這孩子養大，好嗎？！"
+  },
+  {
+    "source": "Light up the candles, honey...",
+    "zh": "親愛的，把蠟燭點起來……"
+  },
+  {
+    "source": "Lock the doors. Don’t let anyone inside.",
+    "zh": "把門鎖上，誰也別放進來。"
+  },
+  {
+    "source": "Lock yourself inside. Go, go, go!!",
+    "zh": "躲進去把門鎖好。快快快！！"
+  },
+  {
+    "source": "Look Dad! I've lost weight!",
+    "zh": "爸，你看！我瘦了！"
+  },
+  {
+    "source": "Look Mommy, I’m a princess!",
+    "zh": "媽咪，你看！我是公主！"
+  },
+  {
+    "source": "Look out!! Watch out!!",
+    "zh": "小心！！當心啊！！"
+  },
+  {
+    "source": "Looking good today Boss!",
+    "zh": "老大，你今天真有型！"
+  },
+  {
+    "source": "Lunatics!",
+    "zh": "一群瘋子！"
+  },
+  {
+    "source": "Madre mio!",
+    "zh": "我的媽呀！"
+  },
+  {
+    "source": "Major FBI investigation in Paradise City!",
+    "zh": "聯邦調查局在天堂市展開大規模調查！"
+  },
+  {
+    "source": "Make your bets! Make your bets!",
+    "zh": "下注囉！下注囉！"
+  },
+  {
+    "source": "Mama Miaaaaa!",
+    "zh": "我的媽——呀！"
+  },
+  {
+    "source": "Mama!",
+    "zh": "媽！"
+  },
+  {
+    "source": "Mamasita nothing is happening...",
+    "zh": "小美人，怎麼一點動靜都沒有……"
+  },
+  {
+    "source": "Mamma ain’t happy now",
+    "zh": "大媽現在可不高興了。"
+  },
+  {
+    "source": "Mamma mia, we are attacked",
+    "zh": "我的媽呀，我們被攻擊了！"
+  },
+  {
+    "source": "Mamma...",
+    "zh": "媽……"
+  },
+  {
+    "source": "Mamma’s on top of it",
+    "zh": "大媽來搞定。"
+  },
+  {
+    "source": "Man, I gotta get in shape...",
+    "zh": "老兄，我得好好鍛鍊了……"
+  },
+  {
+    "source": "Manja this maestro!",
+    "zh": "吃我這招吧，大師！"
+  },
+  {
+    "source": "Marry me first honey...",
+    "zh": "親愛的，先跟我結婚嘛……"
+  },
+  {
+    "source": "Marry me first, baby.",
+    "zh": "寶貝，先跟我結婚吧。"
+  },
+  {
+    "source": "Matalo!",
+    "zh": "幹掉他！"
+  },
+  {
+    "source": "May God curse you all.",
+    "zh": "願上帝詛咒你們所有人。"
+  },
+  {
+    "source": "Mbahh!",
+    "zh": "唔啊！"
+  },
+  {
+    "source": "Meeet señor Bazooka!",
+    "zh": "來——見見火箭筒先生！"
+  },
+  {
+    "source": "Meet Mr. Bazooka!",
+    "zh": "來見見火箭筒先生！"
+  },
+  {
+    "source": "Meet the Hammer!",
+    "zh": "來會會「鐵鎚」吧！"
+  },
+  {
+    "source": "Mm!?",
+    "zh": "嗯！？"
+  },
+  {
+    "source": "Mmm, I feel invincible.",
+    "zh": "嗯，我覺得自己天下無敵。"
+  },
+  {
+    "source": "Mmph!",
+    "zh": "唔哼！"
+  },
+  {
+    "source": "Mmpheheh!",
+    "zh": "唔嘿嘿！"
+  },
+  {
+    "source": "Mmrr!",
+    "zh": "唔嚕！"
+  },
+  {
+    "source": "Money money money...",
+    "zh": "錢、錢、錢……"
+  },
+  {
+    "source": "Money, treasures, cars. I can get it all for you!",
+    "zh": "錢、財寶、車子。你想要的我都能幫你弄來！"
+  },
+  {
+    "source": "Motherfu...",
+    "zh": "你他媽……"
+  },
+  {
+    "source": "Must slow down boss san!",
+    "zh": "老大閣下，得慢下來了！"
+  },
+  {
+    "source": "Must slow down boss. I'm sorry!",
+    "zh": "老大，得慢下來了。對不起！"
+  },
+  {
+    "source": "Must slow down...",
+    "zh": "得慢下來……"
+  },
+  {
+    "source": "My booty... oh, my body...",
+    "zh": "我的屁股……喔，我的身體……"
+  },
+  {
+    "source": "My dress!",
+    "zh": "我的洋裝！"
+  },
+  {
+    "source": "My get up and go just got up and went.",
+    "zh": "我那一身衝勁，全衝走啦。"
+  },
+  {
+    "source": "My god, I'm bleeding!",
+    "zh": "我的天，我流血了！"
+  },
+  {
+    "source": "My guns are rusting!",
+    "zh": "我的槍都快生鏽了！"
+  },
+  {
+    "source": "My legs are like rubber.",
+    "zh": "我的腿軟得像橡皮一樣。"
+  },
+  {
+    "source": "My legs are rubber, man.",
+    "zh": "老兄，我兩條腿軟得像橡皮。"
+  },
+  {
+    "source": "My legs is wobbly.",
+    "zh": "我的腿直打哆嗦。"
+  },
+  {
+    "source": "My nose hairs are getting long.",
+    "zh": "我的鼻毛都長長了。"
+  },
+  {
+    "source": "My shades are busted...",
+    "zh": "我的墨鏡壞了……"
+  },
+  {
+    "source": "My sunglasses are broken...",
+    "zh": "我的太陽眼鏡破了……"
+  },
+  {
+    "source": "NOT interested!",
+    "zh": "沒、興、趣！"
+  },
+  {
+    "source": "Naaahhh!",
+    "zh": "不——啊！"
+  },
+  {
+    "source": "Naahaarhg!",
+    "zh": "吶啊呃！"
+  },
+  {
+    "source": "Nahh!",
+    "zh": "吶啊！"
+  },
+  {
+    "source": "Nam-myoho-renge-kyo.",
+    "zh": "南無妙法蓮華經。"
+  },
+  {
+    "source": "Naohg!",
+    "zh": "吶喔呃！"
+  },
+  {
+    "source": "Need backup!",
+    "zh": "需要支援！"
+  },
+  {
+    "source": "Need help Pops?",
+    "zh": "老爸，要幫忙嗎？"
+  },
+  {
+    "source": "Ngddrr!",
+    "zh": "嗯嘟嚕！"
+  },
+  {
+    "source": "Nghh!",
+    "zh": "嗯呃！"
+  },
+  {
+    "source": "Nice and easy...",
+    "zh": "慢慢來，別急……"
+  },
+  {
+    "source": "Nice piece.",
+    "zh": "好槍。"
+  },
+  {
+    "source": "Niehhh!",
+    "zh": "咿欸！"
+  },
+  {
+    "source": "Njargh!",
+    "zh": "嗯呀呃！"
+  },
+  {
+    "source": "Nnaarghhh!",
+    "zh": "嗯啊——呃！"
+  },
+  {
+    "source": "Nnauuuuwww!",
+    "zh": "嗚嗷——！"
+  },
+  {
+    "source": "Nnauuuw!",
+    "zh": "嗚嗷嗚！"
+  },
+  {
+    "source": "Nnnhhrghh!",
+    "zh": "嗯——呃！"
+  },
+  {
+    "source": "Nnouhg!",
+    "zh": "嗯喔呃！"
+  },
+  {
+    "source": "No hanky panky till marriage.",
+    "zh": "結婚前不准亂來。"
+  },
+  {
+    "source": "No money!?... Kill that guinea greaseball!!",
+    "zh": "沒錢！？……宰了那個義大利油頭鬼！！"
+  },
+  {
+    "source": "No more running, please...",
+    "zh": "拜託，別再跑了……"
+  },
+  {
+    "source": "No!",
+    "zh": "不！"
+  },
+  {
+    "source": "No!!",
+    "zh": "不！！"
+  },
+  {
+    "source": "No!! Stoop!!",
+    "zh": "不要！！住手！！"
+  },
+  {
+    "source": "No...",
+    "zh": "不……"
+  },
+  {
+    "source": "Nobody gets protection for free, darling",
+    "zh": "親愛的，要人罩可不是免費的。"
+  },
+  {
+    "source": "Nobody will notice me.",
+    "zh": "沒人會注意到我。"
+  },
+  {
+    "source": "Nohoaahh!",
+    "zh": "不嗚啊！"
+  },
+  {
+    "source": "Noo!",
+    "zh": "不啊！"
+  },
+  {
+    "source": "Noo!!",
+    "zh": "不要！！"
+  },
+  {
+    "source": "Noo. I'm too young to die...",
+    "zh": "不，我還不想英年早逝……"
+  },
+  {
+    "source": "Noo...",
+    "zh": "不啊……"
+  },
+  {
+    "source": "Noooo!",
+    "zh": "不——！"
+  },
+  {
+    "source": "Noooo!!",
+    "zh": "不要啊——！！"
+  },
+  {
+    "source": "Noooooo!",
+    "zh": "不——要——！"
+  },
+  {
+    "source": "Not in front of the child!",
+    "zh": "別當著孩子的面！"
+  },
+  {
+    "source": "Not in front of the kid!",
+    "zh": "別在小孩面前啦！"
+  },
+  {
+    "source": "Not now. I've got a headache.",
+    "zh": "現在不行，我頭痛。"
+  },
+  {
+    "source": "Not now...",
+    "zh": "現在不行……"
+  },
+  {
+    "source": "Nothing beats this.",
+    "zh": "什麼都比不上這個。"
+  },
+  {
+    "source": "Nothing of ammo... we're doomed!",
+    "zh": "半點彈藥都沒了……我們完了！"
+  },
+  {
+    "source": "Now I blow you!",
+    "zh": "這就炸飛你！"
+  },
+  {
+    "source": "Now now... no need for speed man...",
+    "zh": "好啦好啦……兄弟，不用拚速度吧……"
+  },
+  {
+    "source": "Now you work for me",
+    "zh": "從現在起，你替我做事。"
+  },
+  {
+    "source": "Nrrhg!",
+    "zh": "嗯嚕呃！"
+  },
+  {
+    "source": "Nyet!",
+    "zh": "不行！"
+  },
+  {
+    "source": "OK, I'm convinced. Let's talk business.",
+    "zh": "好，你說服我了。來談生意吧。"
+  },
+  {
+    "source": "OOeenn!",
+    "zh": "喔嗯！"
+  },
+  {
+    "source": "Oaah!",
+    "zh": "喔啊！"
+  },
+  {
+    "source": "Oaahhu!",
+    "zh": "喔啊嗚！"
+  },
+  {
+    "source": "Oaar!",
+    "zh": "喔嗷！"
+  },
+  {
+    "source": "Oaar, ehh!",
+    "zh": "喔嗷，欸！"
+  },
+  {
+    "source": "Oaarrghh!",
+    "zh": "喔啊呃！"
+  },
+  {
+    "source": "Oaaudr!",
+    "zh": "喔啊嘟嚕！"
+  },
+  {
+    "source": "Oaauu!",
+    "zh": "喔啊嗚！"
+  },
+  {
+    "source": "Oaehh!",
+    "zh": "喔欸！"
+  },
+  {
+    "source": "Oahehh",
+    "zh": "喔啊嘿。"
+  },
+  {
+    "source": "Oahh!",
+    "zh": "喔啊！"
+  },
+  {
+    "source": "Oaiii!",
+    "zh": "喔咿——！"
+  },
+  {
+    "source": "Oargh!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Oarrgh!",
+    "zh": "喔啊嘎！"
+  },
+  {
+    "source": "Oarrhh!",
+    "zh": "喔嗷啊！"
+  },
+  {
+    "source": "Oarrth!",
+    "zh": "喔嗷呃！"
+  },
+  {
+    "source": "Oeaahhghh!",
+    "zh": "喔咿啊呃！"
+  },
+  {
+    "source": "Oeihr!",
+    "zh": "喔咿呃！"
+  },
+  {
+    "source": "Of course I’ll be your girl!",
+    "zh": "我當然願意當你的女朋友！"
+  },
+  {
+    "source": "Of course boss!!",
+    "zh": "當然，老大！！"
+  },
+  {
+    "source": "Officer down...",
+    "zh": "有警員倒下了……"
+  },
+  {
+    "source": "Officer! Help! Help!",
+    "zh": "警察先生！救命！救命！"
+  },
+  {
+    "source": "Ogh!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Oh he hehh!",
+    "zh": "喔，嘿嘿！"
+  },
+  {
+    "source": "Oh my god!",
+    "zh": "我的天啊！"
+  },
+  {
+    "source": "Oh my stomach is drowling.",
+    "zh": "喔，我的肚子咕嚕咕嚕叫了。"
+  },
+  {
+    "source": "Oh no!",
+    "zh": "喔，不！"
+  },
+  {
+    "source": "Oh no! We're low on cash!",
+    "zh": "糟了！我們手頭快沒錢了！"
+  },
+  {
+    "source": "Oh no...",
+    "zh": "喔，不……"
+  },
+  {
+    "source": "Oh noo!",
+    "zh": "喔，不要啊！"
+  },
+  {
+    "source": "Oh yeah? I hit you!",
+    "zh": "是喔？吃我一拳！"
+  },
+  {
+    "source": "Oh!",
+    "zh": "喔！"
+  },
+  {
+    "source": "Oh, Goodness.",
+    "zh": "喔，我的天。"
+  },
+  {
+    "source": "Oh, drat!",
+    "zh": "噢，真倒楣！"
+  },
+  {
+    "source": "Oh, look... I broke a nail.",
+    "zh": "喔，你看……我的指甲斷了。"
+  },
+  {
+    "source": "Oh, my shillelagh!",
+    "zh": "喔，我的橡木棍！"
+  },
+  {
+    "source": "Oh, this is sweet.",
+    "zh": "喔，這可真讚。"
+  },
+  {
+    "source": "Oh, this so so boring. I need some... action.",
+    "zh": "喔，真是太、太無聊了。我想找點……刺激。"
+  },
+  {
+    "source": "Oh, you break my heart!",
+    "zh": "噢，你傷透我的心了！"
+  },
+  {
+    "source": "Oh, you gotta be kiddin' me...",
+    "zh": "喔，你在跟我開玩笑吧……"
+  },
+  {
+    "source": "Oh-yeah, right!",
+    "zh": "喔，是啊，對！"
+  },
+  {
+    "source": "Oh... I'm comin' jesus...",
+    "zh": "喔……耶穌，我來了……"
+  },
+  {
+    "source": "Ohgh!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Ohh oh!",
+    "zh": "喔喔！"
+  },
+  {
+    "source": "Ohh!",
+    "zh": "噢！"
+  },
+  {
+    "source": "Ohhggh!",
+    "zh": "喔呃嘎！"
+  },
+  {
+    "source": "Ohhh!",
+    "zh": "噢噢！"
+  },
+  {
+    "source": "Ohhh, right in the shillelagh!",
+    "zh": "喔——正中我的橡木棍！"
+  },
+  {
+    "source": "Ohhh... Dumped by a douche bag...",
+    "zh": "喔……竟然被個爛人給甩了……"
+  },
+  {
+    "source": "Ohhhg!",
+    "zh": "喔啊呃！"
+  },
+  {
+    "source": "Ohhhhhh!",
+    "zh": "喔——！"
+  },
+  {
+    "source": "Ohhhr!",
+    "zh": "喔嗚！"
+  },
+  {
+    "source": "Ohhnnn!",
+    "zh": "喔嗯！"
+  },
+  {
+    "source": "Ohhr!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Ohhrrhh!",
+    "zh": "喔嗚啊！"
+  },
+  {
+    "source": "Ohohhh!",
+    "zh": "喔齁喔！"
+  },
+  {
+    "source": "Ohohouhh!",
+    "zh": "喔齁齁嗚！"
+  },
+  {
+    "source": "Ohouh!",
+    "zh": "喔齁嗚！"
+  },
+  {
+    "source": "Old man river...",
+    "zh": "老人河啊……"
+  },
+  {
+    "source": "One child at a time is enough!",
+    "zh": "一次養一個孩子就夠了！"
+  },
+  {
+    "source": "One drop is enough.",
+    "zh": "一滴就夠了。"
+  },
+  {
+    "source": "Oohh!",
+    "zh": "喔喔！"
+  },
+  {
+    "source": "Oohhggh!",
+    "zh": "喔喔呃！"
+  },
+  {
+    "source": "Oohhh!",
+    "zh": "噢喔！"
+  },
+  {
+    "source": "Oohlala what a man you are!",
+    "zh": "喔啦啦，你真是個男子漢！"
+  },
+  {
+    "source": "Oooaaarggh!",
+    "zh": "嗚喔啊——呃！"
+  },
+  {
+    "source": "Oooh, look who just scored!",
+    "zh": "喔，瞧瞧是誰得分了！"
+  },
+  {
+    "source": "Oooorh, no air bags!",
+    "zh": "喔——，竟然沒安全氣囊！"
+  },
+  {
+    "source": "Ooouuhhhh!",
+    "zh": "嗚喔——！"
+  },
+  {
+    "source": "Oooy...",
+    "zh": "哎——……"
+  },
+  {
+    "source": "Oorh!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Oouhh!",
+    "zh": "喔嗚！"
+  },
+  {
+    "source": "Open the gates, here I come...",
+    "zh": "開門，我來啦……"
+  },
+  {
+    "source": "Orh man...",
+    "zh": "喔，老兄……"
+  },
+  {
+    "source": "Orh!",
+    "zh": "喔呃！"
+  },
+  {
+    "source": "Orh, man.",
+    "zh": "噢，老兄。"
+  },
+  {
+    "source": "Orrh!",
+    "zh": "喔嗚！"
+  },
+  {
+    "source": "Ouch!",
+    "zh": "哎喲！"
+  },
+  {
+    "source": "Ouch! That really hurt!",
+    "zh": "哎喲！真的好痛！"
+  },
+  {
+    "source": "Ouch. That was really painful!",
+    "zh": "哎喲。剛才那下可真痛！"
+  },
+  {
+    "source": "Ouff!",
+    "zh": "嗚呼！"
+  },
+  {
+    "source": "Ough!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Ouh ouh ouh!",
+    "zh": "噢、噢、噢！"
+  },
+  {
+    "source": "Ouh!",
+    "zh": "嗚！"
+  },
+  {
+    "source": "Ouhh!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Ourh!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Outta my way!",
+    "zh": "別擋路！"
+  },
+  {
+    "source": "Ouu!",
+    "zh": "嗚嗚！"
+  },
+  {
+    "source": "Ouuch!",
+    "zh": "哎——喲！"
+  },
+  {
+    "source": "Ouuh!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Ouuhahh!",
+    "zh": "嗚啊哈！"
+  },
+  {
+    "source": "Ouuog!",
+    "zh": "嗚喔呃！"
+  },
+  {
+    "source": "Over here, I got some news for you buddy.",
+    "zh": "老兄，這邊！我有消息要告訴你。"
+  },
+  {
+    "source": "Over my dead body!",
+    "zh": "除非我死了！"
+  },
+  {
+    "source": "Oy vey ismier.",
+    "zh": "哎唷，我真命苦。"
+  },
+  {
+    "source": "Oy vey...",
+    "zh": "哎唷喂……"
+  },
+  {
+    "source": "Oy, my aching bones.",
+    "zh": "唉，我這把老骨頭好痛。"
+  },
+  {
+    "source": "Ozz!",
+    "zh": "喔嘶！"
+  },
+  {
+    "source": "Padre mio... this is it...",
+    "zh": "天父啊……就到這裡了……"
+  },
+  {
+    "source": "Pappa wouldn’t like you anyway...",
+    "zh": "反正我爸也不會喜歡你……"
+  },
+  {
+    "source": "Parles vous les hanky panky?",
+    "zh": "你懂不懂「親熱」怎麼說呀？"
+  },
+  {
+    "source": "Pay attention when I talk, eh!",
+    "zh": "我說話時給我聽仔細，懂嗎！"
+  },
+  {
+    "source": "Pay or die",
+    "zh": "要錢還是要命？"
+  },
+  {
+    "source": "Pay up greaseball!",
+    "zh": "交錢，油頭鬼！"
+  },
+  {
+    "source": "Pay up, old man.",
+    "zh": "老頭，交錢吧。"
+  },
+  {
+    "source": "Phew! This bag is heavy...",
+    "zh": "呼！這袋東西真沉……"
+  },
+  {
+    "source": "Phew! gotta catch my breath...",
+    "zh": "呼！我得喘口氣……"
+  },
+  {
+    "source": "Please don't shoot me!",
+    "zh": "拜託，別開槍打我！"
+  },
+  {
+    "source": "Please kill Carlos for me!",
+    "zh": "拜託你替我幹掉卡洛斯！"
+  },
+  {
+    "source": "Please not now.",
+    "zh": "拜託，別現在。"
+  },
+  {
+    "source": "Please!!",
+    "zh": "求求你！！"
+  },
+  {
+    "source": "Police!!!",
+    "zh": "警察啊！！！"
+  },
+  {
+    "source": "Pop goes the weasel!",
+    "zh": "砰！黃鼠狼蹦出來啦！"
+  },
+  {
+    "source": "Praise the Lord!",
+    "zh": "讚美主！"
+  },
+  {
+    "source": "Prepare to die!",
+    "zh": "準備受死吧！"
+  },
+  {
+    "source": "Pretty.",
+    "zh": "真漂亮。"
+  },
+  {
+    "source": "Protect me!",
+    "zh": "保護我！"
+  },
+  {
+    "source": "Prrh!",
+    "zh": "噗嚕！"
+  },
+  {
+    "source": "Pssst I got some hot stuff for ya.",
+    "zh": "噓，我有點好貨給你。"
+  },
+  {
+    "source": "Put that away!",
+    "zh": "把那東西收起來！"
+  },
+  {
+    "source": "Que bella!",
+    "zh": "真美啊！"
+  },
+  {
+    "source": "Que honda vato?",
+    "zh": "老兄，最近怎樣？"
+  },
+  {
+    "source": "Read all about it! Police on high alert!",
+    "zh": "快來看報！警方已提高戒備！"
+  },
+  {
+    "source": "Real nice, man.",
+    "zh": "老兄，真不賴。"
+  },
+  {
+    "source": "Remember the 10 commandments!",
+    "zh": "別忘了十誡！"
+  },
+  {
+    "source": "Remember to pay, now!",
+    "zh": "記得付錢，現在就付！"
+  },
+  {
+    "source": "Rockabye baby…",
+    "zh": "搖啊搖，小寶貝……"
+  },
+  {
+    "source": "Rrr!",
+    "zh": "嚕嚕！"
+  },
+  {
+    "source": "Safe sex, baby, understood?",
+    "zh": "寶貝，要做好防護，懂嗎？"
+  },
+  {
+    "source": "Salutations, Master Boss.",
+    "zh": "老大閣下，向您致意。"
+  },
+  {
+    "source": "Samurai...",
+    "zh": "武士……"
+  },
+  {
+    "source": "Save it for the honeymoon, honey.",
+    "zh": "親愛的，留到蜜月再來吧。"
+  },
+  {
+    "source": "Save it for the honeymoon...",
+    "zh": "留到蜜月再來吧……"
+  },
+  {
+    "source": "Say good night!",
+    "zh": "說晚安吧！"
+  },
+  {
+    "source": "Say goodbye to mamma for me...",
+    "zh": "替我跟媽媽道別……"
+  },
+  {
+    "source": "Say goodbye to mamma!",
+    "zh": "跟媽媽說再見吧！"
+  },
+  {
+    "source": "Sayonara...",
+    "zh": "再見了……"
+  },
+  {
+    "source": "Seven points a week!",
+    "zh": "一週七分利！"
+  },
+  {
+    "source": "Shalom my friend.",
+    "zh": "願你平安，我的朋友。"
+  },
+  {
+    "source": "Shhhhhh...",
+    "zh": "噓——……"
+  },
+  {
+    "source": "Shiit!",
+    "zh": "幹——！"
+  },
+  {
+    "source": "Shiit.",
+    "zh": "幹——。"
+  },
+  {
+    "source": "Shit!",
+    "zh": "幹！"
+  },
+  {
+    "source": "Shit.",
+    "zh": "幹。"
+  },
+  {
+    "source": "Shoot to kill!",
+    "zh": "開槍，格殺勿論！"
+  },
+  {
+    "source": "Should I by you a hotel room, hot stuff?",
+    "zh": "辣妹，要我替你開間房嗎？"
+  },
+  {
+    "source": "Show me the money little girl",
+    "zh": "小姑娘，拿錢出來給我瞧瞧。"
+  },
+  {
+    "source": "Show me the money!",
+    "zh": "拿錢出來給我瞧瞧！"
+  },
+  {
+    "source": "Show me what you can do - upstairs!",
+    "zh": "讓我見識一下你的本事——去樓上！"
+  },
+  {
+    "source": "Shut it off, now!!",
+    "zh": "熄火，馬上！！"
+  },
+  {
+    "source": "Si si, of course.",
+    "zh": "是是，當然。"
+  },
+  {
+    "source": "Sign here and nobody gets hurt, capiche?",
+    "zh": "在這裡簽個名，就沒人會受傷，懂嗎？"
+  },
+  {
+    "source": "Sign me up for the special olympics.",
+    "zh": "幫我報名特奧會吧。"
+  },
+  {
+    "source": "Sign the contract if ya wanna stay in business",
+    "zh": "還想做生意，就把合約簽了。"
+  },
+  {
+    "source": "Sleep tight...",
+    "zh": "好好睡吧……"
+  },
+  {
+    "source": "Slow down already...",
+    "zh": "拜託，慢一點……"
+  },
+  {
+    "source": "Slow down you bastard!",
+    "zh": "慢一點，你這混蛋！"
+  },
+  {
+    "source": "Slow down!",
+    "zh": "慢一點！"
+  },
+  {
+    "source": "Slow down! Agh!",
+    "zh": "慢一點！啊！"
+  },
+  {
+    "source": "Slow down!!",
+    "zh": "慢一點！！"
+  },
+  {
+    "source": "Slow down.",
+    "zh": "慢一點。"
+  },
+  {
+    "source": "Slow that freakin' car down!",
+    "zh": "把那輛該死的車開慢點！"
+  },
+  {
+    "source": "Smoke the wuss, pansy ass!",
+    "zh": "幹掉那個孬種啊，膽小鬼！"
+  },
+  {
+    "source": "So close to my pension...",
+    "zh": "差一點就能領退休金了……"
+  },
+  {
+    "source": "So, do we have a deal?!",
+    "zh": "所以，這筆交易成不成？！"
+  },
+  {
+    "source": "Somebody has to stay and take care of business.",
+    "zh": "總得有人留下來顧生意。"
+  },
+  {
+    "source": "Sonnuva bitch, I’m dying here..",
+    "zh": "媽的，我快死了……"
+  },
+  {
+    "source": "Sonnuva!",
+    "zh": "王八……！"
+  },
+  {
+    "source": "Sonnuva!...",
+    "zh": "你這王八……！"
+  },
+  {
+    "source": "Sonnuva...",
+    "zh": "王八……"
+  },
+  {
+    "source": "Sonny's gonna take good care of you",
+    "zh": "桑尼會好好照顧你。"
+  },
+  {
+    "source": "Soon we'll meet my sweet lord...",
+    "zh": "親愛的主，我們很快就會見面了……"
+  },
+  {
+    "source": "Soon we'll meet, lord. I'm comin' Jesus..",
+    "zh": "主啊，我們很快就會見面了。耶穌，我來了……"
+  },
+  {
+    "source": "Spirito santo.",
+    "zh": "聖靈啊。"
+  },
+  {
+    "source": "Spread'em and weep, buster!!",
+    "zh": "兩腿張開，等著哭吧，小子！！"
+  },
+  {
+    "source": "Step outta the car now you bastard!",
+    "zh": "混蛋，馬上給我下車！"
+  },
+  {
+    "source": "Stooooooooooop!",
+    "zh": "停——！"
+  },
+  {
+    "source": "Stooop the vehicle!",
+    "zh": "把車停——下！"
+  },
+  {
+    "source": "Stop shooting. There’s no need for violence.",
+    "zh": "別開槍。沒必要動粗。"
+  },
+  {
+    "source": "Stop the car!",
+    "zh": "停車！"
+  },
+  {
+    "source": "Stop the car!!!",
+    "zh": "停車！！！"
+  },
+  {
+    "source": "Stop the vehicle! Aargghh!",
+    "zh": "把車停下！啊呃！"
+  },
+  {
+    "source": "Stronso!...",
+    "zh": "混帳！……"
+  },
+  {
+    "source": "Sunnovab...",
+    "zh": "王八羔……"
+  },
+  {
+    "source": "Sunnovabitch!",
+    "zh": "王八蛋！"
+  },
+  {
+    "source": "Sure, I’ll do it!",
+    "zh": "好啊，我來辦！"
+  },
+  {
+    "source": "Suzuki.",
+    "zh": "鈴木。"
+  },
+  {
+    "source": "Suzuki...",
+    "zh": "鈴木……"
+  },
+  {
+    "source": "Sweet Mamma!",
+    "zh": "我的媽呀！"
+  },
+  {
+    "source": "Take care!",
+    "zh": "保重！"
+  },
+  {
+    "source": "Take cover!",
+    "zh": "找掩護！"
+  },
+  {
+    "source": "Take it easy man!",
+    "zh": "老兄，放輕鬆！"
+  },
+  {
+    "source": "Take it like a man.",
+    "zh": "是條漢子就撐著。"
+  },
+  {
+    "source": "Take that you brute!",
+    "zh": "吃我這招，你這野蠻人！"
+  },
+  {
+    "source": "Take this you turd!!",
+    "zh": "吃我這招，狗東西！！"
+  },
+  {
+    "source": "Take this you turkey!!",
+    "zh": "吃我這招，你這蠢蛋！！"
+  },
+  {
+    "source": "Take your time comin' back.",
+    "zh": "你慢慢來，不必急著回來。"
+  },
+  {
+    "source": "Talk to the boss sweetheart!",
+    "zh": "甜心，去找老大談！"
+  },
+  {
+    "source": "Teejj!",
+    "zh": "嘖咿！"
+  },
+  {
+    "source": "Thaddaboy grease the palms!",
+    "zh": "這才乖嘛，塞點好處就對了！"
+  },
+  {
+    "source": "Thank you so much boss san!",
+    "zh": "太感謝您了，老大閣下！"
+  },
+  {
+    "source": "Thanks a lot boss!",
+    "zh": "太謝謝你了，老大！"
+  },
+  {
+    "source": "Thanks boss!",
+    "zh": "謝啦，老大！"
+  },
+  {
+    "source": "Thanks boss.",
+    "zh": "謝了，老大。"
+  },
+  {
+    "source": "Thanks man!",
+    "zh": "謝啦，兄弟！"
+  },
+  {
+    "source": "That didn't hurt!",
+    "zh": "這一下根本不痛！"
+  },
+  {
+    "source": "That freak shouldn't be giving me freakin' orders!",
+    "zh": "那個怪胎憑什麼他媽的對我發號施令！"
+  },
+  {
+    "source": "That guy ain't one of ours!",
+    "zh": "那傢伙不是自己人！"
+  },
+  {
+    "source": "That guy is not a friend of ours...",
+    "zh": "那傢伙不是我們的朋友……"
+  },
+  {
+    "source": "That hurt!",
+    "zh": "好痛！"
+  },
+  {
+    "source": "That's enough...",
+    "zh": "夠了……"
+  },
+  {
+    "source": "That's gonna leave a mark.",
+    "zh": "這下肯定要留個印子。"
+  },
+  {
+    "source": "That's it... no more.",
+    "zh": "夠了……到此為止。"
+  },
+  {
+    "source": "That's it... you're a joke.",
+    "zh": "就這樣啊……你真是個笑話。"
+  },
+  {
+    "source": "That's not nice!",
+    "zh": "這樣可不好！"
+  },
+  {
+    "source": "That's what I'm talkin'bout.",
+    "zh": "這才像話嘛。"
+  },
+  {
+    "source": "That’s a nice gun",
+    "zh": "這把槍不錯。"
+  },
+  {
+    "source": "The boss wants to see ya! Now!",
+    "zh": "老大要見你！馬上！"
+  },
+  {
+    "source": "The boss wants you to disappear!",
+    "zh": "老大要你消失！"
+  },
+  {
+    "source": "The dragon whips its tail.",
+    "zh": "神龍擺尾。"
+  },
+  {
+    "source": "The dragon whips its tail...",
+    "zh": "神龍擺尾……"
+  },
+  {
+    "source": "The first sign is nausea.",
+    "zh": "第一個徵兆是想吐。"
+  },
+  {
+    "source": "The greaseball wont pay?! Kill that Italian bastard!",
+    "zh": "那油頭鬼不肯付錢？！宰了那個義大利混蛋！"
+  },
+  {
+    "source": "There go my wheels!",
+    "zh": "我的車就這麼沒啦！"
+  },
+  {
+    "source": "There goes transportation!",
+    "zh": "這下沒車坐了！"
+  },
+  {
+    "source": "There you go!",
+    "zh": "這就對啦！"
+  },
+  {
+    "source": "There! There! A leader!",
+    "zh": "那裡！那裡！有個頭目！"
+  },
+  {
+    "source": "There's got to be a pocket to pick somewhere.",
+    "zh": "總能找到一兩個口袋讓我摸吧。"
+  },
+  {
+    "source": "There's the criminal!",
+    "zh": "罪犯在那裡！"
+  },
+  {
+    "source": "There's the culprit!",
+    "zh": "犯人就在那裡！"
+  },
+  {
+    "source": "There's the guy!",
+    "zh": "那傢伙在那兒！"
+  },
+  {
+    "source": "There's their boss!",
+    "zh": "他們的老大在那裡！"
+  },
+  {
+    "source": "There’s the mole. Get him guys...",
+    "zh": "內鬼在那裡。弟兄們，抓住他……"
+  },
+  {
+    "source": "They are shooting at us!",
+    "zh": "他們在朝我們開槍！"
+  },
+  {
+    "source": "They call me... unstoppable.",
+    "zh": "人家都說我……勢不可擋。"
+  },
+  {
+    "source": "They haven't detected me...",
+    "zh": "他們還沒發現我……"
+  },
+  {
+    "source": "They never covered this at the academy...",
+    "zh": "警校可沒教過這個……"
+  },
+  {
+    "source": "They won't recognize me!",
+    "zh": "他們認不出我的！"
+  },
+  {
+    "source": "They're crazy!",
+    "zh": "他們瘋了！"
+  },
+  {
+    "source": "They're shootin'!",
+    "zh": "他們開槍了！"
+  },
+  {
+    "source": "They’ll never notice the difference...",
+    "zh": "他們絕對看不出差別……"
+  },
+  {
+    "source": "Things are going very well Boss.",
+    "zh": "老大，一切都很順利。"
+  },
+  {
+    "source": "Things are not looking so good.",
+    "zh": "情況不太妙。"
+  },
+  {
+    "source": "Things that make you go boom!",
+    "zh": "讓你砰一聲炸開的好東西！"
+  },
+  {
+    "source": "This ain't your cup o' tea, sweetheart.",
+    "zh": "甜心，這可不適合你。"
+  },
+  {
+    "source": "This dynamite is heavy...",
+    "zh": "這炸藥真沉……"
+  },
+  {
+    "source": "This is good stuff!",
+    "zh": "這可是好東西！"
+  },
+  {
+    "source": "This is killing me...",
+    "zh": "這快要了我的命……"
+  },
+  {
+    "source": "This is the house of the lord!",
+    "zh": "這裡可是主的殿堂！"
+  },
+  {
+    "source": "This sucks!",
+    "zh": "真爛！"
+  },
+  {
+    "source": "This will do nicely.",
+    "zh": "這個正合用。"
+  },
+  {
+    "source": "This will hurt!",
+    "zh": "這下會很痛喔！"
+  },
+  {
+    "source": "This will work!",
+    "zh": "這招行得通！"
+  },
+  {
+    "source": "Throwin' in the towel.",
+    "zh": "我認輸了。"
+  },
+  {
+    "source": "Tick, tock, tick, tock. He he he he.",
+    "zh": "滴答、滴答。嘿嘿嘿嘿。"
+  },
+  {
+    "source": "Time is money. What for am I just standing here?",
+    "zh": "時間就是金錢。我杵在這裡幹嘛？"
+  },
+  {
+    "source": "Time is money...",
+    "zh": "時間就是金錢……"
+  },
+  {
+    "source": "Time sure is fun when you're havin' flies.",
+    "zh": "吃蒼蠅的時光可真有趣。"
+  },
+  {
+    "source": "Time to die!",
+    "zh": "死期到了！"
+  },
+  {
+    "source": "Time to get a whuppin'.",
+    "zh": "該挨揍啦。"
+  },
+  {
+    "source": "Time to meditate.",
+    "zh": "該打坐了。"
+  },
+  {
+    "source": "To serve and protect...",
+    "zh": "為民服務，守護民眾……"
+  },
+  {
+    "source": "To the mattresses, a-ha!",
+    "zh": "準備開戰，啊哈！"
+  },
+  {
+    "source": "To the mattresses, everybody!",
+    "zh": "各位，準備開戰！"
+  },
+  {
+    "source": "To the mattresses, pronto pronto!",
+    "zh": "準備開戰，快，快！"
+  },
+  {
+    "source": "Too much borsch for breakfast...",
+    "zh": "早餐喝了太多羅宋湯……"
+  },
+  {
+    "source": "Tsaargh!",
+    "zh": "嘶啊呃！"
+  },
+  {
+    "source": "Tseehg!",
+    "zh": "嘶咿呃！"
+  },
+  {
+    "source": "Tsh!",
+    "zh": "嘖！"
+  },
+  {
+    "source": "Tsseh!",
+    "zh": "嘶欸！"
+  },
+  {
+    "source": "Tssrrh!",
+    "zh": "嘶嚕！"
+  },
+  {
+    "source": "Tsuegh!",
+    "zh": "嘶嗚呃！"
+  },
+  {
+    "source": "U going doown sucker!",
+    "zh": "你完——蛋啦，蠢蛋！"
+  },
+  {
+    "source": "U one deadass sucker!",
+    "zh": "你死定了，蠢蛋！"
+  },
+  {
+    "source": "U-huh!",
+    "zh": "嗯哼！"
+  },
+  {
+    "source": "Uaaaadrr!",
+    "zh": "嗚啊——嘟嚕！"
+  },
+  {
+    "source": "Uaaaarghh aaargh!",
+    "zh": "嗚啊——呃，啊呃！"
+  },
+  {
+    "source": "Uaaaarghh!",
+    "zh": "嗚啊——呃！"
+  },
+  {
+    "source": "Uaaarggh!",
+    "zh": "嗚啊啊呃！"
+  },
+  {
+    "source": "Uaaarghh!",
+    "zh": "嗚啊呃！"
+  },
+  {
+    "source": "Uaadhh!",
+    "zh": "嗚啊嘶！"
+  },
+  {
+    "source": "Uaar!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Uaargh!",
+    "zh": "嗚啊呃！"
+  },
+  {
+    "source": "Uaarh!",
+    "zh": "嗚啊嗷！"
+  },
+  {
+    "source": "Uaarh, aah!",
+    "zh": "嗚啊嗷，啊！"
+  },
+  {
+    "source": "Uaauu!",
+    "zh": "嗚啊嗚！"
+  },
+  {
+    "source": "Uaddr!",
+    "zh": "嗚啊嘟！"
+  },
+  {
+    "source": "Uaddrr!",
+    "zh": "嗚啊嘟嚕！"
+  },
+  {
+    "source": "Uadrr!",
+    "zh": "嗚啊嚕！"
+  },
+  {
+    "source": "Uahaha!",
+    "zh": "哇哈哈！"
+  },
+  {
+    "source": "Uahh!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Uaih!",
+    "zh": "嗚哎！"
+  },
+  {
+    "source": "Uaoo!",
+    "zh": "嗚嗷！"
+  },
+  {
+    "source": "Uar!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Udargh!",
+    "zh": "嗚嘟啊呃！"
+  },
+  {
+    "source": "Uddr, ehh!",
+    "zh": "嗚嘟嚕，欸！"
+  },
+  {
+    "source": "Udhhrr!",
+    "zh": "嗚嘟嚕！"
+  },
+  {
+    "source": "Udrhhh!",
+    "zh": "嗚嘟呃！"
+  },
+  {
+    "source": "Udrhhhhh!",
+    "zh": "嗚嘟呃——！"
+  },
+  {
+    "source": "Udrr!",
+    "zh": "嗚嘟嚕！"
+  },
+  {
+    "source": "Udrrhhh!",
+    "zh": "嗚嘟嚕啊！"
+  },
+  {
+    "source": "Uggh!",
+    "zh": "嗚嘎！"
+  },
+  {
+    "source": "Ugh!",
+    "zh": "呃！"
+  },
+  {
+    "source": "Ugvv!",
+    "zh": "嗚咕！"
+  },
+  {
+    "source": "Uh",
+    "zh": "呃。"
+  },
+  {
+    "source": "Uh!",
+    "zh": "呃！"
+  },
+  {
+    "source": "Uhdrr!",
+    "zh": "呃嘟嚕！"
+  },
+  {
+    "source": "Uhg!",
+    "zh": "呃嘎！"
+  },
+  {
+    "source": "Uhgh!",
+    "zh": "呃啊！"
+  },
+  {
+    "source": "Uhh!",
+    "zh": "呃嗯！"
+  },
+  {
+    "source": "Uhhehrr!",
+    "zh": "呃嘿呃！"
+  },
+  {
+    "source": "Uhhh!",
+    "zh": "呃啊啊！"
+  },
+  {
+    "source": "Uhhohhh!",
+    "zh": "呃齁喔！"
+  },
+  {
+    "source": "Uhhr uhhh!",
+    "zh": "呃嗚，呃啊！"
+  },
+  {
+    "source": "Uhhr!",
+    "zh": "呃嗚！"
+  },
+  {
+    "source": "Uhhrhh!",
+    "zh": "呃嗚啊！"
+  },
+  {
+    "source": "Uhhrr!",
+    "zh": "呃嚕！"
+  },
+  {
+    "source": "Uhr!",
+    "zh": "呃嗷！"
+  },
+  {
+    "source": "Uhrr!",
+    "zh": "呃嚕！"
+  },
+  {
+    "source": "Uhruh!",
+    "zh": "呃嚕呃！"
+  },
+  {
+    "source": "Uhudrr!",
+    "zh": "呃呼嘟嚕！"
+  },
+  {
+    "source": "Uhuhg!",
+    "zh": "呃呼呃！"
+  },
+  {
+    "source": "Ui!",
+    "zh": "嗚咿！"
+  },
+  {
+    "source": "Uncle told me what to do!",
+    "zh": "叔叔交代過我該怎麼做！"
+  },
+  {
+    "source": "Uogh!",
+    "zh": "嗚喔呃！"
+  },
+  {
+    "source": "Uohg!",
+    "zh": "嗚喔嘎！"
+  },
+  {
+    "source": "Uohh!",
+    "zh": "嗚喔！"
+  },
+  {
+    "source": "Uoogghhh!",
+    "zh": "嗚喔嘎——！"
+  },
+  {
+    "source": "Uoor, hdrr!",
+    "zh": "嗚喔，喝嚕！"
+  },
+  {
+    "source": "Uorgh!",
+    "zh": "嗚喔呃！"
+  },
+  {
+    "source": "Uorhh!",
+    "zh": "嗚喔嗷！"
+  },
+  {
+    "source": "Ur!",
+    "zh": "嗚！"
+  },
+  {
+    "source": "Urg!",
+    "zh": "嗚嘎！"
+  },
+  {
+    "source": "Urgh!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Urh!",
+    "zh": "嗚嗷！"
+  },
+  {
+    "source": "Urhg!",
+    "zh": "嗚嗷呃！"
+  },
+  {
+    "source": "Urr!",
+    "zh": "嗚嚕！"
+  },
+  {
+    "source": "Urrg!",
+    "zh": "嗚嚕嘎！"
+  },
+  {
+    "source": "Urrgh!",
+    "zh": "嗚嚕呃！"
+  },
+  {
+    "source": "Urrhg!",
+    "zh": "嗚嚕嗝！"
+  },
+  {
+    "source": "Urrhh!",
+    "zh": "嗚嚕嗚！"
+  },
+  {
+    "source": "Uu!",
+    "zh": "嗚嗚！"
+  },
+  {
+    "source": "Uuaarr, Brrb!",
+    "zh": "嗚啊嗷，噗嚕！"
+  },
+  {
+    "source": "Uughh!",
+    "zh": "嗚嗚呃！"
+  },
+  {
+    "source": "Uuh, you are so romantic...",
+    "zh": "噢，你好浪漫喔……"
+  },
+  {
+    "source": "Uuh...",
+    "zh": "嗚……"
+  },
+  {
+    "source": "Uuhh!",
+    "zh": "嗚啊！"
+  },
+  {
+    "source": "Uui!",
+    "zh": "嗚咿！"
+  },
+  {
+    "source": "Uuo!",
+    "zh": "嗚喔！"
+  },
+  {
+    "source": "Uur!",
+    "zh": "嗚呃！"
+  },
+  {
+    "source": "Uurgh!",
+    "zh": "嗚嗚呃！"
+  },
+  {
+    "source": "Uurr!",
+    "zh": "嗚嚕！"
+  },
+  {
+    "source": "Uuuhrr!",
+    "zh": "嗚——呃！"
+  },
+  {
+    "source": "Uuuuah...",
+    "zh": "嗚——啊……"
+  },
+  {
+    "source": "Very nice man!",
+    "zh": "老兄，真不錯！"
+  },
+  {
+    "source": "Vinnie is expecting me!",
+    "zh": "文森佐在等我！"
+  },
+  {
+    "source": "Violence doesn't solve anything!",
+    "zh": "暴力解決不了問題！"
+  },
+  {
+    "source": "Waddaya need bro?",
+    "zh": "兄弟，需要什麼？"
+  },
+  {
+    "source": "Waddup man?",
+    "zh": "老兄，最近怎樣？"
+  },
+  {
+    "source": "Wait for me pappa!",
+    "zh": "爸，等等我！"
+  },
+  {
+    "source": "Walle walle.",
+    "zh": "好啦，好啦。"
+  },
+  {
+    "source": "Wanna fool around sweetheart?",
+    "zh": "甜心，想不想一起玩玩？"
+  },
+  {
+    "source": "Wanna party?",
+    "zh": "想不想來狂歡？"
+  },
+  {
+    "source": "Watch out!",
+    "zh": "小心！"
+  },
+  {
+    "source": "Watch out!!",
+    "zh": "小心！！"
+  },
+  {
+    "source": "Watch out!! Look out!!",
+    "zh": "小心！！當心啊！！"
+  },
+  {
+    "source": "Watch where you' goin'!!",
+    "zh": "走路看路啊！！"
+  },
+  {
+    "source": "Wauw!",
+    "zh": "哇嗚！"
+  },
+  {
+    "source": "Wazzup brother?",
+    "zh": "兄弟，最近怎樣？"
+  },
+  {
+    "source": "We are being attacked",
+    "zh": "有人在攻擊我們！"
+  },
+  {
+    "source": "We are under attack!",
+    "zh": "我們遇襲了！"
+  },
+  {
+    "source": "We gotta go to the church first!",
+    "zh": "我們得先上教堂！"
+  },
+  {
+    "source": "We have problem, Mangano.",
+    "zh": "曼加諾，我們有麻煩了。"
+  },
+  {
+    "source": "We must defend ourselves!",
+    "zh": "我們得保護自己！"
+  },
+  {
+    "source": "We must fight back!",
+    "zh": "我們非反擊不可！"
+  },
+  {
+    "source": "We must talk Mangano san.",
+    "zh": "曼加諾先生，我們得談談。"
+  },
+  {
+    "source": "We'll meet soon, sweet lord...",
+    "zh": "親愛的主，我們很快就會見面了……"
+  },
+  {
+    "source": "We're not even married!",
+    "zh": "我們連婚都還沒結耶！"
+  },
+  {
+    "source": "We're under fire!",
+    "zh": "我們遭到槍擊！"
+  },
+  {
+    "source": "We’ll make your business flourish",
+    "zh": "我們會讓你的生意興隆。"
+  },
+  {
+    "source": "What a beautiful piece of work...",
+    "zh": "真是件漂亮的傑作……"
+  },
+  {
+    "source": "What am I a freakin' statue or somethin'?",
+    "zh": "你當我是尊該死的雕像啊？"
+  },
+  {
+    "source": "What am I, his stooge?",
+    "zh": "他當我是他的跟班嗎？"
+  },
+  {
+    "source": "What are we waitin' for dad!?",
+    "zh": "爸，我們還等什麼！？"
+  },
+  {
+    "source": "What do you think you'r doin' man?",
+    "zh": "老兄，你以為你在幹嘛？"
+  },
+  {
+    "source": "What do you want me to do?",
+    "zh": "你想要我做什麼？"
+  },
+  {
+    "source": "What the hell! A ninja!",
+    "zh": "搞什麼！有忍者！"
+  },
+  {
+    "source": "What the hell!!",
+    "zh": "搞什麼鬼！！"
+  },
+  {
+    "source": "What the hell!?!",
+    "zh": "搞什麼鬼啊！？！"
+  },
+  {
+    "source": "What the hell's he doin' with that dynamite!",
+    "zh": "他拿著那炸藥到底想幹嘛！"
+  },
+  {
+    "source": "What up?",
+    "zh": "怎麼啦？"
+  },
+  {
+    "source": "What!? No more bullets!?",
+    "zh": "什麼！？沒子彈了！？"
+  },
+  {
+    "source": "What'd I do to you?",
+    "zh": "我哪裡招惹你了？"
+  },
+  {
+    "source": "What's goin' on man!?",
+    "zh": "老兄，這是怎麼回事！？"
+  },
+  {
+    "source": "What's that sissyass doin in here?",
+    "zh": "那個膽小鬼在這裡幹嘛？"
+  },
+  {
+    "source": "What? Yoo gonna bitch slap me now!?",
+    "zh": "怎樣？現在想賞我一巴掌啊！？"
+  },
+  {
+    "source": "Whatever you say.",
+    "zh": "你說什麼就是什麼。"
+  },
+  {
+    "source": "Whatever. I need to go workout.",
+    "zh": "隨便啦。我得去健身了。"
+  },
+  {
+    "source": "What’s with ya babbo, don’t wanna pay?",
+    "zh": "老頭，你怎麼啦，不想付錢？"
+  },
+  {
+    "source": "Where did I put my throwing star?",
+    "zh": "我把手裡劍放哪去了？"
+  },
+  {
+    "source": "Where is Rudolf Nureyev when you need him?",
+    "zh": "我需要魯道夫・紐瑞耶夫時，他人在哪兒？"
+  },
+  {
+    "source": "Where was the backup...",
+    "zh": "支援都跑哪去了……"
+  },
+  {
+    "source": "Where's a rigshaw when you need one?",
+    "zh": "想坐人力車時，怎麼就找不到一輛？"
+  },
+  {
+    "source": "Where's the finish line?",
+    "zh": "終點線在哪裡？"
+  },
+  {
+    "source": "Which way to the spaghetti factory?",
+    "zh": "要去哪條路才能到義大利麵工廠？"
+  },
+  {
+    "source": "Who are you? Jack the ripper?...",
+    "zh": "你誰啊？開膛手傑克嗎？……"
+  },
+  {
+    "source": "Who do I look like, Pele?",
+    "zh": "你看我像誰，球王比利嗎？"
+  },
+  {
+    "source": "Who do you want me to wack Dad!",
+    "zh": "爸，你要我幹掉誰！"
+  },
+  {
+    "source": "Who does this guy think he is bossin' me around?",
+    "zh": "這傢伙以為他是誰，敢對我呼來喝去？"
+  },
+  {
+    "source": "Who taught you how to drive!?",
+    "zh": "誰教你開車的！？"
+  },
+  {
+    "source": "Who the man!",
+    "zh": "誰才是老大啊！"
+  },
+  {
+    "source": "Who wants to die next?",
+    "zh": "下一個想死的是誰？"
+  },
+  {
+    "source": "Whoa! Can't run any more...",
+    "zh": "呼！跑不動了……"
+  },
+  {
+    "source": "Whoa! I need to exercise more...",
+    "zh": "呼！我得多運動才行……"
+  },
+  {
+    "source": "Whoa! What a cool gun dad... Can I borrow it!?",
+    "zh": "哇！爸，這把槍好酷……可以借我嗎！？"
+  },
+  {
+    "source": "Whoa, where did that go?",
+    "zh": "哇，剛才那個飛哪去了？"
+  },
+  {
+    "source": "Whoo!",
+    "zh": "嗚呼！"
+  },
+  {
+    "source": "Why don't you just take care of that yourself, OK?",
+    "zh": "那件事你自己處理，好不好？"
+  },
+  {
+    "source": "Why should I pay you for anything?",
+    "zh": "我憑什麼得付你錢？"
+  },
+  {
+    "source": "Why would I wanna pay you?",
+    "zh": "我幹嘛給你錢？"
+  },
+  {
+    "source": "Why?...",
+    "zh": "為什麼？……"
+  },
+  {
+    "source": "Wiseguy...",
+    "zh": "自作聰明的傢伙……"
+  },
+  {
+    "source": "Woouww!",
+    "zh": "哇嗚——！"
+  },
+  {
+    "source": "Woow!",
+    "zh": "哇喔！"
+  },
+  {
+    "source": "Woow!!",
+    "zh": "哇喔！！"
+  },
+  {
+    "source": "Wow!",
+    "zh": "哇！"
+  },
+  {
+    "source": "Wow!!",
+    "zh": "哇！！"
+  },
+  {
+    "source": "Wow-wooow!!",
+    "zh": "哇，哇——！！"
+  },
+  {
+    "source": "Wudu!",
+    "zh": "嗚嘟！"
+  },
+  {
+    "source": "Wuduuuu!!",
+    "zh": "嗚嘟——！！"
+  },
+  {
+    "source": "Wuhahaa!",
+    "zh": "嗚哈哈！"
+  },
+  {
+    "source": "Ya bastard...",
+    "zh": "你這混蛋……"
+  },
+  {
+    "source": "Yahh!",
+    "zh": "呀啊！"
+  },
+  {
+    "source": "Yaiks!",
+    "zh": "媽呀！"
+  },
+  {
+    "source": "Yeaahh shake it, baby!",
+    "zh": "對——，寶貝，扭起來！"
+  },
+  {
+    "source": "Yeah sa-weet!",
+    "zh": "耶，讚——啦！"
+  },
+  {
+    "source": "Yeah!",
+    "zh": "耶！"
+  },
+  {
+    "source": "Yeah, I wanna be on top of it!",
+    "zh": "對啊，我想在上面！"
+  },
+  {
+    "source": "Yeah, take me home to mamma!",
+    "zh": "對啊，帶我回家見你媽吧！"
+  },
+  {
+    "source": "Yeah, these are my favourite guns.",
+    "zh": "對，這幾把槍我最喜歡了。"
+  },
+  {
+    "source": "Yeah, walking is not so bad you know.",
+    "zh": "對啊，你知道嗎，用走的也不壞。"
+  },
+  {
+    "source": "Yeah, who the man! I said, who the man!",
+    "zh": "耶，誰最行？我說，誰最行！"
+  },
+  {
+    "source": "Yeah, who’s the big earner now?",
+    "zh": "怎麼樣，現在誰最會賺錢？"
+  },
+  {
+    "source": "Yeah.",
+    "zh": "是啊。"
+  },
+  {
+    "source": "Yeai!",
+    "zh": "耶咿！"
+  },
+  {
+    "source": "Yeea-he he he!",
+    "zh": "耶——嘿嘿嘿！"
+  },
+  {
+    "source": "Yeehaw!",
+    "zh": "呀呼！"
+  },
+  {
+    "source": "Yes Boss san.",
+    "zh": "是，老大閣下。"
+  },
+  {
+    "source": "Yes boss?",
+    "zh": "老大，有事嗎？"
+  },
+  {
+    "source": "Yes yes!",
+    "zh": "對，對！"
+  },
+  {
+    "source": "Yes!",
+    "zh": "是！"
+  },
+  {
+    "source": "Yes, yees..",
+    "zh": "是，是啊……"
+  },
+  {
+    "source": "Yes, yes of course…",
+    "zh": "是，是，當然……"
+  },
+  {
+    "source": "Yes.",
+    "zh": "是。"
+  },
+  {
+    "source": "Yieeeehaaaaaaaaaaaa!",
+    "zh": "呀——呼——！"
+  },
+  {
+    "source": "Yo brother.",
+    "zh": "喲，兄弟。"
+  },
+  {
+    "source": "Yo wazzup?",
+    "zh": "喲，最近怎樣？"
+  },
+  {
+    "source": "Yoehh!",
+    "zh": "喲欸！"
+  },
+  {
+    "source": "You Two-timing sonnuva bitch!",
+    "zh": "你這腳踏兩條船的王八蛋！"
+  },
+  {
+    "source": "You ain't so baad.",
+    "zh": "你也沒那麼差嘛。"
+  },
+  {
+    "source": "You ain't so bad-ass.",
+    "zh": "你也沒多厲害嘛。"
+  },
+  {
+    "source": "You are dealing with me now",
+    "zh": "現在跟你打交道的人是我。"
+  },
+  {
+    "source": "You are doing business in my territory, so you pay",
+    "zh": "你在我的地盤做生意，就得付錢。"
+  },
+  {
+    "source": "You are not fit for this kind of business.",
+    "zh": "你不適合做這行。"
+  },
+  {
+    "source": "You are not my type anyway...",
+    "zh": "反正你也不是我的菜……"
+  },
+  {
+    "source": "You are so sweet...",
+    "zh": "你好貼心喔……"
+  },
+  {
+    "source": "You are under arreeeeeest!",
+    "zh": "你、被、逮、捕、啦——！"
+  },
+  {
+    "source": "You are under arrest!",
+    "zh": "你被逮捕了！"
+  },
+  {
+    "source": "You are wasting my time loser!",
+    "zh": "你在浪費我的時間，廢物！"
+  },
+  {
+    "source": "You beast!",
+    "zh": "你這野獸！"
+  },
+  {
+    "source": "You better leave now!",
+    "zh": "你最好馬上離開！"
+  },
+  {
+    "source": "You better leave now.",
+    "zh": "你最好馬上離開。"
+  },
+  {
+    "source": "You call me boss from now on!",
+    "zh": "從現在起，叫我老大！"
+  },
+  {
+    "source": "You can count on me!",
+    "zh": "包在我身上！"
+  },
+  {
+    "source": "You can still surrender!",
+    "zh": "你現在投降還來得及！"
+  },
+  {
+    "source": "You can't escape!",
+    "zh": "你逃不掉的！"
+  },
+  {
+    "source": "You can’t do that in here!",
+    "zh": "你不能在這裡幹這種事！"
+  },
+  {
+    "source": "You couldn’t afford me anyway!",
+    "zh": "反正你也請不起我！"
+  },
+  {
+    "source": "You dare to fight Romano!",
+    "zh": "你竟敢跟羅馬諾動手！"
+  },
+  {
+    "source": "You do business with me from now on",
+    "zh": "從現在起，你得跟我做生意。"
+  },
+  {
+    "source": "You don't even have a safehouse!",
+    "zh": "你連個據點都沒有！"
+  },
+  {
+    "source": "You don't look like a business kinda guy.",
+    "zh": "你看起來不像做生意的料。"
+  },
+  {
+    "source": "You don't own me.",
+    "zh": "我可不是你的。"
+  },
+  {
+    "source": "You done!?",
+    "zh": "你完了沒！？"
+  },
+  {
+    "source": "You freakin' traitor! Die!!!",
+    "zh": "你這該死的叛徒！去死吧！！！"
+  },
+  {
+    "source": "You get half and I get half.",
+    "zh": "你拿一半，我拿一半。"
+  },
+  {
+    "source": "You give me half of everything from now on",
+    "zh": "從現在起，你有什麼都得分我一半。"
+  },
+  {
+    "source": "You goddamn...",
+    "zh": "你這該死的……"
+  },
+  {
+    "source": "You goin' doown sucker!",
+    "zh": "你完——蛋啦，蠢蛋！"
+  },
+  {
+    "source": "You gonna die hear me?",
+    "zh": "你死定了，聽見沒？"
+  },
+  {
+    "source": "You got it!",
+    "zh": "沒問題！"
+  },
+  {
+    "source": "You gotta spend money to earn money",
+    "zh": "想賺錢，就得先花錢。"
+  },
+  {
+    "source": "You have dishonoured me.",
+    "zh": "你讓我蒙羞了。"
+  },
+  {
+    "source": "You have received divine assistance!",
+    "zh": "你蒙受了神的眷助！"
+  },
+  {
+    "source": "You hit like a sissy!",
+    "zh": "你打人跟個膽小鬼一樣沒力！"
+  },
+  {
+    "source": "You know the way to Chinatown?",
+    "zh": "你知道去唐人街怎麼走嗎？"
+  },
+  {
+    "source": "You look like a weener anyway!",
+    "zh": "反正你看起來就像隻軟腳蝦！"
+  },
+  {
+    "source": "You look like you in need of some protection",
+    "zh": "看樣子你需要人罩。"
+  },
+  {
+    "source": "You lookin' at me punk!?",
+    "zh": "小子，你在看我嗎！？"
+  },
+  {
+    "source": "You make O'Hara very happy!",
+    "zh": "你可讓歐哈拉高興壞了！"
+  },
+  {
+    "source": "You making problems, Muchacho!?",
+    "zh": "小子，你想惹麻煩嗎！？"
+  },
+  {
+    "source": "You messing up, Muchacho!?",
+    "zh": "小子，你在搞什麼鬼！？"
+  },
+  {
+    "source": "You motherf...",
+    "zh": "你他媽的……"
+  },
+  {
+    "source": "You move to fast for an old man...",
+    "zh": "我這把老骨頭哪跟得上你……"
+  },
+  {
+    "source": "You probably can't even read!",
+    "zh": "你大概連字都不認得！"
+  },
+  {
+    "source": "You ready to talk about it!?",
+    "zh": "現在肯談了嗎！？"
+  },
+  {
+    "source": "You ripped my nylon!",
+    "zh": "你把我的絲襪扯破了！"
+  },
+  {
+    "source": "You shamed my family...",
+    "zh": "你讓我的家族蒙羞了……"
+  },
+  {
+    "source": "You shootin' at me punk!?",
+    "zh": "小子，你在朝我開槍嗎！？"
+  },
+  {
+    "source": "You should drive more carefully!",
+    "zh": "你開車該小心點！"
+  },
+  {
+    "source": "You still living at home!!?",
+    "zh": "你還住爸媽家啊！！？"
+  },
+  {
+    "source": "You think that hurts Sonny!?",
+    "zh": "你以為這樣就能弄痛桑尼！？"
+  },
+  {
+    "source": "You think that hurts me?",
+    "zh": "你以為這樣我會痛？"
+  },
+  {
+    "source": "You think that hurts!?",
+    "zh": "你以為這樣會痛！？"
+  },
+  {
+    "source": "You think that hurts?!",
+    "zh": "你以為這樣會痛？！"
+  },
+  {
+    "source": "You think you're a tough boss!",
+    "zh": "你以為自己是個狠角色啊，老大！"
+  },
+  {
+    "source": "You want a piece of me?",
+    "zh": "你想跟我過兩招？"
+  },
+  {
+    "source": "You want me to use a stick?",
+    "zh": "你要我動棍子嗎？"
+  },
+  {
+    "source": "You want more of this!?",
+    "zh": "你還想再挨一下！？"
+  },
+  {
+    "source": "You want some of this?",
+    "zh": "你也想嚐嚐嗎？"
+  },
+  {
+    "source": "You want to fight O'Hara!?",
+    "zh": "你想跟歐哈拉過兩招！？"
+  },
+  {
+    "source": "You' going doown!!",
+    "zh": "你完——蛋啦！！"
+  },
+  {
+    "source": "You're a mamma's boy Mangano!",
+    "zh": "曼加諾，你這個媽寶！"
+  },
+  {
+    "source": "You're a sissy!",
+    "zh": "你這個膽小鬼！"
+  },
+  {
+    "source": "You're ass is mine thief!",
+    "zh": "小偷！你落在我手裡了！"
+  },
+  {
+    "source": "You're crazy!? Watch out!!",
+    "zh": "你瘋了嗎！？小心啊！！"
+  },
+  {
+    "source": "You're dead dead dead!",
+    "zh": "你死定了、死定了、死定了！"
+  },
+  {
+    "source": "You're goin' down!",
+    "zh": "你完蛋了！"
+  },
+  {
+    "source": "You're going to say it, and I'll have sex elsewhere.",
+    "zh": "你就說吧，那我去別處找人上床。"
+  },
+  {
+    "source": "You're hurting me!",
+    "zh": "你弄痛我了！"
+  },
+  {
+    "source": "You're messin' me up!",
+    "zh": "你把我整慘了！"
+  },
+  {
+    "source": "You're my Italian stallion!",
+    "zh": "你真是我的義大利種馬！"
+  },
+  {
+    "source": "You're my prince...",
+    "zh": "你是我的王子……"
+  },
+  {
+    "source": "You're not a gangster now are ya!",
+    "zh": "怎麼，你現在不是黑道了啊！"
+  },
+  {
+    "source": "You're spoiling my suit here!",
+    "zh": "你把我的西裝弄壞了！"
+  },
+  {
+    "source": "You've convinced me. We'll talk business.",
+    "zh": "你說服我了。我們來談生意吧。"
+  },
+  {
+    "source": "Your ass is mine!",
+    "zh": "你落在我手裡了！"
+  },
+  {
+    "source": "Your mutha!",
+    "zh": "去你的！"
+  },
+  {
+    "source": "Your wish is my command!",
+    "zh": "你一句話，我就照辦！"
+  },
+  {
+    "source": "You’ll find that I can be very persuasive",
+    "zh": "你會發現，我很懂得怎麼「說服」人。"
+  },
+  {
+    "source": "You’ll never make partner here.",
+    "zh": "你在這兒永遠別想當合夥人。"
+  },
+  {
+    "source": "You’re a good greaseball. Make sure you stay that way.",
+    "zh": "你這油頭鬼還算聽話。以後也給我乖乖的。"
+  },
+  {
+    "source": "You’re violating federal law!",
+    "zh": "你違反了聯邦法律！"
+  },
+  {
+    "source": "You’re walking too fast, Mamma!",
+    "zh": "大媽，你走太快了！"
+  },
+  {
+    "source": "Yoyo-ma..",
+    "zh": "馬友友……"
+  },
+  {
+    "source": "Yoyo-ma...",
+    "zh": "馬友友……"
+  },
+  {
+    "source": "Yuahhh!",
+    "zh": "咿呀啊！"
+  },
+  {
+    "source": "Yuhoh!",
+    "zh": "咿呼喔！"
+  },
+  {
+    "source": "Yuorr, hddr!",
+    "zh": "咿喔呃，喝嘟嚕！"
+  },
+  {
+    "source": "asthma activated...",
+    "zh": "氣喘發作了……"
+  },
+  {
+    "source": "do do do do do doo,  do do do do doo!",
+    "zh": "嘟嘟嘟嘟嘟嘟，嘟嘟嘟嘟嘟！"
+  },
+  {
+    "source": "eaahhh!",
+    "zh": "咿啊啊！"
+  },
+  {
+    "source": "hehehe, handy little weapon I got here!",
+    "zh": "嘿嘿嘿，我手上這件小傢伙可真好用！"
+  },
+  {
+    "source": "hmm mm doo hh hh thats amoree!",
+    "zh": "嗯嗯，嘟，哼哼，這就是愛——！"
+  },
+  {
+    "source": "hmmm hmmm huhmmm!",
+    "zh": "嗯哼，嗯哼，哼嗯！"
+  },
+  {
+    "source": "jearr!",
+    "zh": "呀呃！"
+  },
+  {
+    "source": "mphf!",
+    "zh": "唔哼！"
+  },
+  {
+    "source": "nrrgh!",
+    "zh": "嗯嚕呃！"
+  },
+  {
+    "source": "soon we’ll meet sweet lord...",
+    "zh": "親愛的主，我們很快就會見面了……"
+  },
+  {
+    "source": "Anything you say boss...",
+    "zh": "老大，你說什麼就是什麼……"
+  },
+  {
+    "source": "Cat rescued by brave fireman!",
+    "zh": "英勇消防員救出受困貓咪！"
+  },
+  {
+    "source": "Gangland sells 10.000.000 copies!",
+    "zh": "《Gangland》賣出一千萬套！"
+  },
+  {
+    "source": "Good work.",
+    "zh": "幹得好。"
+  },
+  {
+    "source": "Here you go.",
+    "zh": "拿去吧。"
+  },
+  {
+    "source": "Here.",
+    "zh": "給。"
+  },
+  {
+    "source": "Horse wins national lottery!",
+    "zh": "一匹馬竟中了全國彩券！"
+  },
+  {
+    "source": "My arm is hurting!",
+    "zh": "我的手臂好痛！"
+  },
+  {
+    "source": "Ok.",
+    "zh": "好。"
+  },
+  {
+    "source": "Ok..",
+    "zh": "好……"
+  },
+  {
+    "source": "Peace and quiet in Paradise City!",
+    "zh": "天堂市一片安寧！"
+  },
+  {
+    "source": "The streets are safe in Paradise City!",
+    "zh": "天堂市的街頭很安全！"
+  },
+  {
+    "source": "OK, I'll cough up the loot.",
+    "zh": "好啦，我把錢交出來就是了。"
+  },
+  {
+    "source": "Nice and easy",
+    "zh": "慢慢來，別急。"
+  },
+  {
+    "source": "Rockabye baby",
+    "zh": "搖啊搖，小寶貝。"
+  },
+  {
+    "source": "..officer down ...",
+    "zh": "……有警員倒下了……"
+  }
+]

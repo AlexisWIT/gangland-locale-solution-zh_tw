@@ -1,0 +1,40 @@
+Traditional Chinese (Taiwan) text and companion fonts for Gangland 1.4 GOG
+
+Edit the UTF-8 JSON files in Translation\Catalog. Edit only "zh"; keep "source",
+placeholders (%s, %d, %1, etc.) and key hints such as [F1]. For a paragraph
+break, preserve the source's literal backslash-n markers (written \\n in JSON).
+The locale builder encodes each marker as &#10; for the game, including in
+dialogue and splash text. Do not insert physical line breaks. Leave "zh" blank
+to use the original wording. Use one line per entry. Any translated rows in
+the other worksheets will also be included the next time you build.
+
+From the game directory, with Node.js 22 and Windows PowerShell installed:
+    node .\Localization\Build-Locale.cjs
+    node .\Localization\Build-Fonts.cjs
+
+Outputs in Localization\Build\zh-TW\Data: locale.lfm and fonts.lfm.
+The build is repeatable and never installs into the game's Data directory.
+The archive includes the original default.lcl, the selected zh_tw.lcl, and
+settings.ini. Raw English lookup keys retain their original byte encoding;
+Chinese values are UTF-8 for use with this installation's patched font reader.
+Untranslated records keep the stock override field exactly as shipped (usually
+empty). Do not fill blank override fields with copies of the English keys.
+
+The font builder reads the compiled catalogue, then adds missing characters to
+all 18 chinesebig5 bitmap fonts. It retains existing glyphs and leaves the
+other font sets unchanged. New glyphs use Adobe's Source Han Sans TW Regular.
+FontSource includes the licensed build input and OFL license, also copied as
+Build\zh-TW\FONT-LICENSE.txt. No system font installation or network needed.
+Font source: adobe-fonts/source-han-sans, commit a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2,
+SubsetOTF/TW/SourceHanSansTW-Regular.otf.
+
+To try it: close Gangland. Keep a separate backup of BOTH current live files
+Data\locale.lfm and Data\fonts.lfm; do not overwrite any original backups.
+Copy both generated .lfm files into Data. Keep chinesebig5 selected in
+config\system.ini. To undo, close the game and restore the two saved files.
+Do not copy the JSON worksheets or the OpenType build input into Data.
+
+All 2,726 localizable records in the 17 stock catalogue worksheets are filled.
+Credited names and company names retain their spelling where appropriate. The
+11 asset-filename records are not prose and are preserved. Voice audio, text
+baked into images, and strings that bypass the catalogue are outside this pack.

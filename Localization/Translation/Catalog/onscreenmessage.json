@@ -1,0 +1,310 @@
+[
+  {
+    "source": "%s gained a level",
+    "zh": "%s升級了"
+  },
+  {
+    "source": "%s gets new %s highscore!",
+    "zh": "%s創下了新的%s紀錄！"
+  },
+  {
+    "source": "%s has reached Business level %d!",
+    "zh": "%s的經商等級升到 %d 級！"
+  },
+  {
+    "source": "%s has reached Combat level %d!",
+    "zh": "%s的戰鬥等級升到 %d 級！"
+  },
+  {
+    "source": "%s has reached Leadership level %d!",
+    "zh": "%s的領導等級升到 %d 級！"
+  },
+  {
+    "source": "A BIGMAMMA HAS JOINED YOUR GROUP!",
+    "zh": "一位大媽加入了你的隊伍！"
+  },
+  {
+    "source": "Mario has reached maximum XP for this level!",
+    "zh": "馬里奧在本關的經驗值已滿！"
+  },
+  {
+    "source": "Press ESC to see hints and objectives",
+    "zh": "按 Esc 查看提示與目標"
+  },
+  {
+    "source": "TASK COMPLETED!",
+    "zh": "任務完成！"
+  },
+  {
+    "source": "TONY HAS JOINED YOUR GROUP!",
+    "zh": "東尼加入了你的隊伍！"
+  },
+  {
+    "source": "YOU'VE GOT $%1",
+    "zh": "你獲得了 $%1"
+  },
+  {
+    "source": "YOU'VE GOT $%1 AND %2 XP",
+    "zh": "你獲得了 $%1 和 %2 點經驗值"
+  },
+  {
+    "source": "YOU'VE GOT $%1 TO FULFILL YOUR TASK!",
+    "zh": "你獲得了 $%1 作為任務資金！"
+  },
+  {
+    "source": "YOU'VE GOT $%1!",
+    "zh": "你獲得了 $%1！"
+  },
+  {
+    "source": "YOU'VE GOT A HANDGUN!",
+    "zh": "你得到了一把手槍！"
+  },
+  {
+    "source": "YOU'VE GOT A SEMIAUTOMATIC HANDGUN!",
+    "zh": "你得到了一把半自動手槍！"
+  },
+  {
+    "source": "YOU'VE GOT A WIFE!",
+    "zh": "你娶到老婆了！"
+  },
+  {
+    "source": "You found $ %d!",
+    "zh": "你找到了 $%d！"
+  },
+  {
+    "source": "You need a leader in office to answer the phone!",
+    "zh": "必須有幹部在辦公室才能接電話！"
+  },
+  {
+    "source": "You're engaged! Get married at the church!",
+    "zh": "你們訂婚了！快去教堂結婚吧！"
+  },
+  {
+    "source": "You've lost a %s!",
+    "zh": "你損失了一名%s！"
+  },
+  {
+    "source": "You've lost your main safehouse!",
+    "zh": "你失去了主要據點！"
+  },
+  {
+    "source": "You've performed a civilians favor!",
+    "zh": "你幫了平民一個忙！"
+  },
+  {
+    "source": "Drive back to the safehouse!",
+    "zh": "開車回據點！"
+  },
+  {
+    "source": "Press ESC to see hints and objectives!",
+    "zh": "按 Esc 查看提示與目標！"
+  },
+  {
+    "source": "1 dirty cop down! %1 to go!",
+    "zh": "打倒了一個黑警！還剩 %1 個！"
+  },
+  {
+    "source": "Last dirty cop down!",
+    "zh": "最後一個黑警倒下了！"
+  },
+  {
+    "source": "YOU'VE DELIVERED THE PACKAGE!",
+    "zh": "你已把貨送到了！"
+  },
+  {
+    "source": "YOU'VE GOT THE PACKAGE!",
+    "zh": "你拿到貨了！"
+  },
+  {
+    "source": "You've taken a safehouse!",
+    "zh": "你佔領了一處據點！"
+  },
+  {
+    "source": "Juan Carlos is dead! Take over the safehouse!",
+    "zh": "Juan Carlos 死了！快接管據點！"
+  },
+  {
+    "source": "YOU'VE GOT 2 SEMIAUTOMATIC HANDGUNS!",
+    "zh": "你得到了兩把半自動手槍！"
+  },
+  {
+    "source": "You're engaged! Get married in the church!",
+    "zh": "你們訂婚了！快到教堂結婚吧！"
+  },
+  {
+    "source": "You've got a wife! You can have children now!",
+    "zh": "你娶到老婆了！現在可以生孩子了！"
+  },
+  {
+    "source": "Igor must survive!",
+    "zh": "伊果必須活下來！"
+  },
+  {
+    "source": "Vincento must survive!",
+    "zh": "文森托必須活下來！"
+  },
+  {
+    "source": "We can't control more units!",
+    "zh": "我們不能再帶更多人了！"
+  },
+  {
+    "source": "YOU'VE FAILED YOUR TASK!",
+    "zh": "你的任務失敗了！"
+  },
+  {
+    "source": "Your wife must survive!",
+    "zh": "你的妻子必須活下來！"
+  },
+  {
+    "source": "YOU COULD NOT AFFORD THIS OFFER!",
+    "zh": "你的錢不夠，不能接受這項交易！"
+  },
+  {
+    "source": "Chief of Police is getting impatient!",
+    "zh": "警察局長快沒耐心了！"
+  },
+  {
+    "source": "Chief of Police is waiting in your safehouse!",
+    "zh": "警察局長正在你的據點等你！"
+  },
+  {
+    "source": "Only Vincenzo can use the phone!!",
+    "zh": "只有文森佐能接電話！"
+  },
+  {
+    "source": "Time is up!",
+    "zh": "時間到！"
+  },
+  {
+    "source": "YOU GOT %d BULLETS!",
+    "zh": "你獲得了 %d 發子彈！"
+  },
+  {
+    "source": "YOU GOT %d DUMDUM BULLETS!",
+    "zh": "你獲得了 %d 發達姆彈！"
+  },
+  {
+    "source": "YOU GOT %d EXPLOSIVE BULLETS!",
+    "zh": "你獲得了 %d 發爆裂彈！"
+  },
+  {
+    "source": "YOU GOT %d EXPLOSIVES!",
+    "zh": "你獲得了 %d 份炸藥！"
+  },
+  {
+    "source": "YOU GOT %d MEDKITS!",
+    "zh": "你獲得了 %d 個急救包！"
+  },
+  {
+    "source": "YOU GOT %d POISON!",
+    "zh": "你獲得了 %d 份毒藥！"
+  },
+  {
+    "source": "YOU HAVE COMPLETED YOUR TASK!",
+    "zh": "你完成任務了！"
+  },
+  {
+    "source": "You do not have $%d!",
+    "zh": "你沒有 $%d！"
+  },
+  {
+    "source": "YOU COULD NOT PAY YOUR DEBTS!",
+    "zh": "你付不起欠款！"
+  },
+  {
+    "source": "YOU HAVE REPAYED YOUR DEBTS!",
+    "zh": "你還清了欠款！"
+  },
+  {
+    "source": "%s just died!",
+    "zh": "%s剛剛死了！"
+  },
+  {
+    "source": "Boss down!",
+    "zh": "老大倒下了！"
+  },
+  {
+    "source": "Civilian killed!",
+    "zh": "一名平民被殺了！"
+  },
+  {
+    "source": "Enemy wife killed!",
+    "zh": "敵方的妻子被殺了！"
+  },
+  {
+    "source": "Keep them alive and lead them to the escape car!",
+    "zh": "保住他們的性命，帶他們到接應的車旁！"
+  },
+  {
+    "source": "The Big Mammas are free!",
+    "zh": "大媽們自由了！"
+  },
+  {
+    "source": "The alliance between you and Akimoto is broken!",
+    "zh": "你與秋元的同盟破裂了！"
+  },
+  {
+    "source": "Vincenzo must survive!",
+    "zh": "文森佐必須活下來！"
+  },
+  {
+    "source": "YOU CANNOT RECIEVE ANY MORE SUPERUNITS!",
+    "zh": "你不能再接收更多超級單位！"
+  },
+  {
+    "source": "YOU HAVE BORROWED $%1!",
+    "zh": "你借了 $%1！"
+  },
+  {
+    "source": "YOU HAVE FAILED YOUR TASK!",
+    "zh": "你的任務失敗了！"
+  },
+  {
+    "source": "YOU HAVE MISSED YOUR CHANCE!",
+    "zh": "你失去機會了！"
+  },
+  {
+    "source": "You recieved a %1 for your task!",
+    "zh": "你完成任務，獲得了一個%1！"
+  },
+  {
+    "source": "You've located one sword! Two to go!",
+    "zh": "你找到了一把劍！還差兩把！"
+  },
+  {
+    "source": "You've located two swords! Find the last one!",
+    "zh": "你找到了兩把劍！再找出最後一把！"
+  },
+  {
+    "source": "We're low on cash!",
+    "zh": "我們的現金快用光了！"
+  },
+  {
+    "source": "You stole %d liquer",
+    "zh": "你偷了 %d 份酒"
+  },
+  {
+    "source": "You stole a total of %d ammunition",
+    "zh": "你一共偷了 %d 發彈藥"
+  },
+  {
+    "source": "You’ve used force against Vincenzo’s family!",
+    "zh": "你對文森佐的家族動了武！"
+  },
+  {
+    "source": "and a total of %d ammunition",
+    "zh": "以及總共 %d 發彈藥"
+  },
+  {
+    "source": "The Big Mammas must survive. You mission have failed!",
+    "zh": "大媽們不能死，任務失敗了！"
+  },
+  {
+    "source": "The car was destroyed!",
+    "zh": "車子被破壞了！"
+  },
+  {
+    "source": "Your thief was killed!",
+    "zh": "你的小偷被殺了！"
+  }
+]

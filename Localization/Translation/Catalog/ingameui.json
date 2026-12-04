@@ -1,0 +1,362 @@
+[
+  {
+    "source": "QUIT",
+    "zh": "離開遊戲"
+  },
+  {
+    "source": "XP:",
+    "zh": "經驗值："
+  },
+  {
+    "source": "ALL THE OTHER BOSSES DIED!",
+    "zh": "其他老大都死了！"
+  },
+  {
+    "source": "ALLIED VICTORY!",
+    "zh": "同盟獲勝！"
+  },
+  {
+    "source": "Accept",
+    "zh": "接受"
+  },
+  {
+    "source": "An opponent",
+    "zh": "一名對手"
+  },
+  {
+    "source": "Buy",
+    "zh": "購買"
+  },
+  {
+    "source": "Buy & Exit",
+    "zh": "購買並離開"
+  },
+  {
+    "source": "Chat:",
+    "zh": "聊天："
+  },
+  {
+    "source": "Civilian Beauty",
+    "zh": "平民美女"
+  },
+  {
+    "source": "Close",
+    "zh": "關閉"
+  },
+  {
+    "source": "Current Highscores:",
+    "zh": "目前最高紀錄："
+  },
+  {
+    "source": "Decline",
+    "zh": "拒絕"
+  },
+  {
+    "source": "Deliver: %d / minute",
+    "zh": "送貨：每分鐘 %d"
+  },
+  {
+    "source": "End Game",
+    "zh": "結束遊戲"
+  },
+  {
+    "source": "Enemy Kills:",
+    "zh": "擊倒的敵人："
+  },
+  {
+    "source": "Extort armsdealer",
+    "zh": "向軍火商勒索"
+  },
+  {
+    "source": "First T-gun mission",
+    "zh": "首個衝鋒槍任務"
+  },
+  {
+    "source": "Forget it!",
+    "zh": "算了！"
+  },
+  {
+    "source": "I'm on it!",
+    "zh": "交給我！"
+  },
+  {
+    "source": "Information",
+    "zh": "資訊"
+  },
+  {
+    "source": "Kill Bouncer",
+    "zh": "幹掉保鑣"
+  },
+  {
+    "source": "Leave Game",
+    "zh": "離開本局"
+  },
+  {
+    "source": "Main mission",
+    "zh": "主要任務"
+  },
+  {
+    "source": "Marry Me",
+    "zh": "嫁給我吧"
+  },
+  {
+    "source": "Never mind I'm leavin'",
+    "zh": "算了，我走。"
+  },
+  {
+    "source": "Offer",
+    "zh": "提議"
+  },
+  {
+    "source": "Ok",
+    "zh": "確定"
+  },
+  {
+    "source": "Players:",
+    "zh": "玩家："
+  },
+  {
+    "source": "Price: $%d",
+    "zh": "價格：$%d"
+  },
+  {
+    "source": "Prospect",
+    "zh": "準成員"
+  },
+  {
+    "source": "Rat",
+    "zh": "告密者"
+  },
+  {
+    "source": "Restart",
+    "zh": "重新開始"
+  },
+  {
+    "source": "Resume",
+    "zh": "繼續遊戲"
+  },
+  {
+    "source": "STATS",
+    "zh": "統計"
+  },
+  {
+    "source": "STOCK & ORDERS",
+    "zh": "庫存與訂單"
+  },
+  {
+    "source": "Take over distillery",
+    "zh": "接管釀酒廠"
+  },
+  {
+    "source": "Take over factoreý",
+    "zh": "接管工廠"
+  },
+  {
+    "source": "Take over misc",
+    "zh": "接管其他商家"
+  },
+  {
+    "source": "Take over restaurant",
+    "zh": "接管餐廳"
+  },
+  {
+    "source": "Tasks:",
+    "zh": "任務："
+  },
+  {
+    "source": "Time Remaining:",
+    "zh": "剩餘時間："
+  },
+  {
+    "source": "Time is up",
+    "zh": "時間到"
+  },
+  {
+    "source": "Vincente",
+    "zh": "文森特"
+  },
+  {
+    "source": "Vincento must survive",
+    "zh": "文森托必須活下來"
+  },
+  {
+    "source": "Vincenzo",
+    "zh": "文森佐"
+  },
+  {
+    "source": "YOU DIED!",
+    "zh": "你死了！"
+  },
+  {
+    "source": "Driving",
+    "zh": "駕駛"
+  },
+  {
+    "source": "Hints:",
+    "zh": "提示："
+  },
+  {
+    "source": "Objective:",
+    "zh": "目標："
+  },
+  {
+    "source": "Forget it baby!",
+    "zh": "想都別想，寶貝！"
+  },
+  {
+    "source": "Health:",
+    "zh": "生命值："
+  },
+  {
+    "source": "XP PROGRESS",
+    "zh": "經驗進度"
+  },
+  {
+    "source": "BUSINESS LEVEL",
+    "zh": "經商等級"
+  },
+  {
+    "source": "Boss Can Control 2 Units",
+    "zh": "老大可帶領 2 個單位"
+  },
+  {
+    "source": "Boss Can Control 3 Units",
+    "zh": "老大可帶領 3 個單位"
+  },
+  {
+    "source": "Boss Can Control 4 Units",
+    "zh": "老大可帶領 4 個單位"
+  },
+  {
+    "source": "Boss Can Control 5 Units",
+    "zh": "老大可帶領 5 個單位"
+  },
+  {
+    "source": "Boss Can Control 6 Units",
+    "zh": "老大可帶領 6 個單位"
+  },
+  {
+    "source": "Boss Can Control 7 Units",
+    "zh": "老大可帶領 7 個單位"
+  },
+  {
+    "source": "Boss Can Control 8 Units",
+    "zh": "老大可帶領 8 個單位"
+  },
+  {
+    "source": "COMBAT LEVEL",
+    "zh": "戰鬥等級"
+  },
+  {
+    "source": "Extremely Good Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率極佳"
+  },
+  {
+    "source": "Good Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率良好"
+  },
+  {
+    "source": "Income Boost: 0%",
+    "zh": "收入加成：0%"
+  },
+  {
+    "source": "Income Boost: 10%",
+    "zh": "收入加成：10%"
+  },
+  {
+    "source": "Income Boost: 120%",
+    "zh": "收入加成：120%"
+  },
+  {
+    "source": "Income Boost: 20%",
+    "zh": "收入加成：20%"
+  },
+  {
+    "source": "Income Boost: 30%",
+    "zh": "收入加成：30%"
+  },
+  {
+    "source": "Income Boost: 60%",
+    "zh": "收入加成：60%"
+  },
+  {
+    "source": "Income Boost: 90%",
+    "zh": "收入加成：90%"
+  },
+  {
+    "source": "LEADERSHIP LEVEL",
+    "zh": "領導等級"
+  },
+  {
+    "source": "Lousy Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率極差"
+  },
+  {
+    "source": "Low Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率偏低"
+  },
+  {
+    "source": "Normal Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率普通"
+  },
+  {
+    "source": "Very Good Health, Stamina and Accuracy",
+    "zh": "生命、耐力與命中率優良"
+  },
+  {
+    "source": "XP To Next Level:",
+    "zh": "升級所需經驗值："
+  },
+  {
+    "source": "$%d",
+    "zh": "$%d"
+  },
+  {
+    "source": "Cost: $%d",
+    "zh": "費用：$%d"
+  },
+  {
+    "source": "Are you sure you want to QUIT Gangland?",
+    "zh": "確定要離開 Gangland 嗎？"
+  },
+  {
+    "source": "Are you sure you want to END this game?",
+    "zh": "確定要結束本局嗎？"
+  },
+  {
+    "source": "Are you sure you want to RESTART this game?",
+    "zh": "確定要重新開始本局嗎？"
+  },
+  {
+    "source": "Bought",
+    "zh": "已購買"
+  },
+  {
+    "source": "Chief Of Police",
+    "zh": "警察局長"
+  },
+  {
+    "source": "Here you are!",
+    "zh": "拿去吧！"
+  },
+  {
+    "source": "I'll pay!",
+    "zh": "我付錢！"
+  },
+  {
+    "source": "Pay your 'taxes'",
+    "zh": "交出你的「稅金」"
+  },
+  {
+    "source": "I'll buy it!",
+    "zh": "我買了！"
+  },
+  {
+    "source": "DRIVING",
+    "zh": "駕駛"
+  },
+  {
+    "source": "Quit",
+    "zh": "離開遊戲"
+  }
+]

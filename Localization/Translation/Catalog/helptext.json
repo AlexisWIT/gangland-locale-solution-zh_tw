@@ -1,0 +1,318 @@
+[
+  {
+    "source": "Attack",
+    "zh": "攻擊"
+  },
+  {
+    "source": "Bribe",
+    "zh": "行賄"
+  },
+  {
+    "source": "Buy weapons",
+    "zh": "購買武器"
+  },
+  {
+    "source": "Collect money",
+    "zh": "收錢"
+  },
+  {
+    "source": "Empty Seat",
+    "zh": "空位"
+  },
+  {
+    "source": "Engage",
+    "zh": "訂婚"
+  },
+  {
+    "source": "Enter vehicle",
+    "zh": "上車"
+  },
+  {
+    "source": "Exit Vehicle",
+    "zh": "下車"
+  },
+  {
+    "source": "Fortify",
+    "zh": "加強防禦"
+  },
+  {
+    "source": "Heal",
+    "zh": "治療"
+  },
+  {
+    "source": "Hire %s - Cost: $%d",
+    "zh": "招募%s，費用：$%d"
+  },
+  {
+    "source": "Impersonate",
+    "zh": "假扮身分"
+  },
+  {
+    "source": "In office",
+    "zh": "在辦公室"
+  },
+  {
+    "source": "Marry",
+    "zh": "結婚"
+  },
+  {
+    "source": "Mate",
+    "zh": "生孩子"
+  },
+  {
+    "source": "Money",
+    "zh": "金錢"
+  },
+  {
+    "source": "Out of range to talk",
+    "zh": "距離太遠，無法交談"
+  },
+  {
+    "source": "Pick up crate",
+    "zh": "拾取木箱"
+  },
+  {
+    "source": "Steal",
+    "zh": "行竊"
+  },
+  {
+    "source": "Steal vehicle",
+    "zh": "偷車"
+  },
+  {
+    "source": "Talk",
+    "zh": "交談"
+  },
+  {
+    "source": "[F1] All leave vehicle",
+    "zh": "[F1] 全員下車"
+  },
+  {
+    "source": "[F1] Lock door",
+    "zh": "[F1] 鎖門"
+  },
+  {
+    "source": "[F1] Unlock door",
+    "zh": "[F1] 開鎖"
+  },
+  {
+    "source": "[F1] Use medic-kit",
+    "zh": "[F1] 使用急救包"
+  },
+  {
+    "source": "[F2] Go to the mattresses",
+    "zh": "[F2] 進入戰備"
+  },
+  {
+    "source": "[F2] Reload",
+    "zh": "[F2] 重新裝彈"
+  },
+  {
+    "source": "[F3] Change All to Crouch",
+    "zh": "[F3] 全員蹲下"
+  },
+  {
+    "source": "[F3] Change to Crouch",
+    "zh": "[F3] 蹲下"
+  },
+  {
+    "source": "[F3] Change to Stand up",
+    "zh": "[F3] 站起來"
+  },
+  {
+    "source": "[F3] Put out contract",
+    "zh": "[F3] 發出懸賞"
+  },
+  {
+    "source": "[F4] Change to primary attack",
+    "zh": "[F4] 切換至主攻擊"
+  },
+  {
+    "source": "[F4] Change to secondary attack",
+    "zh": "[F4] 切換至副攻擊"
+  },
+  {
+    "source": "[F4] Toggle auto-attack",
+    "zh": "[F4] 切換自動攻擊"
+  },
+  {
+    "source": "[F4] Toggle whether liquor is used or not in the speak-easy",
+    "zh": "[F4] 切換地下酒吧是否供酒"
+  },
+  {
+    "source": "CASH",
+    "zh": "現金"
+  },
+  {
+    "source": "Chemicals",
+    "zh": "化學品"
+  },
+  {
+    "source": "Explosives",
+    "zh": "炸藥"
+  },
+  {
+    "source": "Health",
+    "zh": "生命值"
+  },
+  {
+    "source": "Skill Level Progress",
+    "zh": "技能等級進度"
+  },
+  {
+    "source": "[F4] Change all to primary attack",
+    "zh": "[F4] 全員切換至主攻擊"
+  },
+  {
+    "source": "[F5] Change to hold-fire",
+    "zh": "[F5] 停止開火"
+  },
+  {
+    "source": "Bribe civilian - Cost: $1000",
+    "zh": "賄賂平民，費用：$1000"
+  },
+  {
+    "source": "For $%d your unit will be blessed! (increases health)",
+    "zh": "支付 $%d 可讓你的單位接受祝福，提高生命值！"
+  },
+  {
+    "source": "For $%d your units will be blessed! (increases health)",
+    "zh": "支付 $%d 可讓你的部隊接受祝福，提高生命值！"
+  },
+  {
+    "source": "Health and Skill Level Progress.  Left Click For Details.",
+    "zh": "生命值與技能進度。按滑鼠左鍵查看資料。"
+  },
+  {
+    "source": "[F5] Change to auto-attack",
+    "zh": "[F5] 切換至自動攻擊"
+  },
+  {
+    "source": "[F2] Stand down",
+    "zh": "[F2] 解除戰備"
+  },
+  {
+    "source": "Chemicals - Delivered by the Arms Dealer",
+    "zh": "化學品：由軍火商送貨"
+  },
+  {
+    "source": "Dum-Dum Bullets - Delivered by the Arms Dealer",
+    "zh": "達姆彈：由軍火商送貨"
+  },
+  {
+    "source": "Explosive Bullets - Delivered by the Arms Dealer",
+    "zh": "爆裂彈：由軍火商送貨"
+  },
+  {
+    "source": "Explosives - Delivered by the Arms Dealer",
+    "zh": "炸藥：由軍火商送貨"
+  },
+  {
+    "source": "Liquor - Produced in the Distilleries",
+    "zh": "烈酒：由釀酒廠生產"
+  },
+  {
+    "source": "Medkits - Delivered by the Arms Dealer",
+    "zh": "急救包：由軍火商送貨"
+  },
+  {
+    "source": "Normal Bullets - Delivered by the Arms Dealer",
+    "zh": "普通子彈：由軍火商送貨"
+  },
+  {
+    "source": "Stolen Antiques - Stocked at the warehouses",
+    "zh": "失竊古董：存放在倉庫"
+  },
+  {
+    "source": "Stolen Goods - Delivered by the Pawn Shops",
+    "zh": "贓物：由當舖供貨"
+  },
+  {
+    "source": "Stolen Vehicle Spare-Parts - Provided by the Garages",
+    "zh": "失竊汽車零件：由車廠供貨"
+  },
+  {
+    "source": "Disable recruitment of %s",
+    "zh": "停止招募%s"
+  },
+  {
+    "source": "Embarrassing Pictures - Shot at the Hotels and Brothels",
+    "zh": "不雅照片：在旅館與妓院拍攝"
+  },
+  {
+    "source": "Luxury Food - Produced at the Import/Exports",
+    "zh": "高級食品：由進出口商生產"
+  },
+  {
+    "source": "Stolen Jewelry - Provided by the Jewelers",
+    "zh": "失竊珠寶：由珠寶商供貨"
+  },
+  {
+    "source": "Disarm bomb",
+    "zh": "拆除炸彈"
+  },
+  {
+    "source": "Fake Designer Clothes - Tailored in the Fashion Boutiques",
+    "zh": "仿冒名牌服飾：由時裝店製作"
+  },
+  {
+    "source": "I wanna talk to you!",
+    "zh": "我有話跟你說！"
+  },
+  {
+    "source": "Place timebomb",
+    "zh": "放置定時炸彈"
+  },
+  {
+    "source": "[F5] Change all to hold-fire",
+    "zh": "[F5] 全員停止開火"
+  },
+  {
+    "source": "Ammo",
+    "zh": "彈藥"
+  },
+  {
+    "source": "Kill Count",
+    "zh": "擊殺數"
+  },
+  {
+    "source": "Put out contract",
+    "zh": "發出懸賞"
+  },
+  {
+    "source": "Skill Count",
+    "zh": "技能數"
+  },
+  {
+    "source": "Antiques",
+    "zh": "古董"
+  },
+  {
+    "source": "Explosive Bullets",
+    "zh": "爆裂彈"
+  },
+  {
+    "source": "Liquor",
+    "zh": "烈酒"
+  },
+  {
+    "source": "Normal Bullets",
+    "zh": "普通子彈"
+  },
+  {
+    "source": "Stolen Goods",
+    "zh": "贓物"
+  },
+  {
+    "source": "Cash",
+    "zh": "現金"
+  },
+  {
+    "source": "Bodyguard",
+    "zh": "保鑣"
+  },
+  {
+    "source": "Pickup money",
+    "zh": "拾取金錢"
+  }
+]

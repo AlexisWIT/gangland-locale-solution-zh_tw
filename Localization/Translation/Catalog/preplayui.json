@@ -1,0 +1,1030 @@
+[
+  {
+    "source": "1/2",
+    "zh": "1/2"
+  },
+  {
+    "source": "1/4",
+    "zh": "1/4"
+  },
+  {
+    "source": "16 BIT",
+    "zh": "16 位元"
+  },
+  {
+    "source": "32 BIT",
+    "zh": "32 位元"
+  },
+  {
+    "source": "APPLY",
+    "zh": "套用"
+  },
+  {
+    "source": "Abort",
+    "zh": "中止"
+  },
+  {
+    "source": "Accelerate",
+    "zh": "加速"
+  },
+  {
+    "source": "Announcing game ONLINE and on LAN...",
+    "zh": "正在網際網路和區域網路上公告遊戲..."
+  },
+  {
+    "source": "Announcing game on LAN...",
+    "zh": "正在區域網路上公告遊戲..."
+  },
+  {
+    "source": "Area:",
+    "zh": "地區："
+  },
+  {
+    "source": "As the eldest of the brothers Romano was the natural leader when the brothers were children. He is an exceptional businessman and is someone people like to follow. His combat skills are excellent but his physical condition isn’t the best.",
+    "zh": "羅馬諾是長子，兄弟們從小就聽他的。他很有生意頭腦，大家也願意追隨他。他的戰鬥技巧出色，可惜體力不佳。"
+  },
+  {
+    "source": "BRIGHTNESS",
+    "zh": "亮度"
+  },
+  {
+    "source": "BUSINESS",
+    "zh": "經商"
+  },
+  {
+    "source": "Bad Leadership",
+    "zh": "領導力弱"
+  },
+  {
+    "source": "Best Weapon:",
+    "zh": "拿手武器："
+  },
+  {
+    "source": "Border Scroll Speed",
+    "zh": "畫面邊界捲動速度"
+  },
+  {
+    "source": "Boss Kills",
+    "zh": "擊倒的老大"
+  },
+  {
+    "source": "Brake / Reverse",
+    "zh": "煞車／倒車"
+  },
+  {
+    "source": "CANCEL",
+    "zh": "取消"
+  },
+  {
+    "source": "COLOR DEPTH",
+    "zh": "顏色深度"
+  },
+  {
+    "source": "COMBAT",
+    "zh": "戰鬥"
+  },
+  {
+    "source": "COMPLETED",
+    "zh": "已完成"
+  },
+  {
+    "source": "COMPLETED!",
+    "zh": "完成！"
+  },
+  {
+    "source": "CREATE GAME",
+    "zh": "建立遊戲"
+  },
+  {
+    "source": "Challenges:",
+    "zh": "挑戰："
+  },
+  {
+    "source": "Character Control",
+    "zh": "角色控制"
+  },
+  {
+    "source": "Civilians Killed",
+    "zh": "平民死亡數"
+  },
+  {
+    "source": "Computer",
+    "zh": "電腦"
+  },
+  {
+    "source": "Conquests:",
+    "zh": "征服："
+  },
+  {
+    "source": "Context Buttons",
+    "zh": "情境按鈕"
+  },
+  {
+    "source": "Crouch/Stand",
+    "zh": "蹲下／站起"
+  },
+  {
+    "source": "DEFAULT",
+    "zh": "預設"
+  },
+  {
+    "source": "DEFAULT KEYS",
+    "zh": "預設按鍵"
+  },
+  {
+    "source": "DIRECT3D",
+    "zh": "Direct3D"
+  },
+  {
+    "source": "DISCARD",
+    "zh": "放棄變更"
+  },
+  {
+    "source": "DISPLAY",
+    "zh": "顯示"
+  },
+  {
+    "source": "Define Selection Group",
+    "zh": "設定隊伍號碼"
+  },
+  {
+    "source": "Delete Profile",
+    "zh": "刪除玩家檔案"
+  },
+  {
+    "source": "Discard changes?",
+    "zh": "要放棄變更嗎？"
+  },
+  {
+    "source": "Drag Speed",
+    "zh": "拖曳速度"
+  },
+  {
+    "source": "EASY CAMPAIGN",
+    "zh": "簡單戰役"
+  },
+  {
+    "source": "Effects Volume",
+    "zh": "音效音量"
+  },
+  {
+    "source": "Enemy Kills",
+    "zh": "擊倒的敵人"
+  },
+  {
+    "source": "FULL",
+    "zh": "全部"
+  },
+  {
+    "source": "Families:",
+    "zh": "家族："
+  },
+  {
+    "source": "First To Die",
+    "zh": "最先死亡"
+  },
+  {
+    "source": "Fixed Keys",
+    "zh": "固定按鍵"
+  },
+  {
+    "source": "Force Attack",
+    "zh": "強制攻擊"
+  },
+  {
+    "source": "Force Select",
+    "zh": "強制選取"
+  },
+  {
+    "source": "GAMES",
+    "zh": "遊戲"
+  },
+  {
+    "source": "GAMMA CORRECTION",
+    "zh": "Gamma 校正"
+  },
+  {
+    "source": "GENERAL",
+    "zh": "一般"
+  },
+  {
+    "source": "GRAPHICS",
+    "zh": "畫面"
+  },
+  {
+    "source": "General Control",
+    "zh": "一般操作"
+  },
+  {
+    "source": "HALL OF SHAME",
+    "zh": "敗者名單"
+  },
+  {
+    "source": "HARD CAMPAIGN",
+    "zh": "困難戰役"
+  },
+  {
+    "source": "HIGH",
+    "zh": "高"
+  },
+  {
+    "source": "Initializing Network...",
+    "zh": "正在啟動網路..."
+  },
+  {
+    "source": "Invert",
+    "zh": "反轉"
+  },
+  {
+    "source": "Invert Drag",
+    "zh": "反轉拖曳方向"
+  },
+  {
+    "source": "Invert Rotation",
+    "zh": "反轉旋轉方向"
+  },
+  {
+    "source": "Invert X",
+    "zh": "反轉 X 軸"
+  },
+  {
+    "source": "Invert Y",
+    "zh": "反轉 Y 軸"
+  },
+  {
+    "source": "JOIN",
+    "zh": "加入"
+  },
+  {
+    "source": "JOIN GAME",
+    "zh": "加入遊戲"
+  },
+  {
+    "source": "KEYBOARD",
+    "zh": "鍵盤"
+  },
+  {
+    "source": "KILLS",
+    "zh": "擊殺數"
+  },
+  {
+    "source": "KILLS'N'SKILLS",
+    "zh": "擊殺與技能"
+  },
+  {
+    "source": "Keybindings for profile",
+    "zh": "玩家檔案的按鍵設定"
+  },
+  {
+    "source": "Killed By Vincenzo",
+    "zh": "被文森佐殺死"
+  },
+  {
+    "source": "LAN",
+    "zh": "區域網路"
+  },
+  {
+    "source": "LIGHTPOSTS",
+    "zh": "路燈"
+  },
+  {
+    "source": "LOW",
+    "zh": "低"
+  },
+  {
+    "source": "Leadership",
+    "zh": "領導"
+  },
+  {
+    "source": "Loading data...",
+    "zh": "正在載入資料..."
+  },
+  {
+    "source": "Low Accuracy",
+    "zh": "命中率低"
+  },
+  {
+    "source": "Low Hitpoints",
+    "zh": "生命值低"
+  },
+  {
+    "source": "Low Stamina",
+    "zh": "耐力低"
+  },
+  {
+    "source": "MAP NAME",
+    "zh": "地圖名稱"
+  },
+  {
+    "source": "MEDIUM",
+    "zh": "中"
+  },
+  {
+    "source": "MIRRORS",
+    "zh": "鏡面效果"
+  },
+  {
+    "source": "MOST",
+    "zh": "大部分"
+  },
+  {
+    "source": "MOUSE",
+    "zh": "滑鼠"
+  },
+  {
+    "source": "MULTIPLAYER",
+    "zh": "多人遊戲"
+  },
+  {
+    "source": "Mario is the second eldest of the brothers and by far the most righteous. He’s a driven businessman and is known for his authoritative presence.  He is not the best fighter of the four but he does know how to use a gun if necessary.",
+    "zh": "馬里奧排行老二，是兄弟中最有正義感的一個。他做生意很有衝勁，說話也有分量。雖然不是四人中最能打的，必要時他也會用槍。"
+  },
+  {
+    "source": "Master Volume",
+    "zh": "主音量"
+  },
+  {
+    "source": "Master Volume Down",
+    "zh": "降低主音量"
+  },
+  {
+    "source": "Master Volume Up",
+    "zh": "提高主音量"
+  },
+  {
+    "source": "Move Camera",
+    "zh": "移動視角"
+  },
+  {
+    "source": "Music Volume",
+    "zh": "音樂音量"
+  },
+  {
+    "source": "NAME",
+    "zh": "名稱"
+  },
+  {
+    "source": "NEW",
+    "zh": "新增"
+  },
+  {
+    "source": "NO",
+    "zh": "否"
+  },
+  {
+    "source": "NONE",
+    "zh": "無"
+  },
+  {
+    "source": "NORMAL CAMPAIGN",
+    "zh": "普通戰役"
+  },
+  {
+    "source": "NOT COMPLETED!",
+    "zh": "尚未完成！"
+  },
+  {
+    "source": "Name:",
+    "zh": "名稱："
+  },
+  {
+    "source": "OFF",
+    "zh": "關"
+  },
+  {
+    "source": "ON",
+    "zh": "開"
+  },
+  {
+    "source": "ONLINE",
+    "zh": "網際網路"
+  },
+  {
+    "source": "OPENGL",
+    "zh": "OpenGL"
+  },
+  {
+    "source": "OPTIONS",
+    "zh": "選項"
+  },
+  {
+    "source": "OVERALL DETAIL LEVEL",
+    "zh": "整體細節"
+  },
+  {
+    "source": "Open",
+    "zh": "開啟"
+  },
+  {
+    "source": "P/W",
+    "zh": "密碼"
+  },
+  {
+    "source": "PARTICLE EFFECTS",
+    "zh": "煙霧與火花特效"
+  },
+  {
+    "source": "PING",
+    "zh": "回應時間"
+  },
+  {
+    "source": "PLAY",
+    "zh": "開始遊戲"
+  },
+  {
+    "source": "PLAYERS",
+    "zh": "玩家"
+  },
+  {
+    "source": "PROFILE",
+    "zh": "玩家檔案"
+  },
+  {
+    "source": "Password:",
+    "zh": "密碼："
+  },
+  {
+    "source": "Players on server:",
+    "zh": "伺服器上的玩家："
+  },
+  {
+    "source": "Press a key or ESC to cancel",
+    "zh": "請按下要設定的鍵，或按 Esc 取消"
+  },
+  {
+    "source": "Primary Skill:",
+    "zh": "主要技能："
+  },
+  {
+    "source": "Profile Name",
+    "zh": "玩家檔案名稱"
+  },
+  {
+    "source": "RANK",
+    "zh": "排名"
+  },
+  {
+    "source": "REFRESH LAN",
+    "zh": "更新區域網路清單"
+  },
+  {
+    "source": "REFRESH ONLINE",
+    "zh": "更新網路清單"
+  },
+  {
+    "source": "REFRESH RATE",
+    "zh": "畫面更新率"
+  },
+  {
+    "source": "RENDERER",
+    "zh": "繪圖器"
+  },
+  {
+    "source": "RESOLUTION",
+    "zh": "解析度"
+  },
+  {
+    "source": "Reload",
+    "zh": "重新裝彈"
+  },
+  {
+    "source": "Rotate Camera",
+    "zh": "旋轉視角"
+  },
+  {
+    "source": "Rotate Camera 90 Clockwise",
+    "zh": "視角順時針轉 90 度"
+  },
+  {
+    "source": "Rotate Camera 90 Counter Clockwise",
+    "zh": "視角逆時針轉 90 度"
+  },
+  {
+    "source": "Rotate Clockwise",
+    "zh": "順時針旋轉"
+  },
+  {
+    "source": "Rotation Speed",
+    "zh": "旋轉速度"
+  },
+  {
+    "source": "SELECT",
+    "zh": "選取"
+  },
+  {
+    "source": "SERVER NAME",
+    "zh": "伺服器名稱"
+  },
+  {
+    "source": "SHADOWS",
+    "zh": "影子"
+  },
+  {
+    "source": "SHOTS",
+    "zh": "射擊效果"
+  },
+  {
+    "source": "SIMPLE",
+    "zh": "簡易"
+  },
+  {
+    "source": "SINGLEPLAYER",
+    "zh": "單人遊戲"
+  },
+  {
+    "source": "SOME",
+    "zh": "部分"
+  },
+  {
+    "source": "SOUND",
+    "zh": "音效"
+  },
+  {
+    "source": "Searching LAN...",
+    "zh": "正在搜尋區域網路..."
+  },
+  {
+    "source": "Secondary Skill:",
+    "zh": "次要技能："
+  },
+  {
+    "source": "Select Selection Group",
+    "zh": "選取指定隊伍"
+  },
+  {
+    "source": "Sensitivity",
+    "zh": "靈敏度"
+  },
+  {
+    "source": "Servername:",
+    "zh": "伺服器名稱："
+  },
+  {
+    "source": "Setup:",
+    "zh": "配置："
+  },
+  {
+    "source": "Shotgun",
+    "zh": "霰彈槍"
+  },
+  {
+    "source": "Show Game Statistics",
+    "zh": "顯示遊戲統計"
+  },
+  {
+    "source": "Show Stamina",
+    "zh": "顯示耐力"
+  },
+  {
+    "source": "Sniper Rifle",
+    "zh": "狙擊槍"
+  },
+  {
+    "source": "Sonny is the wild child in the family. His love for guns and his aggressive nature makes him a frightening opponent but also makes it difficult for him to find good men. He’s a fairly good businessman and has excellent stamina.",
+    "zh": "桑尼是家裡的野小子。他愛槍又好鬥，是令人畏懼的對手，卻也因此很難招到好手。他很會做生意，耐力更是一流。"
+  },
+  {
+    "source": "Speech Volume",
+    "zh": "語音音量"
+  },
+  {
+    "source": "Starting up...",
+    "zh": "正在啟動..."
+  },
+  {
+    "source": "Status:",
+    "zh": "狀態："
+  },
+  {
+    "source": "TAKEOVERS",
+    "zh": "接管次數"
+  },
+  {
+    "source": "TEXTURE RESOLUTION",
+    "zh": "表面圖像解析度"
+  },
+  {
+    "source": "Team0",
+    "zh": "隊伍 0"
+  },
+  {
+    "source": "Team1",
+    "zh": "隊伍 1"
+  },
+  {
+    "source": "Team2",
+    "zh": "隊伍 2"
+  },
+  {
+    "source": "Team3",
+    "zh": "隊伍 3"
+  },
+  {
+    "source": "Team4",
+    "zh": "隊伍 4"
+  },
+  {
+    "source": "Team5",
+    "zh": "隊伍 5"
+  },
+  {
+    "source": "Team6",
+    "zh": "隊伍 6"
+  },
+  {
+    "source": "Team7",
+    "zh": "隊伍 7"
+  },
+  {
+    "source": "Team8",
+    "zh": "隊伍 8"
+  },
+  {
+    "source": "Team9",
+    "zh": "隊伍 9"
+  },
+  {
+    "source": "Telephone",
+    "zh": "電話"
+  },
+  {
+    "source": "The renderer has been changed. You need to restart the game for this to take effect.",
+    "zh": "繪圖器已變更。重新啟動遊戲後才會生效。"
+  },
+  {
+    "source": "Time remaining : %d seconds",
+    "zh": "剩餘時間：%d 秒"
+  },
+  {
+    "source": "Toggle Secondary Attack",
+    "zh": "切換副攻擊"
+  },
+  {
+    "source": "Toggle Select",
+    "zh": "切換選取狀態"
+  },
+  {
+    "source": "Tommy Gun",
+    "zh": "湯普森衝鋒槍"
+  },
+  {
+    "source": "Turn Left",
+    "zh": "向左轉"
+  },
+  {
+    "source": "Turn Right",
+    "zh": "向右轉"
+  },
+  {
+    "source": "Turn Selected Characters Backward",
+    "zh": "讓選取的角色向後轉"
+  },
+  {
+    "source": "Turn Selected Characters Forward",
+    "zh": "讓選取的角色面向前方"
+  },
+  {
+    "source": "Turn Selected Characters Left",
+    "zh": "讓選取的角色向左轉"
+  },
+  {
+    "source": "Turn Selected Characters Right",
+    "zh": "讓選取的角色向右轉"
+  },
+  {
+    "source": "Two Tommy Guns",
+    "zh": "雙持湯普森衝鋒槍"
+  },
+  {
+    "source": "Type:",
+    "zh": "類型："
+  },
+  {
+    "source": "UNASSIGNED",
+    "zh": "未指定"
+  },
+  {
+    "source": "UNNAMED",
+    "zh": "未命名"
+  },
+  {
+    "source": "Underboss Kills",
+    "zh": "擊倒的副手"
+  },
+  {
+    "source": "Updating online serverlist...",
+    "zh": "正在更新線上伺服器清單..."
+  },
+  {
+    "source": "Use MedKit",
+    "zh": "使用急救包"
+  },
+  {
+    "source": "VERSION",
+    "zh": "版本"
+  },
+  {
+    "source": "Vehicle Control",
+    "zh": "車輛控制"
+  },
+  {
+    "source": "Victories",
+    "zh": "勝利次數"
+  },
+  {
+    "source": "Volume Down",
+    "zh": "降低音量"
+  },
+  {
+    "source": "Volume Up",
+    "zh": "提高音量"
+  },
+  {
+    "source": "WINS",
+    "zh": "勝場"
+  },
+  {
+    "source": "Warning!  The keybinding for:\"%s\" will be cleared!   Proceed?",
+    "zh": "警告！「%s」的按鍵設定將被清除。要繼續嗎？"
+  },
+  {
+    "source": "Weakness:",
+    "zh": "弱點："
+  },
+  {
+    "source": "YES",
+    "zh": "是"
+  },
+  {
+    "source": "Your display settings has been reconfigured. Do you want to keep these settings?",
+    "zh": "顯示設定已變更。要保留新設定嗎？"
+  },
+  {
+    "source": "empty",
+    "zh": "空"
+  },
+  {
+    "source": "seductions",
+    "zh": "誘惑次數"
+  },
+  {
+    "source": "CREDITS",
+    "zh": "製作人員"
+  },
+  {
+    "source": "Cash (Peak)",
+    "zh": "現金最高紀錄"
+  },
+  {
+    "source": "Contracts Completed",
+    "zh": "已完成的委託"
+  },
+  {
+    "source": "Int. Conn. Offers Completed",
+    "zh": "已完成的國際交易"
+  },
+  {
+    "source": "Take Overs (Peak)",
+    "zh": "接管數最高紀錄"
+  },
+  {
+    "source": "Connecting to server...",
+    "zh": "正在連線至伺服器..."
+  },
+  {
+    "source": "Favor Henchman",
+    "zh": "幫忙獲得的打手"
+  },
+  {
+    "source": "Keybinding: \"%s\" is not possible!",
+    "zh": "無法設定按鍵「%s」！"
+  },
+  {
+    "source": "Toggle Boss Detail View",
+    "zh": "切換老大資料"
+  },
+  {
+    "source": "Version:",
+    "zh": "版本："
+  },
+  {
+    "source": "Businesses Lost",
+    "zh": "失去的商家"
+  },
+  {
+    "source": "Connection failed!",
+    "zh": "連線失敗！"
+  },
+  {
+    "source": "Connection lost!",
+    "zh": "連線中斷！"
+  },
+  {
+    "source": "Connection problems: Kicking client(s) in %ds...",
+    "zh": "連線異常，將於 %d 秒後移除玩家..."
+  },
+  {
+    "source": "Host enumeration failed!",
+    "zh": "無法取得主機清單！"
+  },
+  {
+    "source": "LOCKED",
+    "zh": "已鎖定"
+  },
+  {
+    "source": "Loading",
+    "zh": "載入中"
+  },
+  {
+    "source": "Men Lost",
+    "zh": "損失的人手"
+  },
+  {
+    "source": "Mouse settings for profile",
+    "zh": "玩家檔案的滑鼠設定"
+  },
+  {
+    "source": "Press ESC to return to the menu",
+    "zh": "按 Esc 返回選單"
+  },
+  {
+    "source": "Selected Multiplayer Boss",
+    "zh": "多人遊戲選用的老大"
+  },
+  {
+    "source": "Toggle Rotation",
+    "zh": "切換旋轉"
+  },
+  {
+    "source": "Unlocked Super Units",
+    "zh": "已解鎖的超級單位"
+  },
+  {
+    "source": "You were kicked from the game",
+    "zh": "你已被移出遊戲"
+  },
+  {
+    "source": "Your Serial-Key is invalid!",
+    "zh": "你的遊戲序號無效！"
+  },
+  {
+    "source": "MP Wins:",
+    "zh": "多人勝場："
+  },
+  {
+    "source": "SP Challenges:",
+    "zh": "單人挑戰："
+  },
+  {
+    "source": "SP Conquests:",
+    "zh": "單人征服："
+  },
+  {
+    "source": "Show/Hide Console",
+    "zh": "顯示／隱藏控制台"
+  },
+  {
+    "source": "Toggle Bullet Type",
+    "zh": "切換彈藥種類"
+  },
+  {
+    "source": "Underbosses:",
+    "zh": "副手："
+  },
+  {
+    "source": "SP Total XP:",
+    "zh": "單人總經驗值："
+  },
+  {
+    "source": "Favor Bouncer",
+    "zh": "幫忙獲得的保鑣"
+  },
+  {
+    "source": "Connection problems: Waiting for server to kick player in about %d s...",
+    "zh": "連線異常，正在等候伺服器移除玩家，約需 %d 秒..."
+  },
+  {
+    "source": "Enter Serial Key",
+    "zh": "輸入遊戲序號"
+  },
+  {
+    "source": "Exit",
+    "zh": "離開"
+  },
+  {
+    "source": "Family Units",
+    "zh": "家族成員"
+  },
+  {
+    "source": "LAST CONQUEST RESULT",
+    "zh": "上次征服結果"
+  },
+  {
+    "source": "LAST CONQUEST RESULTS",
+    "zh": "上次征服統計"
+  },
+  {
+    "source": "Proceed",
+    "zh": "繼續"
+  },
+  {
+    "source": "Quit current session?",
+    "zh": "要離開這場遊戲嗎？"
+  },
+  {
+    "source": "Super Units",
+    "zh": "超級單位"
+  },
+  {
+    "source": "born",
+    "zh": "出生"
+  },
+  {
+    "source": "died",
+    "zh": "死亡"
+  },
+  {
+    "source": "<NOT SUPPORTED>",
+    "zh": "<不支援>"
+  },
+  {
+    "source": "Killed By Police",
+    "zh": "被警察殺死"
+  },
+  {
+    "source": "You went out of sync",
+    "zh": "遊戲資料不同步"
+  },
+  {
+    "source": "Blocked Slots:",
+    "zh": "已封鎖的名額："
+  },
+  {
+    "source": "Deaths:",
+    "zh": "死亡次數："
+  },
+  {
+    "source": "LIGHTING",
+    "zh": "光照"
+  },
+  {
+    "source": "CASH",
+    "zh": "現金"
+  },
+  {
+    "source": "QUIT",
+    "zh": "離開遊戲"
+  },
+  {
+    "source": "WARNING!  All existing keybindings will be set to default values. Proceed?",
+    "zh": "警告！所有按鍵設定都會還原為預設值。要繼續嗎？"
+  },
+  {
+    "source": "Angelo is the youngest and the most charismatic of the brothers. He has a gentle nature, and doesn’t believe in violence, but will defend his interests if necessary. He’s a good businessman and a competent leader.",
+    "zh": "安傑洛年紀最小，卻最有魅力。他性情溫和，不喜歡動武，但有必要時也會保護自己的利益。他既是精明的商人，也有本事領導眾人。"
+  },
+  {
+    "source": "Business",
+    "zh": "經商"
+  },
+  {
+    "source": "Cancel",
+    "zh": "取消"
+  },
+  {
+    "source": "Combat",
+    "zh": "戰鬥"
+  },
+  {
+    "source": "Hall Of Shame",
+    "zh": "敗者名單"
+  },
+  {
+    "source": "OK",
+    "zh": "確定"
+  },
+  {
+    "source": "Slots:",
+    "zh": "名額："
+  },
+  {
+    "source": "kills",
+    "zh": "擊殺數"
+  },
+  {
+    "source": "XP:",
+    "zh": "經驗值："
+  },
+  {
+    "source": "Are you sure you want to QUIT Gangland?",
+    "zh": "確定要離開 Gangland 嗎？"
+  },
+  {
+    "source": "Enter Password",
+    "zh": "輸入密碼"
+  },
+  {
+    "source": "The password is incorrect!",
+    "zh": "密碼錯誤！"
+  }
+]

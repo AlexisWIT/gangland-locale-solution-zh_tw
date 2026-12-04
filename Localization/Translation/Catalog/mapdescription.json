@@ -1,0 +1,350 @@
+[
+  {
+    "source": "Aaron Dempsky",
+    "zh": "亞倫・登普斯基"
+  },
+  {
+    "source": "Bazooka",
+    "zh": "火箭筒"
+  },
+  {
+    "source": "Bodyguard",
+    "zh": "貼身保鑣"
+  },
+  {
+    "source": "Bomber",
+    "zh": "爆破手"
+  },
+  {
+    "source": "Businessman",
+    "zh": "商人"
+  },
+  {
+    "source": "Cental Area",
+    "zh": "中區"
+  },
+  {
+    "source": "Central Park",
+    "zh": "中央公園"
+  },
+  {
+    "source": "Challenge",
+    "zh": "挑戰"
+  },
+  {
+    "source": "Conquest",
+    "zh": "征服"
+  },
+  {
+    "source": "Entire Area",
+    "zh": "全區"
+  },
+  {
+    "source": "Final",
+    "zh": "最終決戰"
+  },
+  {
+    "source": "Kidnapping!",
+    "zh": "綁架！"
+  },
+  {
+    "source": "Little Italy",
+    "zh": "小義大利"
+  },
+  {
+    "source": "Meeting Vincenzo",
+    "zh": "與文森佐會面"
+  },
+  {
+    "source": "Ninja",
+    "zh": "忍者"
+  },
+  {
+    "source": "No Safehouse",
+    "zh": "無據點"
+  },
+  {
+    "source": "North Area",
+    "zh": "北區"
+  },
+  {
+    "source": "Northeast Area",
+    "zh": "東北區"
+  },
+  {
+    "source": "Northwest Area",
+    "zh": "西北區"
+  },
+  {
+    "source": "O'Hara",
+    "zh": "歐哈拉"
+  },
+  {
+    "source": "Own Safehouse",
+    "zh": "自有據點"
+  },
+  {
+    "source": "Romano",
+    "zh": "羅馬諾"
+  },
+  {
+    "source": "Set Map Name In Inifile",
+    "zh": "請在 INI 檔設定地圖名稱"
+  },
+  {
+    "source": "Sonny",
+    "zh": "桑尼"
+  },
+  {
+    "source": "South West Area",
+    "zh": "西南區"
+  },
+  {
+    "source": "South and Cental Area",
+    "zh": "南區與中區"
+  },
+  {
+    "source": "Suburbs",
+    "zh": "郊區"
+  },
+  {
+    "source": "The Docks",
+    "zh": "碼頭區"
+  },
+  {
+    "source": "The Strip",
+    "zh": "賭城大道"
+  },
+  {
+    "source": "Tom Jones",
+    "zh": "湯姆・瓊斯"
+  },
+  {
+    "source": "Tragedy",
+    "zh": "悲劇"
+  },
+  {
+    "source": "Vacation",
+    "zh": "假期"
+  },
+  {
+    "source": "Vincenzo Safehouse",
+    "zh": "文森佐的據點"
+  },
+  {
+    "source": "Black Widow",
+    "zh": "黑寡婦"
+  },
+  {
+    "source": "CHALLENGE 1",
+    "zh": "挑戰 1"
+  },
+  {
+    "source": "CHALLENGE 10",
+    "zh": "挑戰 10"
+  },
+  {
+    "source": "CHALLENGE 11",
+    "zh": "挑戰 11"
+  },
+  {
+    "source": "CHALLENGE 12",
+    "zh": "挑戰 12"
+  },
+  {
+    "source": "CHALLENGE 2",
+    "zh": "挑戰 2"
+  },
+  {
+    "source": "CHALLENGE 3",
+    "zh": "挑戰 3"
+  },
+  {
+    "source": "CHALLENGE 4",
+    "zh": "挑戰 4"
+  },
+  {
+    "source": "CHALLENGE 5",
+    "zh": "挑戰 5"
+  },
+  {
+    "source": "CHALLENGE 6",
+    "zh": "挑戰 6"
+  },
+  {
+    "source": "CHALLENGE 7",
+    "zh": "挑戰 7"
+  },
+  {
+    "source": "CHALLENGE 8",
+    "zh": "挑戰 8"
+  },
+  {
+    "source": "CHALLENGE 9",
+    "zh": "挑戰 9"
+  },
+  {
+    "source": "CONQUEST 1",
+    "zh": "征服 1"
+  },
+  {
+    "source": "CONQUEST 10",
+    "zh": "征服 10"
+  },
+  {
+    "source": "CONQUEST 11",
+    "zh": "征服 11"
+  },
+  {
+    "source": "CONQUEST 12",
+    "zh": "征服 12"
+  },
+  {
+    "source": "CONQUEST 13",
+    "zh": "征服 13"
+  },
+  {
+    "source": "CONQUEST 14",
+    "zh": "征服 14"
+  },
+  {
+    "source": "CONQUEST 15",
+    "zh": "征服 15"
+  },
+  {
+    "source": "CONQUEST 16",
+    "zh": "征服 16"
+  },
+  {
+    "source": "CONQUEST 2",
+    "zh": "征服 2"
+  },
+  {
+    "source": "CONQUEST 3",
+    "zh": "征服 3"
+  },
+  {
+    "source": "CONQUEST 4",
+    "zh": "征服 4"
+  },
+  {
+    "source": "CONQUEST 5",
+    "zh": "征服 5"
+  },
+  {
+    "source": "CONQUEST 6",
+    "zh": "征服 6"
+  },
+  {
+    "source": "CONQUEST 7",
+    "zh": "征服 7"
+  },
+  {
+    "source": "CONQUEST 8",
+    "zh": "征服 8"
+  },
+  {
+    "source": "CONQUEST 9",
+    "zh": "征服 9"
+  },
+  {
+    "source": "$1,000,000!",
+    "zh": "一百萬美元！"
+  },
+  {
+    "source": "All Buildings",
+    "zh": "所有建築"
+  },
+  {
+    "source": "Marlon Twins",
+    "zh": "馬龍・崔恩斯"
+  },
+  {
+    "source": "TEST",
+    "zh": "測試"
+  },
+  {
+    "source": "TEST MAP",
+    "zh": "測試地圖"
+  },
+  {
+    "source": "A New Friend",
+    "zh": "新朋友"
+  },
+  {
+    "source": "Kill 'em All!",
+    "zh": "一個不留！"
+  },
+  {
+    "source": "MULTIPLAYER CONQUEST",
+    "zh": "多人征服戰"
+  },
+  {
+    "source": "Streetgirls Missing",
+    "zh": "街頭女郎失蹤了"
+  },
+  {
+    "source": "North And Central Area",
+    "zh": "北區與中區"
+  },
+  {
+    "source": "North And Central Area I",
+    "zh": "北區與中區 I"
+  },
+  {
+    "source": "North And Central Area II",
+    "zh": "北區與中區 II"
+  },
+  {
+    "source": "Central Area",
+    "zh": "中區"
+  },
+  {
+    "source": "Five Too Many",
+    "zh": "多了五個"
+  },
+  {
+    "source": "Four Gangs, One Picnic",
+    "zh": "四個幫派，一場野餐"
+  },
+  {
+    "source": "MULTIPLAYER SHOOTOUT",
+    "zh": "多人槍戰"
+  },
+  {
+    "source": "Party Of Two",
+    "zh": "兩人派對"
+  },
+  {
+    "source": "Seven Must Die",
+    "zh": "七人必死"
+  },
+  {
+    "source": "South And Central Area",
+    "zh": "南區與中區"
+  },
+  {
+    "source": "Assassin",
+    "zh": "刺客"
+  },
+  {
+    "source": "Big Mamma",
+    "zh": "大媽"
+  },
+  {
+    "source": "Infiltrator",
+    "zh": "滲透者"
+  },
+  {
+    "source": "Sniper",
+    "zh": "狙擊手"
+  },
+  {
+    "source": "Super Bouncer",
+    "zh": "超級保鑣"
+  },
+  {
+    "source": "Thief",
+    "zh": "小偷"
+  }
+]
