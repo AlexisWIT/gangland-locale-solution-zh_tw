@@ -23,7 +23,8 @@ function collect(archive, entries) {
 if (fs.existsSync(output)) throw Error(`Refusing to overwrite an existing translation workspace: ${output}`);
 collect('locale', readEntries(fs.readFileSync(path.join(data, 'locale.lfm')), name => ['default.lcl', 'settings.ini'].includes(name)));
 const references = readReferences(data);
-for (const [archive, entries] of Object.entries(references)) collect(archive, entries);
+collect('text', references.text);
+collect('maps', references.maps);
 
 const locale = files.get(path.join('Reference', 'locale', 'default.lcl'));
 if (!locale) throw Error('Missing default locale catalogue');

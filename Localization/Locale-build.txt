@@ -36,10 +36,12 @@ Copy both generated .lfm files into Data. Keep chinesebig5 selected in
 config\system.ini. To undo, close the game and restore the two saved files.
 Do not copy the JSON worksheets or the OpenType build input into Data.
 
-The 17 worksheets cover all 2,726 localizable stock records plus 25 lookup keys
-from the hint, speech, and map INIs. Keep the stock Data\text.lfm and maps.lfm
-available when building. English keys that differ in spacing or punctuation
-can select different translations.
+The 18 worksheets cover all 2,726 localizable stock records, 25 keys from the
+hint, speech, and map INIs, and 61 campaign starting-point dialog entries.
+Keep the stock text.lfm, maps.lfm, and lua.lfm in Data when building.
+The savepoint worksheet includes the first menu option and the 57 checkpoint
+titles passed to autosave by campaign and shared mission scripts. English keys
+that differ in spacing or punctuation can select different translations.
 Credited names and company names retain their spelling where appropriate. The
 11 asset-filename records are not prose and are preserved. Voice audio, text
 baked into images, and strings that bypass the catalogue are outside this pack.

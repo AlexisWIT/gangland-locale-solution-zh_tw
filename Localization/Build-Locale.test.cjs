@@ -3,7 +3,9 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { compileLocale } = require('./Build-Locale.cjs');
 const { packLocale, readEntries } = require('./Lfm.cjs');
-const { supplementLocale } = require('./Runtime-Locale.cjs');
+const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
+const fs = require('node:fs');
+const path = require('node:path');
 
 test('preserves legacy lookup bytes, existing overrides and asset paths alongside UTF-8', () => {
     const raw = Buffer.from('menu\r\nIt\x92s %s\r\n\r\n\r\nmenu\r\nAlt\r\nOther\r\n\r\nmenu\r\nBack\r\n\r\n\r\nfilename\r\nicon.png\r\n\r\n\r\n', 'latin1');
@@ -74,4 +76,22 @@ test('compiles exact INI keys once and preserves the pause menu heading delimite
     ]));
     rows[0].zh = '裝彈！';
     assert.throws(() => compileLocale(base, catalogs), /Missing hint heading or body/);
+});
+
+const gameData = path.join(__dirname, '..', 'Data');
+test('campaign dialog uses the engine categories and the original autosave title bytes', {
+    skip: ['text', 'maps', 'lua'].some(name => !fs.existsSync(path.join(gameData, name + '.lfm'))),
+}, () => {
+    const { campaign } = readReferences(gameData);
+    const catalog = category => require('./Translation/Catalog/' + category + '.json');
+    const titles = campaign.filter(([category]) => category === 'savepoint').map(([, key]) => key);
+    assert.deepEqual(new Set(titles), new Set(catalog('savepoint').map(row => row.source)));
+    for (const pair of [
+        ['ingameui', 'Choose starting point:'], ['preplayui', 'BACK'], ['preplayui', 'START'],
+        ['savepoint', 'Start from the beginning'], ['savepoint', 'Got the Bistro'],
+        ['savepoint', 'First enemy kill!'], ['savepoint', 'Xzavier Fernand\xe9z must die!'],
+    ]) {
+        assert.ok(campaign.some(([category, key]) => category === pair[0] && key === pair[1]), pair.join(' / '));
+    }
+    assert.equal(new Set(titles).size, 58);
 });

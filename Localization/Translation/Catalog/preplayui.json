@@ -1026,5 +1026,13 @@
   {
     "source": "The password is incorrect!",
     "zh": "密碼錯誤！"
+  },
+  {
+    "source": "BACK",
+    "zh": "返回"
+  },
+  {
+    "source": "START",
+    "zh": "開始"
   }
 ]
