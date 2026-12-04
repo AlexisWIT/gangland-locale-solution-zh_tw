@@ -1,6 +1,6 @@
 # GangLand - Locale Solution (zh_TW)
 
-This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [17 translation worksheets](./Localization/Translation/Catalog) cover all 2,726 localizable catalogue entries, from menu buttons to mission briefings and dialogue. A UTF-8 reader patch lets translators write plain Chinese; a companion font pack supplies the characters the original game cannot draw. Voice audio and text baked into images are not translated.
+This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [17 translation worksheets](./Localization/Translation/Catalog) cover all 2,726 localizable stock catalogue entries plus 25 English keys found in the game's hint, speech, and map files. A UTF-8 reader patch lets translators write plain Chinese; a companion font pack supplies the characters the original game cannot draw. Voice audio and text baked into images are not translated.
 
 **Requirements:** Your own Gangland 1.4 GOG installation, Node.js 22, and Windows PowerShell. Place `Localization` alongside `GangLand.exe` and the game's `Data` directory. Run the commands below in PowerShell **from the game directory**. No `npm install` or system font installation is needed.
 
@@ -17,7 +17,9 @@ The destination **must not already exist**. Without an argument the script targe
 - `Catalog\*.json`: UTF-8 worksheets grouped by category, with English `source` keys and blank `zh` fields.
 - `Reference\`: the original locale catalogue and settings, plus selected speech, hint, popup, and map INIs for context.
 
-The builder always reads `Localization\Translation`, **not** the comparison export. Edit only `zh` in the working worksheets. Keep `source` and any `originalOverride` unchanged; a blank `zh` uses the stock wording. Preserve placeholders such as `%s`, `%d`, `%1` and shortcuts such as `[F1]`. Where the source contains `\\n` in JSON, keep that notation in the translation: the builder converts it to the game's `&#10;` line break. Do not insert physical line breaks in a value.
+The builder reads the worksheets in `Localization\Translation` and the exact English lookup keys from the stock `Data\text.lfm` and `Data\maps.lfm`. Edit only `zh` in the working worksheets. Keep `source` and any `originalOverride` unchanged; a blank `zh` uses the stock wording. Preserve placeholders such as `%s`, `%d`, `%1` and shortcuts such as `[F1]`. Where the source contains `\\n` in JSON, keep that notation in the translation: the builder converts it to the game's `&#10;` line break. Do not insert physical line breaks in a value.
+
+In `hint.json`, keep a colon between the heading and the instruction, for example `彈藥：隨時注意彈藥存量！`. The builder writes an ASCII colon and space there so the pause menu can split the two fields. Similar English rows can belong to different missions. Keep each exact spelling, including repeated spaces, and update both translations when their wording should match.
 
 ## Build the locale and companion fonts
 

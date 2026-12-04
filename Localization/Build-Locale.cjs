@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { randomUUID } = require('node:crypto');
 const { readEntries, packLocale, decodeEnglish } = require('./Lfm.cjs');
+const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
 
 function tokens(text) {
     const format = text.match(/%%|%[sdiufxX]/g) || [];
@@ -46,8 +47,15 @@ function compileLocale(original, catalogs) {
                     throw Error(`Translation must be one line of BMP text: ${category}: ${source}`);
                 }
                 if (tokens(zh) !== tokens(source)) throw Error(`Placeholder or shortcut mismatch: ${category}: ${source}`);
+                let display = zh;
+                if (category === 'hint' && source.includes(':')) {
+                    // The pause menu splits the translated string at its first ASCII colon.
+                    const parts = /^([^:：]+)[:：] *(.*)$/u.exec(zh);
+                    if (!parts || !parts[1].trim() || !parts[2].trim()) throw Error(`Missing hint heading or body: ${source}`);
+                    display = parts[1].trimEnd() + ': ' + parts[2];
+                }
                 // Keep LCL records on one physical line; the font reader renders &#10; as a line feed.
-                lines[i + 2] = Buffer.from(zh.replaceAll('\\n', '&#10;'), 'utf8').toString('latin1');
+                lines[i + 2] = Buffer.from(display.replaceAll('\\n', '&#10;'), 'utf8').toString('latin1');
                 counts.set(category, (counts.get(category) || 0) + 1);
             }
         }
@@ -73,7 +81,8 @@ function build() {
     for (const name of fs.readdirSync(dir).filter(name => name.endsWith('.json'))) {
         catalogs.set(path.basename(name, '.json'), JSON.parse(utf8.decode(fs.readFileSync(path.join(dir, name)))));
     }
-    const { content, counts } = compileLocale(original, catalogs);
+    const references = readReferences(path.join(__dirname, '..', 'Data'));
+    const { content, counts } = compileLocale(supplementLocale(original, references), catalogs);
     const members = new Map([
         ['default.lcl', original],
         ['settings.ini', Buffer.from(settings.replace('Locale=default', 'Locale=zh_tw'), 'latin1')],

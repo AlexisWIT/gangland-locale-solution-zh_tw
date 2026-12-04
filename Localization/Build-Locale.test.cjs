@@ -3,6 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { compileLocale } = require('./Build-Locale.cjs');
 const { packLocale, readEntries } = require('./Lfm.cjs');
+const { supplementLocale } = require('./Runtime-Locale.cjs');
 
 test('preserves legacy lookup bytes, existing overrides and asset paths alongside UTF-8', () => {
     const raw = Buffer.from('menu\r\nIt\x92s %s\r\n\r\n\r\nmenu\r\nAlt\r\nOther\r\n\r\nmenu\r\nBack\r\n\r\n\r\nfilename\r\nicon.png\r\n\r\n\r\n', 'latin1');
@@ -43,4 +44,34 @@ test('encodes splash and dialogue breaks without altering lookup keys or placeho
     }
     catalogs.get('internationaldialog')[0].zh = zh.replace('\\n', '');
     assert.throws(() => compileLocale(raw, catalogs), /Placeholder or shortcut/);
+});
+
+test('compiles exact INI keys once and preserves the pause menu heading delimiter', () => {
+    const stock = Buffer.from('hint\r\nAmmo:  Reload!\r\n\r\n\r\n');
+    const hints = Buffer.from('[Hints]\r\n1 = Ammo: Reload!\r\n2 = Ammo:  Reload!\r\n[Other]\r\n3 = Ignore');
+    const references = {
+        text: new Map([
+            ['hints/beginnerhints.ini', hints],
+            ['speech/32.ini', Buffer.from('[Mob]\nText1 = It\x92s me...\nText2 = ', 'latin1')],
+            ['speech/descriptor.ini', Buffer.from('Text1 = STRING')],
+        ]),
+        maps: new Map([
+            ['challenge/bomber/hints.ini', hints],
+            ['challenge/bomber/bomber.ini', Buffer.from('[Startup]\nSplashHeadline = New!\nSplashImage = path')],
+        ]),
+    };
+    const base = supplementLocale(stock, references);
+    const rows = [{ source: 'Ammo:  Reload!', zh: '彈藥：裝彈！' }, { source: 'Ammo: Reload!', zh: '彈藥: 裝彈！' }];
+    const catalogs = new Map([
+        ['hint', rows], ['ingametalk', [{ source: 'It’s me...', zh: '是我……' }]],
+        ['splashscreen', [{ source: 'New!', zh: '任務：出發！' }]],
+    ]);
+    const { content } = compileLocale(base, catalogs);
+    assert.deepEqual(content, Buffer.concat([
+        Buffer.from('hint\r\nAmmo:  Reload!\r\n彈藥: 裝彈！\r\n\r\nhint\r\nAmmo: Reload!\r\n彈藥: 裝彈！\r\n\r\n'),
+        Buffer.from('ingametalk\r\nIt\x92s me...\r\n', 'latin1'),
+        Buffer.from('是我……\r\n\r\nsplashscreen\r\nNew!\r\n任務：出發！\r\n\r\n'),
+    ]));
+    rows[0].zh = '裝彈！';
+    assert.throws(() => compileLocale(base, catalogs), /Missing hint heading or body/);
 });

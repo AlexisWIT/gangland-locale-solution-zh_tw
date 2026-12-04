@@ -3,32 +3,31 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { readEntries, decodeEnglish } = require('./Lfm.cjs');
+const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
 
 const data = path.join(__dirname, '..', 'Data');
 if (process.argv.length > 3) throw Error('Usage: node Export-TranslationSources.cjs [new-output-directory]');
 const output = process.argv[2] ? path.resolve(process.argv[2]) : path.join(__dirname, 'Translation');
 const files = new Map();
 
-function collect(archive, include, accept) {
-    const bytes = fs.readFileSync(path.join(data, `${archive}.lfm`));
-    for (const [name, content] of readEntries(bytes, include)) {
+function collect(archive, entries) {
+    for (const [name, content] of entries) {
         if (!name.split('/').every(part => /^[a-z0-9_-]+(?:\.[a-z0-9_-]+)*$/i.test(part)
             && !/^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(part))) {
             throw Error(`Unexpected path in ${archive}: ${name}`);
         }
-        if (accept(content)) files.set(path.join('Reference', archive, name), content);
+        files.set(path.join('Reference', archive, name), content);
     }
 }
 
 if (fs.existsSync(output)) throw Error(`Refusing to overwrite an existing translation workspace: ${output}`);
-collect('locale', name => ['default.lcl', 'settings.ini'].includes(name), () => true);
-collect('text', name => /^(speech|hints|popups)\/.*\.ini$/i.test(name), () => true);
-collect('maps', name => /\.ini$/i.test(name),
-    content => /^Splash(?:Text|Headline)\s*=/im.test(content.toString('latin1')));
+collect('locale', readEntries(fs.readFileSync(path.join(data, 'locale.lfm')), name => ['default.lcl', 'settings.ini'].includes(name)));
+const references = readReferences(data);
+for (const [archive, entries] of Object.entries(references)) collect(archive, entries);
 
 const locale = files.get(path.join('Reference', 'locale', 'default.lcl'));
 if (!locale) throw Error('Missing default locale catalogue');
-const lines = decodeEnglish(locale.toString('latin1')).split(/\r?\n/);
+const lines = decodeEnglish(supplementLocale(locale, references).toString('latin1')).split(/\r?\n/);
 if (lines.at(-1) === '') lines.pop();
 if (lines.length % 4 !== 0) throw Error('Unexpected locale record length');
 

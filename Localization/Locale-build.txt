@@ -6,7 +6,9 @@ break, preserve the source's literal backslash-n markers (written \\n in JSON).
 The locale builder encodes each marker as &#10; for the game, including in
 dialogue and splash text. Do not insert physical line breaks. Leave "zh" blank
 to use the original wording. Use one line per entry. Any translated rows in
-the other worksheets will also be included the next time you build.
+the other worksheets will also be included the next time you build. In hints
+with a heading, separate the heading from its body with a colon. The builder
+writes the ASCII colon and space that the pause menu uses for layout.
 
 From the game directory, with Node.js 22 and Windows PowerShell installed:
     node .\Localization\Build-Locale.cjs
@@ -34,7 +36,10 @@ Copy both generated .lfm files into Data. Keep chinesebig5 selected in
 config\system.ini. To undo, close the game and restore the two saved files.
 Do not copy the JSON worksheets or the OpenType build input into Data.
 
-All 2,726 localizable records in the 17 stock catalogue worksheets are filled.
+The 17 worksheets cover all 2,726 localizable stock records plus 25 lookup keys
+from the hint, speech, and map INIs. Keep the stock Data\text.lfm and maps.lfm
+available when building. English keys that differ in spacing or punctuation
+can select different translations.
 Credited names and company names retain their spelling where appropriate. The
 11 asset-filename records are not prose and are preserved. Voice audio, text
 baked into images, and strings that bypass the catalogue are outside this pack.

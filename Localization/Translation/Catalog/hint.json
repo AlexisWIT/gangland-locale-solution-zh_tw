@@ -290,5 +290,61 @@
   {
     "source": "Stealth: The bomber has stealth. Use it to sneak past enemies.",
     "zh": "潛行：爆破手也能潛行，用這招避開敵人。"
+  },
+  {
+    "source": "Rotate Camera: Hold down \"ALT\" and move the mouse.",
+    "zh": "旋轉視角：按住 Alt 並移動滑鼠。"
+  },
+  {
+    "source": "Select: To select either Left-Click or drag selection.",
+    "zh": "選取：按滑鼠左鍵點選，或拖曳框選。"
+  },
+  {
+    "source": "Walk/Run: Single-right-click to walk Double-right-click to run.",
+    "zh": "步行／跑步：按一下滑鼠右鍵走路，連按兩下右鍵跑步。"
+  },
+  {
+    "source": "Talk: Select Mario and Right-Click on target.",
+    "zh": "交談：選取馬里奧，再用滑鼠右鍵點交談對象。"
+  },
+  {
+    "source": "Heal: Press \"E\" to heal!",
+    "zh": "治療：按 E 治療！"
+  },
+  {
+    "source": "Mini map: Alerts and targets are shown in the mini map!",
+    "zh": "小地圖：警報和目標都會顯示在小地圖上！"
+  },
+  {
+    "source": "Crouch: Press \"C\" to crouch! It boosts accuracy!",
+    "zh": "蹲下：按 C 蹲下，可提高命中率！"
+  },
+  {
+    "source": "Ammo: Always keep an eye on your ammo stash!",
+    "zh": "彈藥：隨時注意彈藥存量！"
+  },
+  {
+    "source": "Reload: Always reload your weapons at the right time!",
+    "zh": "裝彈：記得找對時機重新裝彈！"
+  },
+  {
+    "source": "Stamina: Running uses Stamina! Press \"Q\" to monitor!",
+    "zh": "耐力：跑步會消耗耐力！按 Q 查看。"
+  },
+  {
+    "source": "Resources: Keep an eye on your ammo, medkits etc.",
+    "zh": "資源：留意彈藥、急救包等物資的存量。"
+  },
+  {
+    "source": "Control Car: Use \"W, A, S, D\" & shoot with the mouse.",
+    "zh": "開車：用 W、A、S、D 開車，用滑鼠射擊。"
+  },
+  {
+    "source": "Enter Car: Select characters and Right-Click on a car.",
+    "zh": "上車：選取角色，再用滑鼠右鍵點車。"
+  },
+  {
+    "source": "Cover: Everything can be used as cover in a gunfight!",
+    "zh": "掩護：槍戰時，場景中的物件都能當掩護！"
   }
 ]

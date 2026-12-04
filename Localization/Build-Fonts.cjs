@@ -99,8 +99,11 @@ function build() {
     if (!lcl || !stock) throw Error('First build the zh_tw locale with Build-Locale.cjs');
     const lines = lcl.toString('latin1').split(/\r?\n/), original = stock.toString('latin1').split(/\r?\n/);
     const wanted = new Set(), utf8 = new TextDecoder('utf-8', { fatal: true });
-    if (lines.length !== original.length || lines.pop() !== '' || lines.length % 4) throw Error('Invalid built locale');
+    if (lines.length < original.length || lines.pop() !== '' || lines.length % 4) throw Error('Invalid built locale');
     for (let i = 0; i < lines.length; i += 4) {
+        if (i < original.length - 1 && (lines[i] !== original[i] || lines[i+1] !== original[i+1])) {
+            throw Error(`Stock locale key mismatch at line ${i+1}`);
+        }
         if (lines[i] === 'filename' || !lines[i+2] || lines[i+2] === original[i+2]) continue;
         const display = utf8.decode(Buffer.from(lines[i+2], 'latin1')).replaceAll('&#10;', '\n');
         for (const ch of display) {
