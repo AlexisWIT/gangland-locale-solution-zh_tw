@@ -65,3 +65,6 @@ To undo the installation, close the game, restore your two archive backups and p
 | One character disappears, or appears in body text but not a title | Set `WarnMissing = 1`, restart, and reproduce the problem. Check `console.log` for `Character not found`: it reports the decimal character code and font. For example, `[char]26696` in PowerShell displays `案`. Turn logging back to `0` afterward; repeated warnings can make the log grow quickly. |
 | A newly added character is still missing after editing | Rebuild **the locale first, then the fonts**, and reinstall both outputs. The font builder scans compiled catalogue values, not loose custom map files or every character in the typeface. |
 | The build reports `Source typeface has no U+…` or rejects non-BMP text | Use a supported equivalent in the worksheet and rebuild. The reader supports the Unicode Basic Multilingual Plane (U+0000–U+FFFF), not supplementary characters such as many emoji. The builder checks the bundled font's hash, so replacing the OTF alone is not a supported fix. |
+
+## Preview
+![Project Screenshot](Localization/Docs/screenshot_1.PNG)
