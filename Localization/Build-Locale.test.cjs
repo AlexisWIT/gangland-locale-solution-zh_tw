@@ -8,6 +8,28 @@ const { captions, renderCaptions } = require('./UI-Captions.cjs');
 const fs = require('node:fs');
 const path = require('node:path');
 
+test('locale index supports binary lookup of settings, catalogues and mixed-in UI textures', () => {
+    // The builder adds the three text files first. The client searches the
+    // index by filename, whereas readEntries walks the entire archive.
+    const names = [
+        'default.lcl', 'settings.ini', 'zh_tw.lcl', 'loading_tw.png', 'intro_tw.png',
+        'win_tw.png', 'lose_tw.png', 'family_tw.png', 'extort_tw.png', 'takeover_tw.png',
+        'adtakeover_tw.png', 'retakeover_tw.png', 'alreadyextorted_tw.png', 'notpossibleextort_tw.png',
+    ];
+    const members = new Map(names.map(name => [name, Buffer.from('contents of ' + name)]));
+    const index = [...readEntries(packLocale(members))];
+    function find(name) {
+        let lo = 0, hi = index.length;
+        while (lo < hi) {
+            const mid = (lo + hi) >>> 1;
+            if (index[mid][0] === name) return index[mid][1];
+            if (index[mid][0] < name) lo = mid + 1;
+            else hi = mid;
+        }
+    }
+    for (const [name, bytes] of members) assert.deepEqual(find(name), bytes, name);
+});
+
 test('preserves legacy lookup bytes, existing overrides and asset paths alongside UTF-8', () => {
     const raw = Buffer.from('menu\r\nIt\x92s %s\r\n\r\n\r\nmenu\r\nAlt\r\nOther\r\n\r\nmenu\r\nBack\r\n\r\n\r\nfilename\r\nicon.png\r\n\r\n\r\n', 'latin1');
     const zh = '玩家：%s';

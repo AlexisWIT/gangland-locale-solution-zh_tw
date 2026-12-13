@@ -44,15 +44,19 @@ function readEntries(bytes, include = () => true) {
 }
 
 function packLocale(entries) {
-    const end = 7 + [...entries.keys()].reduce((sum, name) => sum + name.length + 6, 0);
+    // The client looks up files in byte-sorted order. These names are ASCII.
+    // Write payloads in the same order because their offsets are implicit.
+    const names = [...entries.keys()].sort();
+    const end = 7 + names.reduce((sum, name) => sum + name.length + 6, 0);
     // The mask is computed over 'end' bytes, although only end - 5 belong to the index.
     const index = Buffer.alloc(end);
     index.writeUInt16BE(entries.size);
     let cursor = 2;
     let offset = end;
     const payloads = [];
-    for (const [name, content] of entries) {
+    for (const name of names) {
         if (!/^[a-z0-9_]+\.(ini|lcl|png)$/.test(name)) throw Error(`Invalid locale member: ${name}`);
+        const content = entries.get(name);
         cursor += index.write(name, cursor, 'ascii') + 1;
         index.writeUInt32BE(content.length, cursor);
         index[cursor + 4] = 1;

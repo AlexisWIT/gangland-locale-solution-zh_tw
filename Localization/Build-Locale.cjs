@@ -106,6 +106,11 @@ function build() {
     ]);
     const archive = packLocale(members);
     const check = readEntries(archive);
+    let previous = '';
+    for (const name of check.keys()) {
+        if (name <= previous) throw Error(`Unsorted locale archive index at ${name}`);
+        previous = name;
+    }
     for (const [name, bytes] of members) {
         if (!check.get(name)?.equals(bytes)) throw Error(`Archive verification failed: ${name}`);
     }
