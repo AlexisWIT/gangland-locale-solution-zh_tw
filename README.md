@@ -1,6 +1,6 @@
 # GangLand - Locale Solution (zh_TW)
 
-This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [18 translation worksheets](./Localization/Translation/Catalog) cover all 2,726 localizable stock catalogue entries, 25 additional hint, speech, and map keys, and 61 entries for the campaign starting-point dialog. A UTF-8 reader patch lets translators write plain Chinese; a companion font pack supplies the characters the original game cannot draw. Voice audio and text baked into images are not translated.
+This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [18 translation worksheets](./Localization/Translation/Catalog) cover all 2,726 localizable stock catalogue entries, 25 additional hint, speech, and map keys, and 61 entries for the campaign starting-point dialog. A UTF-8 reader patch lets translators write plain Chinese. The companion font pack renders the Chinese interface with Source Han Sans TW and Source Han Serif TW. Voice audio and text baked into images are not translated.
 
 **Requirements:** Your own Gangland 1.4 GOG installation, Node.js 22, and Windows PowerShell. Place `Localization` alongside `GangLand.exe` and the game's `Data` directory. Run the commands below in PowerShell **from the game directory**. No `npm install` or system font installation is needed.
 
@@ -25,14 +25,22 @@ Campaign checkpoint names and “Start from the beginning” are in [savepoint.j
 
 ## Build the locale and companion fonts
 
-Start with the stock `Data\fonts.lfm`. Run the following in order, proceeding only if the locale build succeeds:
+The font builder accepts the stock `Data\fonts.lfm` or a previously installed build from this project. Run the following in order, proceeding only if the locale build succeeds:
 
 ```powershell
 node .\Localization\Build-Locale.cjs
 if ($LASTEXITCODE -eq 0) { node .\Localization\Build-Fonts.cjs }
 ```
 
-The [locale builder](./Localization/Build-Locale.cjs) produces `Localization\Build\zh-TW\Data\locale.lfm`. The [font builder](./Localization/Build-Fonts.cjs) reads **that compiled locale**, finds missing characters in each of the 18 `chinesebig5` bitmap fonts, and renders them from the bundled [Source Han Sans TW Regular](./Localization/FontSource) under its [SIL Open Font License](./Localization/FontSource/LICENSE.txt). It writes `fonts.lfm` next to `locale.lfm` and verifies coverage in every Chinese font size. Neither build command installs anything.
+The [locale builder](./Localization/Build-Locale.cjs) produces `Localization\Build\zh-TW\Data\locale.lfm`. The [font builder](./Localization/Build-Fonts.cjs) reads that compiled locale and redraws every mapped glyph in the 18 `chinesebig5` bitmap fonts, including Chinese, Latin letters, digits, and punctuation. It keeps the original game filenames, character IDs, and line heights. The other five language sets pass through byte for byte.
+
+| Game font | Source face | MMF sizes |
+|---|---|---|
+| Arial, Verdana | Source Han Sans TW Regular | Arial 14, 15, 16, 19 · Verdana 14 |
+| Palatino Linotype, Times New Roman | Source Han Serif TW Regular | Palatino Linotype 28 · Times New Roman 12, 15, 18 |
+| Impact, Terminal Bold | Source Han Sans TW Bold | Impact 17, 19, 20, 21, 23, 26, 29, 50 · Terminal Bold 14 |
+
+The builder includes printable ASCII and verifies coverage of the compiled translation in every size. Five legacy keys use the corresponding Taiwanese glyphs from the supplied fonts (`隠 → 隱`, `爲 → 為`, `絶 → 絕`, `塡 → 填`, `黒 → 黑`). The output includes `Data\fonts.lfm` and both [font licenses](./Localization/FontSource) in `Build\zh-TW\FONT-LICENSE.txt`. Installation is a separate step.
 
 ## Enable Chinese in the game
 

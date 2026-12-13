@@ -7,8 +7,33 @@ const { createHash, randomUUID } = require('node:crypto');
 const { readEntries } = require('./Lfm.cjs');
 
 const HEADER = 20, METRIC = 24, BITMAP = HEADER + 256 * METRIC;
-const u32 = n => { const b = Buffer.alloc(4); b.writeUInt32LE(n); return b; };
-const sum = bytes => createHash('sha256').update(bytes).digest('hex');
+const sources = {
+    sans: {
+        path: 'Source Han Sans/SourceHanSansTW-Regular.otf',
+        hash: '5034bc32aa64bc93ce673fe05752724bb31fc6757c6bc1d23e925052c54fd2ac',
+    },
+    bold: {
+        path: 'Source Han Sans/SourceHanSansTW-Bold.otf',
+        hash: 'a586990078d8fe4e97202e38fa3c2e0a61ce54009affdd9e2cfe59351ad3f5c7',
+    },
+    serif: {
+        path: 'Source Han Serif/SourceHanSerifTW-Regular.otf',
+        hash: '45f730307894dbe594366ed022efee4f9c4dcc0f41dc5db87c9ef8b8c0588bde',
+    },
+};
+const families = {
+    arial: sources.sans, verdana: sources.sans,
+    impact: sources.bold, terminalbold: sources.bold,
+    palatinolinotype: sources.serif, timesnewroman: sources.serif,
+};
+
+// The stock Big5 tables include five variants absent from the TW OpenType subsets.
+// Keep the original lookup keys and draw their Taiwanese equivalents.
+const variants = new Map([['隠', '隱'], ['爲', '為'], ['絶', '絕'], ['塡', '填'], ['黒', '黑']]);
+
+function metricOffset(end, id) {
+    return id < 256 ? HEADER + id * METRIC : end + 4 + (id - 256) * METRIC;
+}
 
 function inspect(font) {
     if (font.toString('ascii', 0, 4) !== 'MMF1') throw Error('Not an MMF1 font');
@@ -22,7 +47,8 @@ function inspect(font) {
         if (id >= extra + 256) throw Error('Invalid original glyph index');
         ids.set(font.readUInt16LE(i), id);
     }
-    const metric = id => id < 256 ? HEADER + id * METRIC : end + 4 + (id - 256) * METRIC;
+    if (ids.size !== count || new Set(ids.values()).size !== count) throw Error('Duplicate MMF1 mapping');
+    const metric = id => metricOffset(end, id);
     const middle = ids.get(0x4e2d);
     if (middle === undefined) throw Error('Missing native reference character');
     const em = font.readFloatLE(metric(middle) + 20);
@@ -30,65 +56,97 @@ function inspect(font) {
     return { w, h, height, em, end, extra, lookup, count, ids, metric };
 }
 
-function place(w, h, used, tileW, tileH, count) {
-    let best;
-    for (let W = w; W <= 4096; W *= 2) for (let H = h; H <= 4096; H *= 2) {
-        const regions = [[w + 1, 1, W, used], [1, used + 1, W, H]];
-        const cells = [];
-        for (const [left, top, right, bottom] of regions) {
-            for (let y = top; y + tileH < bottom && cells.length < count; y += tileH + 2) {
-                for (let x = left; x + tileW < right && cells.length < count; x += tileW + 2) cells.push([x, y]);
-            }
-        }
-        if (cells.length === count && (!best || W*H < best.W*best.H ||
-            (W*H === best.W*best.H && Math.max(W,H) < Math.max(best.W,best.H)))) best = { W, H, cells };
+function planFont(name, info, wanted) {
+    const [, family, file] = name.split('/');
+    const source = families[family];
+    if (!source) throw Error(`No Source Han mapping for ${name}`);
+    const ids = new Map(info.ids);
+    let slots = 256 + info.extra;
+    for (const cp of wanted) {
+        if (!ids.has(cp)) ids.set(cp, slots++);
     }
-    if (!best) throw Error(`Cannot fit ${count} additional ${tileW}x${tileH} glyphs in a 4096px atlas`);
+    if (slots > 65536) throw Error(`Too many glyphs in ${name}`);
+    const { em, height } = info;
+    const sheet = {
+        id: family + '-' + path.basename(file, '.mmf'),
+        font: path.join(__dirname, 'FontSource', source.path),
+        em, height, columns: 32, stride: Math.ceil(em * 1.6) + 2,
+        codes: Array.from(ids.keys(), cp => variants.get(String.fromCharCode(cp))?.charCodeAt(0) ?? cp),
+    };
+    return { name, ids, slots, sheet };
+}
+
+// Pack equal-height glyphs into a power-of-two texture with a transparent
+// border on every side of each cell for bilinear sampling.
+function layout(metrics, height) {
+    const count = metrics.length / 2;
+    let cellWidth = 0;
+    for (let i = 0; i < metrics.length; i += 2) cellWidth = Math.max(cellWidth, metrics[i] + 2);
+    const cellHeight = height + 2;
+    let best;
+    for (let w = 1; w <= 4096; w *= 2) {
+        const columns = Math.floor(w / cellWidth);
+        if (!columns) continue;
+        const rows = Math.ceil(count / columns);
+        const h = 2 ** Math.ceil(Math.log2(rows * cellHeight));
+        if (h > 4096) continue;
+        if (!best || w * h < best.w * best.h ||
+            (w * h === best.w * best.h && Math.max(w, h) < Math.max(best.w, best.h))) {
+            best = { w, h, columns, cellWidth, cellHeight };
+        }
+    }
+    if (!best) throw Error(`Cannot fit ${count} glyphs in a 4096px atlas`);
     return best;
 }
 
-function extend(font, info, needed, group) {
-    if (!needed.length) return font;
-    const { w, h, height, extra, metric, lookup, end, count } = info;
-    const real = needed.map(cp => group.indices.get(cp));
-    const widths = real.map(i => group.metrics[2*i]);
-    let used = 0;
-    for (let i = 0; i < extra + 256; i++) used = Math.max(used, Math.ceil(h * font.readFloatLE(metric(i) + 12)));
-    const originalMap = font.subarray(BITMAP, end);
-    for (let i = originalMap.length - 1; i >= used*w; i--) {
-        if (originalMap[i]) { used = Math.floor(i/w) + 1; break; }
+function redraw(font, { name, ids, slots, sheet }, pixels, metrics) {
+    const { height, stride, columns } = sheet;
+    const pitch = stride * columns;
+    if (metrics.length !== 2 * ids.size || pixels.length !== pitch * height * Math.ceil(ids.size / columns)) {
+        throw Error(`Incomplete raster sheet: ${name}`);
     }
-    const { W, H, cells } = place(w, h, used, Math.max(...widths), height, needed.length);
-    const alpha = Buffer.alloc(W * H);
-    for (let y = 0; y < h; y++) originalMap.copy(alpha, y*W, y*w, (y+1)*w);
-    const base = Buffer.from(font.subarray(0, BITMAP));
-    const ext = Buffer.from(font.subarray(end + 4, lookup));
-    base.writeUInt32LE(W, 4); base.writeUInt32LE(H, 8);
-    for (let i = 0; i < extra + 256; i++) {
-        const bytes = i < 256 ? base : ext, offset = i < 256 ? metric(i) : (i-256) * METRIC;
-        for (let j = 0; j < 4; j++) {
-            const at = offset + 4*j, ratio = j % 2 ? h/H : w/W;
-            bytes.writeFloatLE(bytes.readFloatLE(at) * ratio, at);
-        }
-    }
-    const metrics = Buffer.alloc(needed.length * METRIC), pairs = Buffer.alloc(4 * needed.length);
-    for (let j = 0; j < needed.length; j++) {
-        const cp = needed[j], i = real[j], width = widths[j];
-        const [x,y] = cells[j], srcX = (i % group.columns) * group.stride, srcY = Math.floor(i/group.columns) * height;
-        const pitch = group.columns * group.stride;
+    const atlas = layout(metrics, height);
+    const { w, h } = atlas;
+    const end = BITMAP + w * h;
+    const extra = slots - 256;
+    const lookup = end + 4 + extra * METRIC;
+    const result = Buffer.alloc(lookup + 4 + ids.size * 4);
+    // Keep the game-specific header and line height. Both metric blocks and
+    // the entire alpha texture are generated afresh, including the first 256 IDs.
+    font.copy(result, 0, 0, HEADER);
+    result.writeUInt32LE(w, 4);
+    result.writeUInt32LE(h, 8);
+    result.writeUInt32LE(extra, end);
+    result.writeUInt32LE(ids.size, lookup);
+    let i = 0;
+    for (const [cp, id] of ids) {
+        const width = metrics[2 * i], advance = metrics[2 * i + 1];
+        if (!width || width > stride || !advance) throw Error(`Invalid glyph metrics in ${name}`);
+        const x = 1 + (i % atlas.columns) * atlas.cellWidth;
+        const y = 1 + Math.floor(i / atlas.columns) * atlas.cellHeight;
+        const source = Math.floor(i / columns) * height * pitch + (i % columns) * stride;
         let visible = false;
         for (let dy = 0; dy < height; dy++) {
-            const row = group.pixels.subarray((srcY+dy)*pitch+srcX, (srcY+dy)*pitch+srcX+width);
-            if (row.some(v => v > 0)) visible = true;
-            row.copy(alpha, (y+dy)*W+x);
+            const start = source + dy * pitch;
+            const row = pixels.subarray(start, start + width);
+            if (!visible && row.some(v => v > 0)) visible = true;
+            row.copy(result, BITMAP + (y + dy) * w + x);
         }
-        if (!visible && !/\s/u.test(String.fromCharCode(cp))) throw Error(`Blank raster for U+${cp.toString(16)}`);
-        const at = METRIC*j;
-        for (const [k,v] of [x/W,y/H,(x+width)/W,(y+height)/H].entries()) metrics.writeFloatLE(v, at+4*k);
-        metrics.writeUInt32LE(1, at+16); metrics.writeFloatLE(group.metrics[2*i+1], at+20);
-        pairs.writeUInt16LE(cp, 4*j); pairs.writeUInt16LE(256+extra+j, 4*j+2);
+        if (!visible && !/\s/u.test(String.fromCharCode(cp))) {
+            throw Error(`Blank raster for U+${cp.toString(16)} in ${name}`);
+        }
+        const at = metricOffset(end, id);
+        result.writeFloatLE(x / w, at);
+        result.writeFloatLE(y / h, at + 4);
+        result.writeFloatLE((x + width) / w, at + 8);
+        result.writeFloatLE((y + height) / h, at + 12);
+        result.writeUInt32LE(1, at + 16);
+        result.writeFloatLE(advance, at + 20);
+        result.writeUInt16LE(cp, lookup + 4 + 4 * i);
+        result.writeUInt16LE(id, lookup + 6 + 4 * i);
+        i++;
     }
-    return Buffer.concat([base,alpha,u32(extra+needed.length),ext,metrics,u32(count+needed.length),font.subarray(lookup+4),pairs]);
+    return result;
 }
 
 function build() {
@@ -117,63 +175,68 @@ function build() {
     const archive = fs.readFileSync(root);
     const target = path.join(out, 'fonts.lfm');
     if (archive[4] !== 0) throw Error('Expected the stock, plain-index font archive');
-    const entries = readEntries(archive), plans = [], groups = new Map();
+    const entries = readEntries(archive);
+    const plans = [];
+    // Include all printable ASCII for runtime text such as player names and console input.
+    const codes = new Set([...wanted].sort((a, b) => a - b));
+    for (let cp = 32; cp <= 126; cp++) codes.add(cp);
     for (const [name, font] of entries) {
-        if (!name.startsWith('chinesebig5/')) continue;
-        const info = inspect(font), needed = [...wanted].filter(cp => !info.ids.has(cp)).sort((a,b) => a-b);
-        const id = `${info.em}x${info.height}`;
-        if (!groups.has(id)) groups.set(id, { id, em: info.em, height: info.height, columns: 32, stride: Math.ceil(info.em*1.6)+2, set: new Set() });
-        for (const cp of needed) groups.get(id).set.add(cp);
-        plans.push({ name, info, needed, id });
+        if (name.startsWith('chinesebig5/')) plans.push(planFont(name, inspect(font), codes));
     }
     if (plans.length !== 18) throw Error('Unexpected set of Chinese fonts');
-    const work = fs.mkdtempSync(path.join(os.tmpdir(), 'gangland-zh-glyphs-')), scratch = [];
+    const sourceDir = path.join(__dirname, 'FontSource');
+    for (const source of Object.values(sources)) {
+        const bytes = fs.readFileSync(path.join(sourceDir, source.path));
+        if (createHash('sha256').update(bytes).digest('hex') !== source.hash) {
+            throw Error(`Unexpected rasterization source font: ${source.path}`);
+        }
+    }
+    const work = fs.mkdtempSync(path.join(os.tmpdir(), 'gangland-zh-glyphs-'));
     try {
-        const batch = [];
-        for (const g of groups.values()) if (g.set.size) {
-            const codes = [...g.set].sort((a,b) => a-b);
-            g.indices = new Map(codes.map((cp,i) => [cp,i]));
-            batch.push({ id:g.id, em:g.em, height:g.height, columns:g.columns, stride:g.stride, codes });
-            scratch.push(g.id+'.pixels', g.id+'.metrics');
+        const batch = plans.map(plan => plan.sheet);
+        fs.writeFileSync(path.join(work, 'plan.json'), JSON.stringify({ groups: batch }));
+        const ps = spawnSync('powershell.exe', [
+            '-NoProfile', '-NonInteractive', '-STA', '-File', path.join(__dirname, 'Rasterize-Glyphs.ps1'), '-Work', work,
+        ], { stdio: 'inherit' });
+        if (ps.error) throw ps.error;
+        if (ps.status !== 0) throw Error(`Font rasterizer failed (${ps.status})`);
+        for (const plan of plans) {
+            const base = path.join(work, plan.sheet.id);
+            const pixels = fs.readFileSync(base + '.pixels');
+            const metrics = fs.readFileSync(base + '.metrics');
+            entries.set(plan.name, redraw(entries.get(plan.name), plan, pixels, metrics));
         }
-        if (batch.length) {
-            const font = path.join(__dirname, 'FontSource', 'SourceHanSansTW-Regular.otf');
-            if (sum(fs.readFileSync(font)) !== '5034bc32aa64bc93ce673fe05752724bb31fc6757c6bc1d23e925052c54fd2ac') throw Error('Unexpected rasterization source font');
-            scratch.push('plan.json');
-            fs.writeFileSync(path.join(work,'plan.json'), JSON.stringify({groups:batch}));
-            const ps = spawnSync('powershell.exe',['-NoProfile','-NonInteractive','-STA','-File',path.join(__dirname,'Rasterize-Glyphs.ps1'),'-Work',work,'-Font',font],{stdio:'inherit'});
-            if (ps.error) throw ps.error;
-            if (ps.status !== 0) throw Error(`Font rasterizer failed (${ps.status})`);
-            for (const g of groups.values()) if (g.set.size) {
-                g.metrics=fs.readFileSync(path.join(work,g.id+'.metrics')); g.pixels=fs.readFileSync(path.join(work,g.id+'.pixels'));
-                if (g.metrics.length!==2*g.set.size || g.pixels.length!==g.columns*g.stride*g.height*Math.ceil(g.set.size/g.columns)) throw Error(`Incomplete raster sheet: ${g.id}`);
-            }
-        }
-        for (const {name,info,needed,id} of plans) entries.set(name, extend(entries.get(name),info,needed,groups.get(id)));
-        // Same members, order and stock plain index. Only member lengths can change.
-        const head = Buffer.from(archive.subarray(0,archive.readUInt32BE(0)));
-        let at = 7;
-        for (const [name, bytes] of entries) {
-            const end=head.indexOf(0,at);
-            if (head.toString('latin1',at,end)!==name) throw Error('Font index order mismatch');
-            head.writeUInt32BE(bytes.length,end+1); at=end+5;
-        }
-        if (at!==head.length) throw Error('Invalid final font index');
-        const packed=Buffer.concat([head,...entries.values()]), check=readEntries(packed);
-        for (const {name} of plans) {
-            const f=inspect(check.get(name));
-            for (const cp of wanted) if (!f.ids.has(cp)) throw Error(`U+${cp.toString(16)} missing from ${name}`);
-        }
-        fs.copyFileSync(path.join(__dirname, 'FontSource', 'LICENSE.txt'), path.join(out, '..', 'FONT-LICENSE.txt'));
-        const temp=path.join(out,randomUUID()+'.tmp');
-        fs.writeFileSync(temp,packed,{flag:'wx'});
-        try {fs.renameSync(temp,target);} finally {if(fs.existsSync(temp)) fs.unlinkSync(temp);}
-        console.log(`Built ${target}: ${wanted.size} distinct display characters verified in each of ${plans.length} fonts. Live fonts unchanged.`);
     } finally {
-        for (const name of scratch) {const f=path.join(work,name); if(fs.existsSync(f)) fs.unlinkSync(f);}
+        for (const file of fs.readdirSync(work)) fs.unlinkSync(path.join(work, file));
         fs.rmdirSync(work);
     }
+
+    // Same members, order and stock plain index. Only member lengths can change.
+    const head = Buffer.from(archive.subarray(0, archive.readUInt32BE(0)));
+    let at = 7;
+    for (const [name, bytes] of entries) {
+        const end = head.indexOf(0, at);
+        if (head.toString('latin1', at, end) !== name) throw Error('Font index order mismatch');
+        head.writeUInt32BE(bytes.length, end + 1);
+        at = end + 5;
+    }
+    if (at !== head.length) throw Error('Invalid final font index');
+    const packed = Buffer.concat([head, ...entries.values()]);
+    const check = readEntries(packed);
+    for (const { name, ids } of plans) {
+        const actual = inspect(check.get(name));
+        for (const [cp, id] of ids) {
+            if (actual.ids.get(cp) !== id) throw Error(`U+${cp.toString(16)} mapping mismatch in ${name}`);
+        }
+    }
+    const licenses = ['Source Han Sans', 'Source Han Serif'].map(family =>
+        family + '\n\n' + fs.readFileSync(path.join(sourceDir, family, 'LICENSE.txt'), 'utf8'));
+    fs.writeFileSync(path.join(out, '..', 'FONT-LICENSE.txt'), licenses.join('\n\n'));
+    const temp = path.join(out, randomUUID() + '.tmp');
+    fs.writeFileSync(temp, packed, { flag: 'wx' });
+    try { fs.renameSync(temp, target); } finally { if (fs.existsSync(temp)) fs.unlinkSync(temp); }
+    console.log(`Built ${target}: redrew ${plans.length} fonts with Source Han and verified ${wanted.size} locale characters in each.`);
 }
 
 if (require.main === module) build();
-module.exports = { inspect, extend };
+module.exports = { inspect, planFont, redraw };

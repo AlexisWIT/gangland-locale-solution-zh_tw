@@ -22,13 +22,18 @@ Chinese values are UTF-8 for use with this installation's patched font reader.
 Untranslated records keep the stock override field exactly as shipped (usually
 empty). Do not fill blank override fields with copies of the English keys.
 
-The font builder reads the compiled catalogue, then adds missing characters to
-all 18 chinesebig5 bitmap fonts. It retains existing glyphs and leaves the
-other font sets unchanged. New glyphs use Adobe's Source Han Sans TW Regular.
-FontSource includes the licensed build input and OFL license, also copied as
+The font builder reads the compiled catalogue and Data\fonts.lfm. It redraws
+all mapped glyphs in the 18 chinesebig5 fonts, adds printable ASCII and any
+missing translation characters, and preserves the game font names and line
+heights. It copies the other language sets byte for byte.
+
+    Arial and Verdana                       Source Han Sans TW Regular
+    Palatino Linotype and Times New Roman   Source Han Serif TW Regular
+    Impact and Terminal Bold                Source Han Sans TW Bold
+
+The OTF files and their licenses are in FontSource\Source Han Sans and
+FontSource\Source Han Serif. The builder includes both license notices in
 Build\zh-TW\FONT-LICENSE.txt. No system font installation or network needed.
-Font source: adobe-fonts/source-han-sans, commit a4f7cf94edfb9d7ffbdfc4841de276358bd7e0f2,
-SubsetOTF/TW/SourceHanSansTW-Regular.otf.
 
 To try it: close Gangland. Keep a separate backup of BOTH current live files
 Data\locale.lfm and Data\fonts.lfm; do not overwrite any original backups.

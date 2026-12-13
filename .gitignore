@@ -15,10 +15,15 @@
 !/Localization/Docs/
 !/Localization/Docs/**
 
-# Redistributable font input and its license.
+# Only the three Source Han faces used by the Chinese bitmap fonts and their licenses.
 !/Localization/FontSource/
-!/Localization/FontSource/*.otf
-!/Localization/FontSource/LICENSE.txt
+!/Localization/FontSource/Source Han Sans/
+!/Localization/FontSource/Source Han Sans/SourceHanSansTW-Regular.otf
+!/Localization/FontSource/Source Han Sans/SourceHanSansTW-Bold.otf
+!/Localization/FontSource/Source Han Sans/LICENSE.txt
+!/Localization/FontSource/Source Han Serif/
+!/Localization/FontSource/Source Han Serif/SourceHanSerifTW-Regular.otf
+!/Localization/FontSource/Source Han Serif/LICENSE.txt
 
 # Editable translations and the two original locale inputs required by the builder.
 !/Localization/Translation/
