@@ -1,10 +1,34 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 const path = require('node:path');
 const { inspect, planFont, redraw } = require('./Build-Fonts.cjs');
+const { readEntries } = require('./Lfm.cjs');
 
 const bitmap = 20 + 256 * 24;
+
+const builtFonts = path.join(__dirname, 'Build', 'zh-TW', 'Data', 'fonts.lfm');
+test('skirmish slot labels fit without byte truncation in the lobby', {
+    skip: !fs.existsSync(builtFonts),
+}, () => {
+    // PrePlayMenu uses Impact 17. Row creation allows 65 px, updates only 60.
+    const name = 'chinesebig5/impact/17.mmf';
+    const font = readEntries(fs.readFileSync(builtFonts), key => key === name).get(name);
+    const { ids, metric } = inspect(font);
+    const rows = require('./Translation/Catalog/preplayui.json');
+    for (const key of ['PLAYER', 'NO CPU', 'CPU-weak', 'CPU-local', 'CPU-normal', 'CPU-hard']) {
+        const label = rows.find(row => row.source === key)?.zh;
+        assert.ok(label, key);
+        let width = 0;
+        for (const ch of label) {
+            const id = ids.get(ch.codePointAt(0));
+            assert.notEqual(id, undefined, `Missing glyph in ${key}: ${ch}`);
+            width += font.readFloatLE(metric(id) + 20);
+        }
+        assert.ok(width <= 60, `${key} "${label}" is ${width} px wide, maximum 60 px`);
+    }
+});
 
 test('all six families use the requested faces even at matching sizes', () => {
     const expected = {

@@ -1073,23 +1073,23 @@
   },
   {
     "source": "NO CPU",
-    "zh": "無電腦玩家"
+    "zh": "無電腦"
   },
   {
     "source": "CPU-weak",
-    "zh": "電腦－簡單"
+    "zh": "簡單電腦"
   },
   {
     "source": "CPU-local",
-    "zh": "電腦－本機"
+    "zh": "本機電腦"
   },
   {
     "source": "CPU-normal",
-    "zh": "電腦－普通"
+    "zh": "普通電腦"
   },
   {
     "source": "CPU-hard",
-    "zh": "電腦－困難"
+    "zh": "困難電腦"
   },
   {
     "source": "Weak Computer",
