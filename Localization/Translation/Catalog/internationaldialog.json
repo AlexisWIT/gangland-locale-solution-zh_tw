@@ -49,19 +49,19 @@
   },
   {
     "source": "A. Callas",
-    "zh": "A. Callas"
+    "zh": "A・卡拉斯"
   },
   {
     "source": "A. Minkowski",
-    "zh": "A. Minkowski"
+    "zh": "A・明科夫斯基"
   },
   {
     "source": "F. Xiao",
-    "zh": "F. Xiao"
+    "zh": "蕭飛"
   },
   {
     "source": "G. King",
-    "zh": "G. King"
+    "zh": "G・金"
   },
   {
     "source": "I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %2 worthy OPPONENTS and I'll will pay you $%1 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?",
@@ -77,15 +77,15 @@
   },
   {
     "source": "R. Fantino",
-    "zh": "R. Fantino"
+    "zh": "R・凡蒂諾"
   },
   {
     "source": "R. Teshigahara",
-    "zh": "R. Teshigahara"
+    "zh": "R・敕使河原"
   },
   {
     "source": "V. Schwarzchild",
-    "zh": "V. Schwarzchild"
+    "zh": "V・施瓦茲柴爾德"
   },
   {
     "source": "It’s time to pay the $%1 you owe me my friend.",
@@ -146,5 +146,97 @@
   {
     "source": "Are you trying to provoke me!? I thought we had a deal! Only dollars will help me forget your little mistake. If you don't pay the $%1 I swear you will pay with something more valuable!",
     "zh": "你是存心惹我嗎？我們不是談好了？想讓我忘掉你捅的婁子，只有鈔票管用。你要是不付這 $%1，我保證你付出的代價絕不只這點錢！"
+  },
+  {
+    "source": "%1 %2 and $%3",
+    "zh": "%1 %2 和 $%3"
+  },
+  {
+    "source": "What the hell are your trying to do!? You owe me money and you will pay them now or I will kill you and your whole family! Because of your stupidity your debt has now gone up!",
+    "zh": "你他媽的想幹什麼！？欠我的錢，現在就給我還！不然我宰了你全家！就衝你幹的這件蠢事，這筆帳還得再加一筆！"
+  },
+  {
+    "source": "I’ve been having TROUBLE with the some DIRTY cops lately. They’re on my PAYROLL and are actually making quite a descent living for cops but they just keep on asking for MORE you know. I’ll pay you to make sure they NEVER ask for ANYTHING again! I'll give you $%1 for the job. You interested?.",
+    "zh": "最近有幾個黑警老是找我麻煩。我每個月都給他們塞錢，當警察能有這種收入已經很不錯了，他們卻還嫌不夠。幫我個忙，讓他們永遠沒機會再開口要錢！事成我給你 $%1。有興趣嗎？"
+  },
+  {
+    "source": "I've heard the Sicilian's got BALLS but I have to see it for MYSELF to believe it. I CHALLENGE you to WHACK %4 worthy OPPONENTS and I'll will pay you %2 %3 if you SUCCEED. They can be either STREET COPS, HOODLUMS or members of ENEMY FAMILIES. You game Mangano?",
+    "zh": "都說西西里人有種，我偏要親眼見識。幹掉 %4 個像樣的對手，事成我給你 %2 %3。巡警、混混、敵對家族的人都算。曼加諾，敢不敢接？"
+  },
+  {
+    "source": "Hey Italian Stallion! There is a guy I want you to take care of. It seems he's doing well and I ain't gettin' no share! That really pisses me off! If you kill him you will get %2 %3",
+    "zh": "嘿，義大利種馬！有個傢伙要你收拾。他錢賺得不少，卻不肯分我一杯羹。氣死我了！幹掉那混蛋，我給你 %2 %3。"
+  },
+  {
+    "source": "Psst! I heard that someone has betrayed his boss and tampered with the lock to this safe house! As always you didn’t hear it from me!",
+    "zh": "噓！聽說有人背叛了老大，在這處據點的門鎖上動了手腳！老規矩，別說是我告訴你的！"
+  },
+  {
+    "source": "Hello Mangano! I can help you get inside one of the safehouses! If you pay me $%1 I can arrange that the door will be opened!",
+    "zh": "嘿，曼加諾！我有辦法讓你進其中一處據點！只要付我 $%1，我就能安排人替你開門！"
+  },
+  {
+    "source": "A child from %s's family was killed!",
+    "zh": "%s 家族的一個孩子被殺了！"
+  },
+  {
+    "source": "A child from an opposing family was killed!",
+    "zh": "敵對家族的一個孩子被殺了！"
+  },
+  {
+    "source": "%s just got a young girl",
+    "zh": "%s 剛添了個女兒"
+  },
+  {
+    "source": "%s just got a young boy",
+    "zh": "%s 剛添了個兒子"
+  },
+  {
+    "source": "%s has just killed his uncle!",
+    "zh": "%s 剛殺了自己的叔叔！"
+  },
+  {
+    "source": "An opposing player has just killed his uncle",
+    "zh": "敵方一名玩家剛殺了自己的叔叔"
+  },
+  {
+    "source": "%s just died!",
+    "zh": "%s 剛剛死了！"
+  },
+  {
+    "source": "%s has been engaged!",
+    "zh": "%s 訂婚了！"
+  },
+  {
+    "source": "The Black Mob",
+    "zh": "非洲幫"
+  },
+  {
+    "source": "The Triads",
+    "zh": "三合會"
+  },
+  {
+    "source": "The Columbian Mob",
+    "zh": "哥倫比亞幫"
+  },
+  {
+    "source": "The Yakuza",
+    "zh": "日本黑幫"
+  },
+  {
+    "source": "The Jewish Mob",
+    "zh": "猶太幫"
+  },
+  {
+    "source": "The Russian Mob",
+    "zh": "俄羅斯幫"
+  },
+  {
+    "source": "Russian Mob",
+    "zh": "俄羅斯幫"
+  },
+  {
+    "source": "La Cosa Nostra",
+    "zh": "西西里幫"
   }
 ]

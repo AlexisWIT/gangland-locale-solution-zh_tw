@@ -1034,5 +1034,245 @@
   {
     "source": "START",
     "zh": "開始"
+  },
+  {
+    "source": "CAMPAIGN",
+    "zh": "戰役"
+  },
+  {
+    "source": "SKIRMISH",
+    "zh": "遭遇戰"
+  },
+  {
+    "source": "Back",
+    "zh": "返回"
+  },
+  {
+    "source": "Pause",
+    "zh": "暫停"
+  },
+  {
+    "source": "Delay Commands",
+    "zh": "延後執行指令"
+  },
+  {
+    "source": "Move Camera To Last Action",
+    "zh": "將視角移至最近發生事件的位置"
+  },
+  {
+    "source": "Move Camera To Main Safehouse",
+    "zh": "將視角移至主要據點"
+  },
+  {
+    "source": "Cycle keyboard layout",
+    "zh": "切換鍵盤配置"
+  },
+  {
+    "source": "PLAYER",
+    "zh": "玩家"
+  },
+  {
+    "source": "NO CPU",
+    "zh": "無電腦玩家"
+  },
+  {
+    "source": "CPU-weak",
+    "zh": "電腦－簡單"
+  },
+  {
+    "source": "CPU-local",
+    "zh": "電腦－本機"
+  },
+  {
+    "source": "CPU-normal",
+    "zh": "電腦－普通"
+  },
+  {
+    "source": "CPU-hard",
+    "zh": "電腦－困難"
+  },
+  {
+    "source": "Weak Computer",
+    "zh": "簡單電腦"
+  },
+  {
+    "source": "Local Computer",
+    "zh": "本機電腦"
+  },
+  {
+    "source": "Normal Computer",
+    "zh": "普通電腦"
+  },
+  {
+    "source": "Hard Computer",
+    "zh": "困難電腦"
+  },
+  {
+    "source": "Favor Gunman",
+    "zh": "幫忙獲得的槍手"
+  },
+  {
+    "source": "Fastest Death",
+    "zh": "最快陣亡時間"
+  },
+  {
+    "source": "Resigned Games",
+    "zh": "認輸場次"
+  },
+  {
+    "source": "Resources Lost",
+    "zh": "損失的資源"
+  },
+  {
+    "source": "GAME EXPERIENCE MAY CHANGE DURING ONLINE PLAY",
+    "zh": "連線遊玩時，遊戲體驗可能有所不同"
+  },
+  {
+    "source": "Server Chat:",
+    "zh": "伺服器聊天："
+  },
+  {
+    "source": "Global Chat",
+    "zh": "公開聊天"
+  },
+  {
+    "source": "You can't ignore yourself!",
+    "zh": "不能封鎖自己！"
+  },
+  {
+    "source": "You are now ignoring %s",
+    "zh": "已封鎖 %s"
+  },
+  {
+    "source": "You are now no longer ignoring %s",
+    "zh": "已解除對 %s 的封鎖"
+  },
+  {
+    "source": "Your Serial-Key has not been validated.",
+    "zh": "你的序號尚未通過驗證。"
+  },
+  {
+    "source": "Not enough room for you on the selected map!",
+    "zh": "所選地圖沒有多餘的玩家空位！"
+  },
+  {
+    "source": "You do not have the selected map!",
+    "zh": "你沒有所選的地圖！"
+  },
+  {
+    "source": "KICK PLAYER",
+    "zh": "踢出玩家"
+  },
+  {
+    "source": "%d players online - %d servers",
+    "zh": "%d 名玩家在線上，共 %d 台伺服器"
+  },
+  {
+    "source": "Server full!",
+    "zh": "伺服器已滿！"
+  },
+  {
+    "source": "Wrong version!",
+    "zh": "遊戲版本不符！"
+  },
+  {
+    "source": "Wrong password!",
+    "zh": "密碼錯誤！"
+  },
+  {
+    "source": "Server added to Gamespy listing",
+    "zh": "伺服器已加入 GameSpy 清單"
+  },
+  {
+    "source": "Ensure that port 2302 and 6073 are open",
+    "zh": "請確認已開放連接埠 2302 和 6073"
+  },
+  {
+    "source": "Server no longer listed: %s",
+    "zh": "伺服器已從清單移除：%s"
+  },
+  {
+    "source": "**ERROR**",
+    "zh": "**錯誤**"
+  },
+  {
+    "source": "Already joining a channel",
+    "zh": "正在加入頻道"
+  },
+  {
+    "source": "Not Connected",
+    "zh": "尚未連線"
+  },
+  {
+    "source": "Leaving for another room",
+    "zh": "正在前往其他聊天室"
+  },
+  {
+    "source": "Not connected",
+    "zh": "尚未連線"
+  },
+  {
+    "source": "Not in a channel",
+    "zh": "尚未加入頻道"
+  },
+  {
+    "source": "Disconnected by server : %s",
+    "zh": "伺服器已中斷連線：%s"
+  },
+  {
+    "source": "%s joined",
+    "zh": "%s 加入了聊天室"
+  },
+  {
+    "source": "%s parted",
+    "zh": "%s 離開了聊天室"
+  },
+  {
+    "source": "%s changed nick to %s",
+    "zh": "%s 將暱稱改為 %s"
+  },
+  {
+    "source": "New game announced : %s, players : %d ",
+    "zh": "新開遊戲：%s，玩家人數：%d "
+  },
+  {
+    "source": "New game announced : %s",
+    "zh": "新開遊戲：%s"
+  },
+  {
+    "source": "ListingGames failed",
+    "zh": "無法取得遊戲清單"
+  },
+  {
+    "source": "Now talking in %s",
+    "zh": "目前在 %s 聊天"
+  },
+  {
+    "source": "Could not join %s",
+    "zh": "無法加入 %s"
+  },
+  {
+    "source": "%s stopped playing",
+    "zh": "%s 結束了遊戲"
+  },
+  {
+    "source": "%s started playing",
+    "zh": "%s 開始遊戲"
+  },
+  {
+    "source": "%s stopped hosting",
+    "zh": "%s 關閉了遊戲房間"
+  },
+  {
+    "source": "%s started hosting",
+    "zh": "%s 開了遊戲房間"
+  },
+  {
+    "source": "Connection problems: Leaving in %d s...",
+    "zh": "連線異常，將於 %d 秒後離開……"
+  },
+  {
+    "source": "%s joined your game",
+    "zh": "%s 加入了你的遊戲"
   }
 ]

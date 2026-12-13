@@ -1,27 +1,33 @@
 # GangLand - Locale Solution (zh_TW)
 
-This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [18 translation worksheets](./Localization/Translation/Catalog) cover all 2,726 localizable stock catalogue entries, 25 additional hint, speech, and map keys, and 61 entries for the campaign starting-point dialog. A UTF-8 reader patch lets translators write plain Chinese. The companion font pack renders the Chinese interface with Source Han Sans TW and Source Han Serif TW. Voice audio and text baked into images are not translated.
+This project localizes the **GOG Windows release of Gangland 1.4** into Traditional Chinese (Taiwan). The [20 translation worksheets](./Localization/Translation/Catalog) contain 3,092 text entries and 16 captions for the loading screens, business dialogs and game results. A UTF-8 reader patch lets translators write plain Chinese. The companion font pack renders the Chinese interface with Source Han Sans TW and Source Han Serif TW. Voice audio and other artwork retain the original language.
 
 **Requirements:** Your own Gangland 1.4 GOG installation, Node.js 22, and Windows PowerShell. Place `Localization` alongside `GangLand.exe` and the game's `Data` directory. Run the commands below in PowerShell **from the game directory**. No `npm install` or system font installation is needed.
 
 ## Extract and edit translation sources
 
-If you want to edit the included translation, **skip extraction** and open the [catalogue](./Localization/Translation/Catalog). To inspect a fresh copy of the original English sources, run the [extractor](./Localization/Export-TranslationSources.cjs) against the stock game archives:
+If you want to edit the included translation, **skip extraction** and open the [catalogue](./Localization/Translation/Catalog). To inspect a fresh copy of the English sources, run the [extractor](./Localization/Export-TranslationSources.cjs) against the stock game archives or an installation of this translation.
 
 ```powershell
 node .\Localization\Export-TranslationSources.cjs .\Translation-Extract
 ```
 
-The destination **must not already exist**. Without an argument the script targets `Localization\Translation`, which is already populated in this project; it refuses to overwrite your work. The extractor reads the stock `locale.lfm`, `text.lfm`, `maps.lfm`, and `lua.lfm` archives under `Data`. It writes:
+The destination **must not already exist**. Without an argument the script targets `Localization\Translation`, which is already populated in this project. The extractor reads `locale.lfm`, `text.lfm`, `maps.lfm`, and `lua.lfm` under `Data`. It exports the following files.
 
-- `Catalog\*.json`: UTF-8 worksheets grouped by category, with English `source` keys and blank `zh` fields.
-- `Reference\`: the original locale catalogue and settings, plus selected speech, hint, popup, and map INIs for context.
+- `Catalog\*.json` contains UTF-8 worksheets grouped by category, with English `source` keys and blank `zh` fields.
+- `Reference\` contains the original English catalogue and its startup settings, plus selected speech, hint, popup, character, item and map INIs for context.
 
-The builder reads the worksheets in `Localization\Translation` and the exact English lookup keys from the stock text, map, and Lua archives. Edit only `zh` in the working worksheets. Keep `source` and any `originalOverride` unchanged; a blank `zh` uses the stock wording. Preserve placeholders such as `%s`, `%d`, `%1` and shortcuts such as `[F1]`. Where the source contains `\\n` in JSON, keep that notation in the translation: the builder converts it to the game's `&#10;` line break. Do not insert physical line breaks in a value.
+The builder reads the worksheets in `Localization\Translation` and the exact English lookup keys from the stock text, map, and Lua archives. Edit only `zh` in the working worksheets. Keep `source` and any `originalOverride` unchanged. A blank `zh` uses the stock wording. Preserve placeholders such as `%s`, `%d`, `%1` and shortcuts such as `[F1]`. Where the source contains `\\n` in JSON, keep that notation in the translation. The builder converts it to the game's `&#10;` line break. Do not insert physical line breaks in a value.
+
+Write Chinese normally next to numbered placeholders. The builder encodes a non-ASCII character immediately after `%1`, `%2` and similar markers as a numeric character reference. This keeps the script formatter from consuming part of the character while reading the number.
 
 In `hint.json`, keep a colon between the heading and the instruction, for example `彈藥：隨時注意彈藥存量！`. The builder writes an ASCII colon and space there so the pause menu can split the two fields. Similar English rows can belong to different missions. Keep each exact spelling, including repeated spaces, and update both translations when their wording should match.
 
 Campaign checkpoint names and “Start from the beginning” are in [savepoint.json](./Localization/Translation/Catalog/savepoint.json). The game translates these names when you open the starting-point dialog, including names stored in existing saves.
+
+The English catalogue supplies 2,726 text keys. The extractor adds 46 from INI files, 61 for the campaign starting-point dialog, 120 from [compiled Lua calls](./Localization/Script-Strings.cjs) and 139 from [client labels and messages assembled at runtime](./Localization/Runtime-Labels.cjs). Keep the exact case of menu labels such as `CAMPAIGN` and `SKIRMISH`. Mission scripts sometimes use different punctuation or spacing for almost identical lines.
+
+[captions.json](./Localization/Translation/Catalog/captions.json) controls 11 images referenced by the locale. The builder typesets translated captions with Source Han and uses two illustrations from `Data\user_interface.lfm` for the six business buttons. It packs the results inside `locale.lfm` and redirects the Chinese filename entries. The original UI archive stays unchanged. Leaving any caption blank keeps the original image for every layout using that caption.
 
 ## Build the locale and companion fonts
 

@@ -52,7 +52,7 @@ function packLocale(entries) {
     let offset = end;
     const payloads = [];
     for (const [name, content] of entries) {
-        if (!/^[a-z0-9_]+\.(ini|lcl)$/.test(name)) throw Error(`Invalid locale member: ${name}`);
+        if (!/^[a-z0-9_]+\.(ini|lcl|png)$/.test(name)) throw Error(`Invalid locale member: ${name}`);
         cursor += index.write(name, cursor, 'ascii') + 1;
         index.writeUInt32BE(content.length, cursor);
         index[cursor + 4] = 1;

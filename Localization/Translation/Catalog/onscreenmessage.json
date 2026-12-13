@@ -121,7 +121,7 @@
   },
   {
     "source": "Juan Carlos is dead! Take over the safehouse!",
-    "zh": "Juan Carlos 死了！快接管據點！"
+    "zh": "胡安・卡洛斯死了！快接管據點！"
   },
   {
     "source": "YOU'VE GOT 2 SEMIAUTOMATIC HANDGUNS!",
@@ -265,7 +265,7 @@
   },
   {
     "source": "You recieved a %1 for your task!",
-    "zh": "你完成任務，獲得了一個%1！"
+    "zh": "你獲派一名%1，協助你執行任務！"
   },
   {
     "source": "You've located one sword! Two to go!",
@@ -306,5 +306,169 @@
   {
     "source": "Your thief was killed!",
     "zh": "你的小偷被殺了！"
+  },
+  {
+    "source": "Your woman must survive!",
+    "zh": "你的妻子必須活下來！"
+  },
+  {
+    "source": "Aaron Dempsky must survive!",
+    "zh": "亞倫・登普斯基必須活下來！"
+  },
+  {
+    "source": "Hitoshi Sakurai must survive!",
+    "zh": "櫻井仁必須活下來！"
+  },
+  {
+    "source": "YOU'VE GOT $%1 AND %2 XP TO FULFILL YOUR TASK!",
+    "zh": "你獲得了 $%1 作為任務資金，另有 %2 點經驗值！"
+  },
+  {
+    "source": "YOU'VE GOT $%1 AND %2 XP!",
+    "zh": "你獲得了 $%1 和 %2 點經驗值！"
+  },
+  {
+    "source": "YOU COULD NOT RECIEVE A %1! MISSION CANCELLED!",
+    "zh": "你沒能獲得%1！任務取消！"
+  },
+  {
+    "source": "You recieved a %1 and %2 %3 for your task!",
+    "zh": "你獲派一名%1，還拿到了 %2 份%3，供這次任務使用！"
+  },
+  {
+    "source": "You recieved %1 %2 for your task!",
+    "zh": "你拿到了 %1 份%2，供這次任務使用！"
+  },
+  {
+    "source": "You recieved compensation for 1 %1",
+    "zh": "你獲得了一名%1的補償金"
+  },
+  {
+    "source": "You recieved compensation for %1 %2",
+    "zh": "你獲得了 %1 名%2的補償金"
+  },
+  {
+    "source": "A SAFEHOUSE DOOR HAS BEEN OPENED!",
+    "zh": "有一處據點的門開了！"
+  },
+  {
+    "source": "Your locks have been tampered with!",
+    "zh": "有人在你的門鎖上動了手腳！"
+  },
+  {
+    "source": "YOU FOUND AN EMPTY CRATE!",
+    "zh": "你找到了一個空箱子！"
+  },
+  {
+    "source": "YOU STOLE $%d!",
+    "zh": "你偷到了 $%d！"
+  },
+  {
+    "source": "YOU STOLE %d %s OF %s!",
+    "zh": "你偷到了 %d %s的%s！"
+  },
+  {
+    "source": "YOU STOLE 1 BULLET!",
+    "zh": "你偷到了 1 發子彈！"
+  },
+  {
+    "source": "YOU STOLE 1 DUMDUM BULLET!",
+    "zh": "你偷到了 1 發達姆彈！"
+  },
+  {
+    "source": "YOU STOLE 1 EXPLOSIVE BULLET!",
+    "zh": "你偷到了 1 發爆裂彈！"
+  },
+  {
+    "source": "YOU STOLE 1 MEDKIT!",
+    "zh": "你偷到了 1 個急救包！"
+  },
+  {
+    "source": "YOU STOLE 1 EXPLOSIVE!",
+    "zh": "你偷到了 1 份炸藥！"
+  },
+  {
+    "source": "YOU STOLE %d BULLETS!",
+    "zh": "你偷到了 %d 發子彈！"
+  },
+  {
+    "source": "YOU STOLE %d DUMDUM BULLETS!",
+    "zh": "你偷到了 %d 發達姆彈！"
+  },
+  {
+    "source": "YOU STOLE %d EXPLOSIVE BULLETS!",
+    "zh": "你偷到了 %d 發爆裂彈！"
+  },
+  {
+    "source": "YOU STOLE %d MEDKITS!",
+    "zh": "你偷到了 %d 個急救包！"
+  },
+  {
+    "source": "YOU STOLE %d EXPLOSIVES!",
+    "zh": "你偷到了 %d 份炸藥！"
+  },
+  {
+    "source": "YOU FOUND NOTHING TO STEAL!",
+    "zh": "你沒找到能偷的東西！"
+  },
+  {
+    "source": "NOT ENOUGH MONEY TO BLESS YOUR UNITS!",
+    "zh": "錢不夠，無法為手下祈福！"
+  },
+  {
+    "source": "NOT ENOUGH MONEY TO BLESS ALL YOUR UNITS!",
+    "zh": "錢不夠，無法為所有手下祈福！"
+  },
+  {
+    "source": "YOUR MARRIAGE HAS BEEN CANCELLED!",
+    "zh": "你的婚事取消了！"
+  },
+  {
+    "source": "Your wife is under attack!",
+    "zh": "你的妻子正遭受攻擊！"
+  },
+  {
+    "source": "Nothing to steal!!",
+    "zh": "沒東西可偷！"
+  },
+  {
+    "source": "Your %s has been seduced!",
+    "zh": "你的%s被勾引了！"
+  },
+  {
+    "source": "We can't control more super units!",
+    "zh": "我們沒辦法再指揮更多超級單位了！"
+  },
+  {
+    "source": "Bounty paid: $%d!",
+    "zh": "已支付賞金 $%d！"
+  },
+  {
+    "source": "Vincenzo is dead! You are the Boss now!",
+    "zh": "文森佐死了！現在你就是老大！"
+  },
+  {
+    "source": "GAME SAVED!",
+    "zh": "遊戲已儲存！"
+  },
+  {
+    "source": "Enemy girlfriend killed!",
+    "zh": "敵方的女友被殺了！"
+  },
+  {
+    "source": "%s just killed himself!",
+    "zh": "%s 自殺了！"
+  },
+  {
+    "source": "%s was killed by his own family!",
+    "zh": "%s 被自己家族的人殺了！"
+  },
+  {
+    "source": "%s was killed by %s!",
+    "zh": "%s 被 %s 殺了！"
+  },
+  {
+    "source": "%s was killed by the police!",
+    "zh": "%s 被警方擊斃了！"
   }
 ]

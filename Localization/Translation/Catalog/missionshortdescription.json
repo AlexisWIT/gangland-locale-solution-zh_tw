@@ -118,5 +118,45 @@
   {
     "source": "Go takeover the nearby %1",
     "zh": "去接管附近的%1"
+  },
+  {
+    "source": "Pay $%1! [%2]",
+    "zh": "支付 $%1！[%2]"
+  },
+  {
+    "source": "Deliver %1 %2 of %3! [%4]",
+    "zh": "送交 %1 %2的%3！[%4]"
+  },
+  {
+    "source": "Your locks may have been tampered with.",
+    "zh": "你的門鎖可能被人動過手腳。"
+  },
+  {
+    "source": "Door is open! [%1]",
+    "zh": "門開了！[%1]"
+  },
+  {
+    "source": "Kill store manager.",
+    "zh": "幹掉店長。"
+  },
+  {
+    "source": "EXTORT the remaining businesses!",
+    "zh": "向剩下的商家收保護費！"
+  },
+  {
+    "source": "Kill the %1 %2! [%3]",
+    "zh": "幹掉 %1 名%2！[%3]"
+  },
+  {
+    "source": "Kill the accountant! [%1]",
+    "zh": "幹掉會計！[%1]"
+  },
+  {
+    "source": "Protect the client! [%1]",
+    "zh": "保護客戶！[%1]"
+  },
+  {
+    "source": "Go extort the nearby %1",
+    "zh": "去找附近的%1收保護費"
   }
 ]

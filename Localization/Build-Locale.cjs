@@ -4,6 +4,7 @@ const path = require('node:path');
 const { randomUUID } = require('node:crypto');
 const { readEntries, packLocale, decodeEnglish } = require('./Lfm.cjs');
 const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
+const { renderCaptions } = require('./UI-Captions.cjs');
 
 function tokens(text) {
     const format = text.match(/%%|%[sdiufxX]/g) || [];
@@ -12,13 +13,14 @@ function tokens(text) {
     return JSON.stringify([format, numbered, keys]);
 }
 
-function compileLocale(original, catalogs) {
+function compileLocale(original, catalogs, filenames = new Map()) {
     // Keep source keys and English fallbacks in their original byte encoding.
     const raw = original.toString('latin1');
     const eol = raw.includes('\r\n') ? '\r\n' : '\n';
     const lines = raw.split(eol);
     if (lines.pop() !== '' || lines.length % 4) throw Error('Invalid original locale record layout');
     const pending = new Map();
+    const pendingFiles = new Map(filenames);
     for (const [category, rows] of catalogs) {
         const group = new Map();
         if (!Array.isArray(rows)) throw Error(`Invalid worksheet: ${category}`);
@@ -36,7 +38,12 @@ function compileLocale(original, catalogs) {
         const [category, sourceBytes, , blank] = lines.slice(i, i + 4);
         if (!/^[a-z]+$/.test(category) || !sourceBytes || blank !== '') throw Error(`Invalid record at line ${i + 1}`);
         const source = decodeEnglish(sourceBytes);
-        if (category !== 'filename') {
+        if (category === 'filename') {
+            if (pendingFiles.has(source)) {
+                lines[i + 2] = pendingFiles.get(source);
+                pendingFiles.delete(source);
+            }
+        } else {
             const group = pending.get(category);
             if (!group?.has(source)) throw Error(`Missing worksheet key: ${category}: ${source}`);
             const zh = group.get(source);
@@ -54,12 +61,18 @@ function compileLocale(original, catalogs) {
                     if (!parts || !parts[1].trim() || !parts[2].trim()) throw Error(`Missing hint heading or body: ${source}`);
                     display = parts[1].trimEnd() + ': ' + parts[2];
                 }
+                // The Lua formatter scans digits as signed bytes. A UTF-8 lead byte
+                // (e.g. EF in %1！) can be consumed as part of the argument number.
+                // End it with ASCII and let the existing font reader decode the glyph.
+                display = display.replace(/(%[1-9]\d*)([^\x00-\x7f])/gu,
+                    (_, arg, ch) => arg + '&#' + ch.charCodeAt(0) + ';');
                 // Keep LCL records on one physical line; the font reader renders &#10; as a line feed.
                 lines[i + 2] = Buffer.from(display.replaceAll('\\n', '&#10;'), 'utf8').toString('latin1');
                 counts.set(category, (counts.get(category) || 0) + 1);
             }
         }
     }
+    if (pendingFiles.size) throw Error('Unknown filename key: ' + pendingFiles.keys().next().value);
     for (const [category, group] of pending) {
         if (group.size) throw Error(`Unknown worksheet key in ${category}: ${group.keys().next().value}`);
     }
@@ -82,11 +95,14 @@ function build() {
         catalogs.set(path.basename(name, '.json'), JSON.parse(utf8.decode(fs.readFileSync(path.join(dir, name)))));
     }
     const references = readReferences(path.join(__dirname, '..', 'Data'));
-    const { content, counts } = compileLocale(supplementLocale(original, references), catalogs);
+    const { filenames, images } = renderCaptions(catalogs.get('captions'));
+    catalogs.delete('captions');
+    const { content, counts } = compileLocale(supplementLocale(original, references), catalogs, filenames);
     const members = new Map([
         ['default.lcl', original],
         ['settings.ini', Buffer.from(settings.replace('Locale=default', 'Locale=zh_tw'), 'latin1')],
         ['zh_tw.lcl', content],
+        ...images,
     ]);
     const archive = packLocale(members);
     const check = readEntries(archive);
@@ -100,6 +116,7 @@ function build() {
     fs.writeFileSync(temp, archive, { flag: 'wx' });
     try { fs.renameSync(temp, dest); } finally { if (fs.existsSync(temp)) fs.unlinkSync(temp); }
     console.log([...counts].map(([cat, n]) => `${cat}: ${n}`).join(', '));
+    console.log(`Packed ${images.size} translated UI textures.`);
     console.log(`Built ${dest}. No live game files changed.`);
 }
 

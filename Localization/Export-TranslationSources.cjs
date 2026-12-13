@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { readEntries, decodeEnglish } = require('./Lfm.cjs');
 const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
+const { captions } = require('./UI-Captions.cjs');
 
 const data = path.join(__dirname, '..', 'Data');
 if (process.argv.length > 3) throw Error('Usage: node Export-TranslationSources.cjs [new-output-directory]');
@@ -21,7 +22,15 @@ function collect(archive, entries) {
 }
 
 if (fs.existsSync(output)) throw Error(`Refusing to overwrite an existing translation workspace: ${output}`);
-collect('locale', readEntries(fs.readFileSync(path.join(data, 'locale.lfm')), name => ['default.lcl', 'settings.ini'].includes(name)));
+const localeFiles = readEntries(fs.readFileSync(path.join(data, 'locale.lfm')),
+    name => ['default.lcl', 'settings.ini'].includes(name));
+// A previous installation still carries the original English catalogue.
+// Export its matching selection so a fresh worksheet set can be built again.
+const settings = localeFiles.get('settings.ini')?.toString('latin1');
+if (/^\[Startup\]\r?\nLocale=zh_tw\s*$/.test(settings)) {
+    localeFiles.set('settings.ini', Buffer.from(settings.replace('Locale=zh_tw', 'Locale=default'), 'latin1'));
+}
+collect('locale', localeFiles);
 const references = readReferences(data);
 collect('text', references.text);
 collect('maps', references.maps);
@@ -44,6 +53,7 @@ for (let i = 0; i < lines.length; i += 4) {
     if (originalOverride) record.originalOverride = originalOverride;
     groups.get(category).push(record);
 }
+groups.set('captions', captions.map(source => ({ source, zh: '' })));
 for (const [category, records] of groups) {
     files.set(path.join('Catalog', `${category}.json`), JSON.stringify(records, null, 2) + '\n');
 }

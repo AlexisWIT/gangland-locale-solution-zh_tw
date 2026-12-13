@@ -346,5 +346,29 @@
   {
     "source": "Thief",
     "zh": "小偷"
+  },
+  {
+    "source": "testmap44x44",
+    "zh": "測試地圖 44×44"
+  },
+  {
+    "source": "Mulitplayer",
+    "zh": "多人遊戲"
+  },
+  {
+    "source": "littleitalytest",
+    "zh": "小義大利測試地圖"
+  },
+  {
+    "source": "Multiplayer",
+    "zh": "多人遊戲"
+  },
+  {
+    "source": "MAP MISSING",
+    "zh": "缺少地圖"
+  },
+  {
+    "source": "CUSTOM",
+    "zh": "自訂"
   }
 ]

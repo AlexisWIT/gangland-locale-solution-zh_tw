@@ -163,7 +163,8 @@ function build() {
             throw Error(`Stock locale key mismatch at line ${i+1}`);
         }
         if (lines[i] === 'filename' || !lines[i+2] || lines[i+2] === original[i+2]) continue;
-        const display = utf8.decode(Buffer.from(lines[i+2], 'latin1')).replaceAll('&#10;', '\n');
+        const display = utf8.decode(Buffer.from(lines[i+2], 'latin1'))
+            .replace(/&#(\d+);/g, (_, cp) => String.fromCodePoint(Number(cp)));
         for (const ch of display) {
             const cp = ch.codePointAt(0);
             if (cp > 0xffff) throw Error(`Non-BMP character at locale line ${i+3}`);

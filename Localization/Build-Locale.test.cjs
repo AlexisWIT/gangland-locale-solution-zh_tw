@@ -2,8 +2,9 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { compileLocale } = require('./Build-Locale.cjs');
-const { packLocale, readEntries } = require('./Lfm.cjs');
+const { decodeEnglish, packLocale, readEntries } = require('./Lfm.cjs');
 const { readReferences, supplementLocale } = require('./Runtime-Locale.cjs');
+const { captions, renderCaptions } = require('./UI-Captions.cjs');
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -48,6 +49,26 @@ test('encodes splash and dialogue breaks without altering lookup keys or placeho
     assert.throws(() => compileLocale(raw, catalogs), /Placeholder or shortcut/);
 });
 
+test('keeps UTF-8 bytes out of the numbered argument scanner without adding spaces', () => {
+    const source = "YOU'VE GOT $%1!";
+    const zh = '你獲得了 $%1！';
+    const original = Buffer.from('onscreenmessage\n' + source + '\n\n\n');
+    const { content } = compileLocale(original, new Map([['onscreenmessage', [{ source, zh }]]]));
+    const message = content.toString('utf8').split('\n')[2];
+    assert.equal(message, '你獲得了 $%1&#65281;');
+    assert.equal(message.replace('%1', '15522').replace(/&#(\d+);/g, (_, cp) => String.fromCodePoint(+cp)),
+        '你獲得了 $15522！');
+});
+
+test('blank captions retain the original textures and invalid captions are rejected', () => {
+    const rows = captions.map(source => ({ source, zh: '' }));
+    assert.deepEqual(renderCaptions(rows), { filenames: new Map(), images: new Map() });
+    rows[0].zh = 'a\nb';
+    assert.throws(() => renderCaptions(rows), /Invalid UI caption/);
+    rows[0] = rows[1];
+    assert.throws(() => renderCaptions(rows), /Invalid UI caption/);
+});
+
 test('compiles exact INI keys once and preserves the pause menu heading delimiter', () => {
     const stock = Buffer.from('hint\r\nAmmo:  Reload!\r\n\r\n\r\n');
     const hints = Buffer.from('[Hints]\r\n1 = Ammo: Reload!\r\n2 = Ammo:  Reload!\r\n[Other]\r\n3 = Ignore');
@@ -79,6 +100,63 @@ test('compiles exact INI keys once and preserves the pause menu heading delimite
 });
 
 const gameData = path.join(__dirname, '..', 'Data');
+test('the client menus and exact Lua message variants survive extraction and compilation', {
+    skip: ['text', 'maps', 'lua'].some(name => !fs.existsSync(path.join(gameData, name + '.lfm'))),
+}, () => {
+    const refs = readReferences(gameData);
+    const stock = fs.readFileSync(path.join(__dirname, 'Translation', 'Reference', 'locale', 'default.lcl'));
+    const raw = supplementLocale(stock, refs);
+    assert.deepEqual(supplementLocale(raw, refs), raw);
+    assert.ok(refs.script.some(([cat, key]) => cat === 'splashscreen' && key.includes('\\n\\n')));
+    assert.ok(refs.script.every(([, key]) => !/[\r\n]/.test(key)));
+    const lines = raw.toString('latin1').split(/\r?\n/);
+    const keys = new Map();
+    for (let i = 0; i < lines.length - 1; i += 4) {
+        const [category, source] = lines.slice(i, i + 2);
+        if (category === 'filename') continue;
+        if (!keys.has(category)) keys.set(category, []);
+        keys.get(category).push({ source: decodeEnglish(source), zh: '' });
+    }
+    const pairs = [
+        ['preplayui', 'CAMPAIGN'], ['preplayui', 'SKIRMISH'], ['preplayui', 'Normal Computer'],
+        ['preplayui', 'GAME EXPERIENCE MAY CHANGE DURING ONLINE PLAY'],
+        ['splashscreen', 'So far so good...'], ['bossname', 'Xzavier Fernand\xe9z'],
+        ['npcbossdialog', 'Kill those dirty cops now!'], ['npcbossdialog', 'Restaurant'],
+        ['onscreenmessage', 'YOU COULD NOT RECIEVE A %1! MISSION CANCELLED!'],
+        ['onscreenmessage', '%s was killed by %s!'], ['internationaldialog', 'The Triads'],
+        ['missionshortdescription', 'Go extort the nearby %1'], ['mapdescription', 'Multiplayer'],
+        ['charactertype', 'Goon'], ['weapontype', 'Med kit'],
+    ];
+    for (const [category, source] of [...refs.script, ...pairs]) {
+        assert.ok(keys.get(category)?.some(row => row.source === decodeEnglish(source)), category + ' / ' + source);
+    }
+    const { content } = compileLocale(raw, keys);
+    assert.deepEqual(content, raw);
+});
+
+test('localized captions cover the 11 stock filename slots with matching PNG formats', {
+    skip: process.platform !== 'win32' || !fs.existsSync(path.join(gameData, 'user_interface.lfm')),
+}, () => {
+    const { filenames, images } = renderCaptions(captions.map(source => ({ source, zh: '測試' })));
+    const stock = fs.readFileSync(path.join(__dirname, 'Translation', 'Reference', 'locale', 'default.lcl'));
+    const original = readEntries(fs.readFileSync(path.join(gameData, 'user_interface.lfm')),
+        name => [...filenames.keys()].some(s => s.toLowerCase() === 'data/user_interface/' + name));
+    const slots = stock.toString('latin1').split(/\r?\n/).filter((_, i, lines) => i % 4 === 1 && lines[i-1] === 'filename');
+    assert.equal(slots.length, 11);
+    assert.deepEqual(new Set(filenames.keys()), new Set(slots));
+    const lcl = Buffer.from(slots.map(s => 'filename\n' + s + '\n\n\n').join(''));
+    const { content } = compileLocale(lcl, new Map(), filenames);
+    const archive = readEntries(packLocale(new Map([['zh_tw.lcl', content], ...images])));
+    const lines = archive.get('zh_tw.lcl').toString('ascii').split('\n');
+    for (let i = 0; i < slots.length; i++) {
+        const source = original.get(slots[i].slice('data/user_interface/'.length).toLowerCase());
+        const target = lines[4 * i + 2];
+        assert.ok(target.startsWith('data/locale/'));
+        const png = archive.get(target.slice('data/locale/'.length));
+        assert.deepEqual(png.subarray(16, 26), source.subarray(16, 26), slots[i]);
+    }
+});
+
 test('campaign dialog uses the engine categories and the original autosave title bytes', {
     skip: ['text', 'maps', 'lua'].some(name => !fs.existsSync(path.join(gameData, name + '.lfm'))),
 }, () => {

@@ -362,5 +362,37 @@
   {
     "source": "Choose starting point:",
     "zh": "選擇起點："
+  },
+  {
+    "source": "All",
+    "zh": "所有人"
+  },
+  {
+    "source": "Allied",
+    "zh": "盟友"
+  },
+  {
+    "source": "Are you sure you want to LEAVE this game?",
+    "zh": "確定要離開本局遊戲嗎？"
+  },
+  {
+    "source": "- Blessed! -",
+    "zh": "－已受祝福！－"
+  },
+  {
+    "source": "Time:",
+    "zh": "時間："
+  },
+  {
+    "source": "Paused",
+    "zh": "已暫停"
+  },
+  {
+    "source": "Issue Commands",
+    "zh": "下達指令"
+  },
+  {
+    "source": "YOU LOST YOUR MAIN SAFEHOUSE!",
+    "zh": "你失去了主要據點！"
   }
 ]

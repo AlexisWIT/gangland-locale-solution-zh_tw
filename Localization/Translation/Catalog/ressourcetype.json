@@ -190,5 +190,17 @@
   {
     "source": "Businessmans",
     "zh": "商人"
+  },
+  {
+    "source": "explosives",
+    "zh": "炸藥"
+  },
+  {
+    "source": "Store Manager",
+    "zh": "店長"
+  },
+  {
+    "source": "Store Managers",
+    "zh": "店長"
   }
 ]

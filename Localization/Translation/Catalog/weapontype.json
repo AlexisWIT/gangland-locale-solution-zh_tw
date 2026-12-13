@@ -54,5 +54,53 @@
   {
     "source": "Gas grenade",
     "zh": "毒氣手榴彈"
+  },
+  {
+    "source": "Acidspray",
+    "zh": "酸液噴霧"
+  },
+  {
+    "source": "Bazooka",
+    "zh": "火箭筒"
+  },
+  {
+    "source": "Small Handgun",
+    "zh": "小型手槍"
+  },
+  {
+    "source": "Dynamite",
+    "zh": "炸藥"
+  },
+  {
+    "source": "Hand Grenade",
+    "zh": "手榴彈"
+  },
+  {
+    "source": "Revolver",
+    "zh": "左輪手槍"
+  },
+  {
+    "source": "Revolver (S)",
+    "zh": "左輪手槍 (S)"
+  },
+  {
+    "source": "Med kit",
+    "zh": "急救包"
+  },
+  {
+    "source": "Pepperspray",
+    "zh": "辣椒噴霧"
+  },
+  {
+    "source": "Semi-automatic (S)",
+    "zh": "半自動手槍 (S)"
+  },
+  {
+    "source": "Shotgun (D)",
+    "zh": "霰彈槍 (D)"
+  },
+  {
+    "source": "Sniper Rifle",
+    "zh": "狙擊槍"
   }
 ]

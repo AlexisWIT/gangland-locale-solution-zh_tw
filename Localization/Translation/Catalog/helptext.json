@@ -314,5 +314,25 @@
   {
     "source": "Pickup money",
     "zh": "拾取金錢"
+  },
+  {
+    "source": "Enable recruitment of %s",
+    "zh": "可招募%s"
+  },
+  {
+    "source": "Housing",
+    "zh": "住房"
+  },
+  {
+    "source": "Your units are allready blessed!",
+    "zh": "你的部隊都已受過祝福了！"
+  },
+  {
+    "source": "Your unit is allready blessed!",
+    "zh": "這名手下已受過祝福了！"
+  },
+  {
+    "source": "Make part of group",
+    "zh": "加入編隊"
   }
 ]
